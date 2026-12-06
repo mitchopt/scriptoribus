@@ -1360,6 +1360,40 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 20 [A]
 
+**Vocabulary:**
+*Words which take prolate Infinitive.*
+
+- be able, **possum, posse, potuī**
+- ought, **dēbeō, dēbēre, dēbuī, dēbitum**
+- be accustomed, **soleō, solēre, solitus sum**
+- dare, **audeō, audēre, ausus sum**
+- wish, am willing, **volō, velle, voluī, volitūrus**
+- not to wish, be unwilling, **nōlō, nōlle, nōluī**
+- prefer, **mālō, mālle, māluī**
+- desire, **cupiō, cupere, cupīvī, cupītum**
+- determine, **statuō, statuere, statuī, statūtum**; **cōnstituō, cōnstituere, cōnstituī, cōnstitūtum**
+- begin, **incipiō, incipere, incēpī, inceptum**; **coepī, coepisse, coeptum**
+- cease, **dēsinō, dēsinere, dēsiī, dēsitum** [for perfect use **dēstitī**]
+- try, **cōnor, cōnārī, cōnātus sum**
+- teach, **doceō, docēre, docuī, doctum**
+- learn, **discō, discere, didicī, discitūrus**
+- compel, force, **cōgō, cōgere, coēgī, coāctum**
+- allow, **sinō, sinere, sīvī, situm**
+- seem, **videor, vidērī, vīsus sum**
+
+*Also passives of all verbs of saying, thinking, take prolate Infinitives.*
+
+- hope, **spērō, spērāre, spērāvī, spērātum**
+- believe, **crēdō, crēdere, crēdidī, crēditum**
+- command, **imperō, imperāre, imperāvī, imperātum**, dat.
+- obey, **pāreō, pārēre, pāruī, pāritum**, dat.
+- country (=native land), **patria**
+- for, on behalf of, **prō**, abl.
+- true, **vērus**
+- pitch a camp, **castra pōnō, pōnere, posuī, positum**; or **castra mūniō, mūnīre, mūnīvī, mūnītum**
+- lie, **mentior, mentīrī, mentītus sum**
+- go to the help of, **subveniō, subvenīre, subvēnī, subventum**, dat.
+
 **Prompt:** Hoping is easier than believing.
 **Key:** TODO
 
@@ -1397,6 +1431,15 @@ A second paragraph, to check that paragraphs stay apart.
 **Key:** TODO
 
 ### Exercise 21 [A]
+
+**Vocabulary:**
+- punish, **pūniō, pūnīre, pūnīvī, pūnītum**; **poenā afficiō, afficere, affēcī, affectum**
+- benefit, **prōsum, prōdesse, prōfuī, prōfutūrus**, dat.
+- barbarians, **barbarī**
+- pleasant, **iūcundus**
+- disgraceful, **turpis**
+- foolish, **stultus**
+- wise, **sapiēns, -entis**
 
 **Prompt:** It is (the part) of good citizens to try to help the poor.
 **Key:** TODO
@@ -1436,6 +1479,14 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 22 [B]
 
+**Vocabulary:**
+- complain, **queror, querī, questus sum**
+- useless, **inūtilis**
+- of (=concerning), **dē**, abl.
+- rule, **regō, regere, rēxī, rēctum**; **rēgnō, rēgnāre, rēgnāvī, rēgnātum**
+- difficult, hard, **difficilis**
+- man (as opposed to boy or woman), **vir**
+
 **Prompt:** I used to learn more quickly than I can learn now.
 **Key:** TODO
 
@@ -1470,6 +1521,13 @@ A second paragraph, to check that paragraphs stay apart.
 **Key:** TODO
 
 ### Exercise 23 [B]
+
+**Vocabulary:**
+- persuade, **persuādeō, persuādēre, persuāsī, persuāsum**, dat.
+- master (of pupils), **magister, -trī**; (of slaves), **dominus, -ī**
+- often, **saepe**
+- useful, **ūtilis**
+- against one's will, unwilling, **invītus**, adj.
 
 **Prompt:** You ought not to desire to be a man.
 **Key:** TODO

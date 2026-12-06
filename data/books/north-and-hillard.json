@@ -2133,7 +2133,12 @@
         {
           "id": "s01",
           "title": "Exercise 20 [A]",
-          "boxes": [],
+          "boxes": [
+            {
+              "kind": "vocabulary",
+              "body": "*Words which take prolate Infinitive.*\n\n- be able, **possum, posse, potuī**\n- ought, **dēbeō, dēbēre, dēbuī, dēbitum**\n- be accustomed, **soleō, solēre, solitus sum**\n- dare, **audeō, audēre, ausus sum**\n- wish, am willing, **volō, velle, voluī, volitūrus**\n- not to wish, be unwilling, **nōlō, nōlle, nōluī**\n- prefer, **mālō, mālle, māluī**\n- desire, **cupiō, cupere, cupīvī, cupītum**\n- determine, **statuō, statuere, statuī, statūtum**; **cōnstituō, cōnstituere, cōnstituī, cōnstitūtum**\n- begin, **incipiō, incipere, incēpī, inceptum**; **coepī, coepisse, coeptum**\n- cease, **dēsinō, dēsinere, dēsiī, dēsitum** [for perfect use **dēstitī**]\n- try, **cōnor, cōnārī, cōnātus sum**\n- teach, **doceō, docēre, docuī, doctum**\n- learn, **discō, discere, didicī, discitūrus**\n- compel, force, **cōgō, cōgere, coēgī, coāctum**\n- allow, **sinō, sinere, sīvī, situm**\n- seem, **videor, vidērī, vīsus sum**\n\n*Also passives of all verbs of saying, thinking, take prolate Infinitives.*\n\n- hope, **spērō, spērāre, spērāvī, spērātum**\n- believe, **crēdō, crēdere, crēdidī, crēditum**\n- command, **imperō, imperāre, imperāvī, imperātum**, dat.\n- obey, **pāreō, pārēre, pāruī, pāritum**, dat.\n- country (=native land), **patria**\n- for, on behalf of, **prō**, abl.\n- true, **vērus**\n- pitch a camp, **castra pōnō, pōnere, posuī, positum**; or **castra mūniō, mūnīre, mūnīvī, mūnītum**\n- lie, **mentior, mentīrī, mentītus sum**\n- go to the help of, **subveniō, subvenīre, subvēnī, subventum**, dat."
+            }
+          ],
           "exercises": [
             {
               "id": "ex01",
@@ -2200,7 +2205,12 @@
         {
           "id": "s02",
           "title": "Exercise 21 [A]",
-          "boxes": [],
+          "boxes": [
+            {
+              "kind": "vocabulary",
+              "body": "- punish, **pūniō, pūnīre, pūnīvī, pūnītum**; **poenā afficiō, afficere, affēcī, affectum**\n- benefit, **prōsum, prōdesse, prōfuī, prōfutūrus**, dat.\n- barbarians, **barbarī**\n- pleasant, **iūcundus**\n- disgraceful, **turpis**\n- foolish, **stultus**\n- wise, **sapiēns, -entis**"
+            }
+          ],
           "exercises": [
             {
               "id": "ex01",
@@ -2267,7 +2277,12 @@
         {
           "id": "s03",
           "title": "Exercise 22 [B]",
-          "boxes": [],
+          "boxes": [
+            {
+              "kind": "vocabulary",
+              "body": "- complain, **queror, querī, questus sum**\n- useless, **inūtilis**\n- of (=concerning), **dē**, abl.\n- rule, **regō, regere, rēxī, rēctum**; **rēgnō, rēgnāre, rēgnāvī, rēgnātum**\n- difficult, hard, **difficilis**\n- man (as opposed to boy or woman), **vir**"
+            }
+          ],
           "exercises": [
             {
               "id": "ex01",
@@ -2329,7 +2344,12 @@
         {
           "id": "s04",
           "title": "Exercise 23 [B]",
-          "boxes": [],
+          "boxes": [
+            {
+              "kind": "vocabulary",
+              "body": "- persuade, **persuādeō, persuādēre, persuāsī, persuāsum**, dat.\n- master (of pupils), **magister, -trī**; (of slaves), **dominus, -ī**\n- often, **saepe**\n- useful, **ūtilis**\n- against one's will, unwilling, **invītus**, adj."
+            }
+          ],
           "exercises": [
             {
               "id": "ex01",
