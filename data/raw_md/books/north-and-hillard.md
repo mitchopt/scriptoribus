@@ -1354,7 +1354,7 @@ A second paragraph, to check that paragraphs stay apart.
 - punish, **pūniō, pūnīre, pūnīvī, pūnītum**
 
 **Prompt:** Pyrrhus, the Greek, gave money to Fabricius, the Roman general, that he might betray the Roman army. But no present was great enough to tempt Fabricius. A Greek came to the Roman camp that he might receive a reward, and then kill the king. But so upright was Fabricius that he sent the man back to the king to be punished by him.
-**Key:** TODO
+**Key:** Pyrrhus, rēx Graecus, pecūniam dedit Fabriciō, ducī Rōmānō, ut exercitum Rōmānum prōderet. Nūllum autem dōnum tantum erat ut Fabricium temptāret. Graecus quīdam ad castra Rōmāna vēnit ut dōnum acciperet et tunc rēgem interficeret. Sed tam probus erat Fabricius ut hominem rēgī redderet ut ab eō pūnīrētur.
 
 ## Infinitives
 
