@@ -1322,7 +1322,7 @@ A second paragraph, to check that paragraphs stay apart.
 - night, **nox, noctis**, f.
 
 **Prompt:** They had been so often defeated by Caesar that they sent messengers to him and asked for peace. In order that they might not wish to fight again, Caesar asked them for hostages, which they gave him. But the army of the Gauls was so great that Caesar was not willing to remain near them, and he went away. Lest the enemy should follow he led his soldiers very quickly, and before night they came into their camp.
-**Key:** TODO
+**Key:** Totiēs ā Caesare victī erant ut nūntiōs ad eum mitterent et pācem peterent. Nē rūrsus pugnāre vellent, Caesar eōs obsidēs rogāvit, quōs eī dedērunt. Exercitus autem Gallōrum tantus erat ut Caesar prope eōs manēre nōllet, et discēderet. Nē hostēs sequerentur suōs celerrime dūxit, et ante noctem in castra iniērunt.
 
 ### Exercise 18 [B]
 
