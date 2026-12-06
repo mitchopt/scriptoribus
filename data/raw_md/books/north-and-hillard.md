@@ -1116,34 +1116,34 @@ A second paragraph, to check that paragraphs stay apart.
 - hurt, **laedō, laedere, laesī, laesum**
 
 **Prompt:** We have come to defend the walls.
-**Key:** TODO
+**Key:** Vēnimus ut mūrōs dēfendāmus.
 
 **Prompt:** There is no one here so brave as to climb the walls alone.
-**Key:** TODO
+**Key:** Tam fortis adest nēmō ut sōlus mūrōs ascendat.
 
 **Prompt:** The wall was made so high that no one might ever climb it.
-**Key:** TODO
+**Key:** Mūrus tam altus factus est nē quis umquam eum ascenderet.
 
 **Prompt:** The wall was made so high that no one could ever climb it.
-**Key:** TODO
+**Key:** Mūrus tam altus factus est ut nēmō umquam eum posset ascendere.
 
 **Prompt:** I am so tired that I cannot work.
-**Key:** TODO
+**Key:** Tam dēfessus sum ut nōn possim labōrāre.
 
 **Prompt:** The messengers, who were sent to ask for peace, have returned.
-**Key:** TODO
+**Key:** Nūntiī quī missī sunt ut pācem rogārent rediērunt.
 
-**Prompt:** The laws which the Romans made were so good that no one wished to break  them.
-**Key:** TODO
+**Prompt:** The laws which the Romans made were so good that no one wished to break them.
+**Key:** Lēgēs quās Rōmānī fēcērunt tam bonae erant ut nēmō eās violāre vellet.
 
-**Prompt:** Speak about 2 me so that he may never accuse me again.
-**Key:** TODO
+**Prompt:** Speak about me so that he may never accuse me again.
+**Key:** Loquere dē mē nē umquam rūrsus mē accūset.
 
-**Prompt:** The rich helped the poor so that they might not die of  hunger.
-**Key:** TODO
+**Prompt:** The rich helped the poor so that they might not die of hunger.
+**Key:** Dīvitēs pauperēs iūvērunt nē famē morerentur.
 
 **Prompt:** He was so hurt that he died.
-**Key:** TODO
+**Key:** Adeō laesus est ut mortuus sit.
 
 ### Exercise 11 [A]
 
@@ -1157,34 +1157,34 @@ A second paragraph, to check that paragraphs stay apart.
 - soldier, **mīles, -itis**
 
 **Prompt:** He was sent to ask for peace, that the citizens might not die of hunger.
-**Key:** TODO
+**Key:** Ut pācem rogāret missus est nē cīvēs famē morerentur.
 
 **Prompt:** The messengers arrived so quickly that no one died.
-**Key:** TODO
+**Key:** Tam celeriter nūntiī advēnērunt ut nēmō mortuus sit.
 
 **Prompt:** Go away quickly that no one may see you.
-**Key:** TODO
+**Key:** Abītō celeriter nē quis tē videat.
 
 **Prompt:** We defended the walls so well that the enemy retreated, and did not take the city.
-**Key:** TODO
+**Key:** Tam bene mūrōs dēfendēbāmus ut hostis sē reciperet neque urbem caperet.
 
 **Prompt:** The snow was so deep that many men died of cold.
-**Key:** TODO
+**Key:** Tam alta nix erat ut multī frīgore morerentur.
 
 **Prompt:** Set out quickly that no one may see you.
-**Key:** TODO
+**Key:** Celeriter proficīscere nē quis tē videat.
 
 **Prompt:** Are you brave enough to set out alone?
-**Key:** TODO
+**Key:** Satisne fortis es ut sōlus proficīscāris?
 
 **Prompt:** Do not do this, lest you should seem to be a coward.
-**Key:** TODO
+**Key:** Nē hoc fēcerīs nē ignāvus esse videāris.
 
 **Prompt:** We have made the ditch deep that no one may cross it.
-**Key:** TODO
+**Key:** Altam fossam fēcimus nē quis eam trānseat.
 
 **Prompt:** The ditch was made so deep that no soldiers could cross it.
-**Key:** TODO
+**Key:** Tam alta fossa facta est ut nūllī mīlitēs eam trānsīre possent.
 
 ### Exercise 12 [B]
 
@@ -1197,34 +1197,34 @@ A second paragraph, to check that paragraphs stay apart.
 - call, **appellō, appellāre, appellāvī, appellātum**
 
 **Prompt:** So many weapons were thrown that no place was safe.
-**Key:** TODO
+**Key:** Tot tēla missa sunt ut nūllus locus tūtus esset.
 
 **Prompt:** His shield was large enough to defend him.
-**Key:** TODO
+**Key:** Scūtum satis magnum erat ut eum dēfenderet.
 
 **Prompt:** That no one may be idle, this work has been given to all.
-**Key:** TODO
+**Key:** Nē quis ignāvus sit hoc opus omnibus datum est.
 
 **Prompt:** They were so cowardly that they retreated, and did not defend the city.
-**Key:** TODO
+**Key:** Tam ignāvī erant ut sē reciperent neque urbem dēfenderent.
 
 **Prompt:** Our forces are great enough to repel the enemy.
-**Key:** TODO
+**Key:** Cōpiae nostrae satis magnae sunt ut hostēs repellant.
 
 **Prompt:** We put him to death that he might not hurt us.
-**Key:** TODO
+**Key:** Eum interfēcimus nē nōs laederet.
 
 **Prompt:** He is so brave that he does not fear the enemy, but loves battles.
-**Key:** TODO
+**Key:** Tam fortis est ut hostēs nōn timeat sed pugnās amet.
 
 **Prompt:** He did the work in such a way that all men praised it.
-**Key:** TODO
+**Key:** Hoc opus ita fēcit ut omnēs id laudārent.
 
 **Prompt:** Be brave that we may praise you and call you a friend.
-**Key:** TODO
+**Key:** Fortis estō ut tē laudēmus et amīcum appellēmus.
 
 **Prompt:** He went away so quickly that we never saw him again.
-**Key:** TODO
+**Key:** Tam celeriter abiit ut numquam rūrsus eum vidērēmus.
 
 ### Exercise 13 [B]
 
@@ -1233,34 +1233,34 @@ A second paragraph, to check that paragraphs stay apart.
 - bear, **ferō, ferre, tulī, lātum**
 
 **Prompt:** He sent so few men that we could not defend the walls.
-**Key:** TODO
+**Key:** Tam paucōs mīsit ut mūrōs dēfendere nōn possēmus.
 
 **Prompt:** We shall return so quickly that you ought not to fear danger.
-**Key:** TODO
+**Key:** Tam celeriter redibimus ut nōn dēbeās mortem timēre.
 
-**Prompt:** The man who 1 dares to despise his enemies is brave enough to conquer them.
-**Key:** TODO
+**Prompt:** The man who dares to despise his enemies is brave enough to conquer them.
+**Key:** Is quī audet hostēs dēspicere satis fortis est ut eōs vincat.
 
 **Prompt:** No man is so brave that he is never afraid.
-**Key:** TODO
+**Key:** Nēmō tam fortis est ut numquam timeat.
 
 **Prompt:** We have come to help you so that nothing may hinder the work.
-**Key:** TODO
+**Key:** Subvēnimus vōbīs nē quid opus impediat.
 
 **Prompt:** He bore a shield so that no weapon might hurt him.
-**Key:** TODO
+**Key:** Scūtum ferēbat nē ūllum tēlum sē laederet.
 
 **Prompt:** He bore so big a shield that no weapon could hurt him.
-**Key:** TODO
+**Key:** Scūtum tantum ferēbat ut nūllum tēlum eum laedere posset.
 
 **Prompt:** They all were put to death so that no messenger might ever return home.
-**Key:** TODO
+**Key:** Omnēs interfectī sunt, nē ūllus nūntius domum umquam redīret.
 
 **Prompt:** I am accused by so many men that I dare not defend myself.
-**Key:** TODO
+**Key:** Ā tot virīs accūsor ut mē ipsum dēfendere nōn possim.
 
 **Prompt:** In order never to be conquered never be afraid.
-**Key:** TODO
+**Key:** Nē umquam vincāris nē timuerīs umquam.
 
 ### Exercise 14 [A]
 
@@ -1280,7 +1280,7 @@ A second paragraph, to check that paragraphs stay apart.
 - try, **cōnor, cōnārī, cōnātus sum**, followed by Inf.
 
 **Prompt:** A poor soldier was one day leading a mule laden with gold which had been sent to Alexander the Great. The mule was so tired that it could no longer bear the burden, and the soldier was compelled to carry the gold himself. But by chance Alexander himself was following the man, and he admired his kindness so much that he said, "My friend, try to carry the gold home, for I give it all to you."
-**Key:** TODO
+**Key:** Mīles pauper aliquandō mūlum dūcēbat aurō onerātum quod ad Alexandrum Magnum missum erat. Tam fessus erat mūlus ut nōn diūtius onus ferre posset et mīles aurum ipse portāre cōgerētur. Sed cāsū ipse Alexander illum sequēbātur adeōque hūmānitātem eius mīrābātur ut dīceret "Cōnāre, mī amīce, domum aurum portāre, nam dō tibi omne."
 
 ### Exercise 15 [A]
 
@@ -1299,7 +1299,7 @@ A second paragraph, to check that paragraphs stay apart.
 - god, **deus, deī**
 
 **Prompt:** The enemy advanced quickly to capture the city. There were so few soldiers in the city that they were hardly able to defend the walls. But reinforcements were advancing, and they resolved to resist bravely, that these might arrive and defeat the enemy. The attack was so fierce that the walls were almost taken, but at length the fresh forces arrived, and the enemy retreated. So great was the joy of the citizens that they went to the temples, and gave many gifts to the gods.
-**Key:** TODO
+**Key:** Celeriter hostēs prōgressī sunt ut urbem caperent. Tam paucī mīlitēs in urbe erant ut vix mūrōs dēfendere possent. Sed novae cōpiae prōgrediēbantur et illī cōnstituērunt fortiter resistere, ut hae advenīrent hostēsque vincerent. Tam ferōx erat impetus ut mūrī paene caperentur; sed tandem novae cōpiae advēnērunt et hostēs sē recēpēre. Tanta erat cīvium laetitia ut in templa sē cōnferrent et dīs multa dōna darent.
 
 ### Exercise 16 [A]
 
@@ -1311,7 +1311,7 @@ A second paragraph, to check that paragraphs stay apart.
 - hide, **cēlō, cēlāre, cēlāvī, cēlātum**
 
 **Prompt:** The soldiers, who had been marching all day, were so tired that they could scarcely climb the hill. Some, in order to march quickly, threw away their arms; others were so exhausted that their friends carried them. But their courage was so great that at last they came to the top of the hill, and saw the enemy's camp. Here they hid themselves that they might not be seen by the enemy.
-**Key:** TODO
+**Key:** Mīlitēs, quī tōtum illum diem iter fēcerant, tam dēfessī erant ut vix collem ascendere possent. Aliī ut celeriter contenderent arma abiiciēbant; aliī adeō labōre cōnfectī erant ut amīcī eōs portārent. Sed tanta erat eōrum fortitūdō ut tandem ad summum collem advenīrent hostiumque castra cōnspicerent. Hīc sē cēlābant nē ab hostibus vidērentur.
 
 ### Exercise 17 [B]
 
@@ -1322,7 +1322,7 @@ A second paragraph, to check that paragraphs stay apart.
 - night, **nox, noctis**, f.
 
 **Prompt:** They had been so often defeated by Caesar that they sent messengers to him and asked for peace. In order that they might not wish to fight again, Caesar asked them for hostages, which they gave him. But the army of the Gauls was so great that Caesar was not willing to remain near them, and he went away. Lest the enemy should follow he led his soldiers very quickly, and before night they came into their camp.
-**Key:** TODO
+**Key:** Totiēs ā Caesare victī erant ut nūntiōs ad eum mitterent et pācem peterent. Nē rūrsus pugnāre vellent, Caesar eōs obsidēs rogāvit, quōs eī dedērunt. Exercitus autem Gallōrum tantus erat ut Caesar prope eōs manēre nōllet, et discēderet. Nē hostēs sequerentur suōs celerrimē dūxit, et ante noctem in castra iniērunt.
 
 ### Exercise 18 [B]
 
@@ -1337,7 +1337,7 @@ A second paragraph, to check that paragraphs stay apart.
 - silver, **argentum**
 
 **Prompt:** A Persian, who had been banished from Persia, came to the city of Athens to see Cimon. He brought much gold and silver, in order by presents to make Cimon his friend. "Do you bring this money to buy my friendship?" asked Cimon. "I wish to make you my friend," replied the Persian. "Take away the money," Cimon said, "lest I should think you an enemy. Friendship is not bought and sold."
-**Key:** TODO
+**Key:** Persa quīdam ē Persiā expulsus ad urbem Athēnās vēnit ut Cīmōnem vidēret. Multum aurum et argentum attulit ut dōnīs Cīmōnem amīcum faceret. Rogantī Cīmōnī "Affersne hanc pecūniam ut amīcitiam meam emās?" respondit Persa: "Volō tē amīcum facere." "Aufer," inquit Cīmōn, "pecūniam nē tē inimīcum existimem, amīcitia enim neque vēndī neque emī potest."
 
 ### Exercise 19 [B]
 
@@ -1354,7 +1354,7 @@ A second paragraph, to check that paragraphs stay apart.
 - punish, **pūniō, pūnīre, pūnīvī, pūnītum**
 
 **Prompt:** Pyrrhus, the Greek, gave money to Fabricius, the Roman general, that he might betray the Roman army. But no present was great enough to tempt Fabricius. A Greek came to the Roman camp that he might receive a reward, and then kill the king. But so upright was Fabricius that he sent the man back to the king to be punished by him.
-**Key:** TODO
+**Key:** Pyrrhus, rēx Graecus, pecūniam dedit Fabriciō, ducī Rōmānō, ut exercitum Rōmānum prōderet. Nūllum autem dōnum tantum erat ut Fabricium temptāret. Graecus quīdam ad castra Rōmāna vēnit ut dōnum acciperet et tunc rēgem interficeret. Sed tam probus erat Fabricius ut hominem rēgī redderet ut ab eō pūnīrētur.
 
 ## Infinitives
 
