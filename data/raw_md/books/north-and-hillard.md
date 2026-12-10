@@ -681,46 +681,46 @@ A second paragraph, to check that paragraphs stay apart.
 
 **Info:** In the following sentences Latin requires the dependent verb to be in the Subjunctive. Say (without translating) what **tense** you would put it in.
 
-**Prompt:** They have come in order that they may conquer us.
+**Prompt:** They have come in order that they *may conquer* us.
 **Key:** Present.
 
-**Prompt:** They sent money that we might buy our freedom.
+**Prompt:** They sent money that we *might buy* our freedom.
 **Key:** Imperfect.
 
-**Prompt:** We had already succeeded so well that we hoped to win.
+**Prompt:** We had already succeeded so well that we *hoped* to win.
 **Key:** Imperfect.
 
-**Prompt:** We are so tired that we cannot work.
+**Prompt:** We are so tired that we *cannot* work.
 **Key:** Present.
 
-**Prompt:** He ran so quickly that no one could catch him.
+**Prompt:** He ran so quickly that no one *could* catch him.
 **Key:** Imperfect.
 
-**Prompt:** We do not know what he is doing.
+**Prompt:** We do not know what he *is doing*.
 **Key:** Present.
 
-**Prompt:** Have you heard what he has done?
+**Prompt:** Have you heard what he *has done*?
 **Key:** Perfect.
 
-**Prompt:** They did not know what the island was like.
+**Prompt:** They did not know what the island *was* like.
 **Key:** Imperfect.
 
-**Prompt:** We shall ask what he is doing.
+**Prompt:** We shall ask what he *is doing*.
 **Key:** Present.
 
-**Prompt:** We asked whether the war had been finished.
+**Prompt:** We asked whether the war *had been finished*.
 **Key:** Pluperfect.
 
-**Prompt:** I do not know how many ships there were.
+**Prompt:** I do not know how many ships there *were*.
 **Key:** Perfect.
 
-**Prompt:** We were wondering why you feared us.
+**Prompt:** We were wondering why you *feared* us.
 **Key:** Imperfect.
 
-**Prompt:** Tell me why you are afraid.
+**Prompt:** Tell me why you *are* afraid.
 **Key:** Present.
 
-**Prompt:** We shall work in order that we may become rich.
+**Prompt:** We shall work in order that we *may become* rich.
 **Key:** Present.
 
 ## Final Sentences
@@ -1764,7 +1764,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** The youth was killed while fighting for his country.
 **Key:** TODO
 
-**Prompt:** The enemy took the messenger and-put him to death.
+**Prompt:** The enemy took the messenger and put him to death.
 **Key:** TODO
 
 **Prompt:** They pitched their camp, and fortified it with a rampart.
@@ -2239,40 +2239,40 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 46
 
-**Prompt:** Cato slew himself with his own hand.
+**Prompt:** Cato slew *himself* with *his own* hand.
 **Key:** TODO
 
-**Prompt:** Lentulus himself was put to death.
+**Prompt:** Lentulus *himself* was put to death.
 **Key:** TODO
 
-**Prompt:** He himself knows best.
+**Prompt:** He *himself* knows best.
 **Key:** TODO
 
-**Prompt:** Come with me yourselves.
+**Prompt:** Come with me *yourselves*.
 **Key:** TODO
 
-**Prompt:** I sent for them themselves.
+**Prompt:** I sent for *them themselves*.
 **Key:** TODO
 
-**Prompt:** They gave the greatest share to themselves.
+**Prompt:** They gave the greatest share to *themselves*.
 **Key:** TODO
 
-**Prompt:** He said he did not know them.
+**Prompt:** He said *he* did not know *them*.
 **Key:** TODO
 
-**Prompt:** I myself told them that they would be punished.
+**Prompt:** *I myself* told them that *they* would be punished.
 **Key:** TODO
 
-**Prompt:** The king said he should set them free.
+**Prompt:** The king said *he* should set *them* free.
 **Key:** TODO
 
-**Prompt:** The judges replied that they did not fix the penalty, but the laws themselves.
+**Prompt:** The judges replied that *they* did not fix the penalty, but the laws *themselves*.
 **Key:** TODO
 
-**Prompt:** Cato told his men that they would escape.
+**Prompt:** Cato told *his* men that *they* would escape.
 **Key:** TODO
 
-**Prompt:** Who said he would give me the money?
+**Prompt:** Who said *he* would give me the money?
 **Key:** TODO
 
 ### Exercise 47 [A]
@@ -3749,7 +3749,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 116 [A]
 
-**Prompt:** The general tried to discover the numbers and intentions of the enemy......
+**Prompt:** The general tried to discover the numbers and intentions of the enemy.
 **Key:** TODO
 
 **Prompt:** Have you been able to discover his reason for doing this?
@@ -5909,7 +5909,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** If you do this, all men will praise you. (*Put into Oratio Obliqua after a verb in a Historic tense*)
 **Key:** TODO
 
-**Prompt:** If they had followed us, they would have reached I the city in safety. (*Put into Oratio Obliqua after a verb in a Historic tense*)
+**Prompt:** If they had followed us, they would have reached the city in safety. (*Put into Oratio Obliqua after a verb in a Historic tense*)
 **Key:** TODO
 
 **Prompt:** Let us advance to attack the enemy. (*Put into Oratio Obliqua after a verb in a Historic tense*)

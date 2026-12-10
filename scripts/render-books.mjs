@@ -70,7 +70,7 @@ export function renderBookHtml(book) {
                 .map(
                   ex => `
                 <div class="book-exercise">
-                  <p class="book-prompt">${escapeHtml(ex.prompt)}</p>
+                  <p class="book-prompt">${renderInline(ex.prompt)}</p>
                   <button class="book-key-btn">
                     Show key
                   </button>

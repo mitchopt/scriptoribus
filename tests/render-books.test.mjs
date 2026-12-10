@@ -129,6 +129,36 @@ test('renderBookHtml: HTML-hostile values are escaped', () => {
   assert.ok(html.includes('Key &quot;q&quot; &amp; &lt;z&gt;'));
 });
 
+// prompts carry the book's italics (N&H Exercises 1 and 46, the Oratio Obliqua instructions), so
+// they render inline markdown; keys stay literal text.
+test('renderBookHtml: prompts render inline italics and bold, still escaped; keys stay literal', () => {
+  const book = {
+    ...FIXTURE,
+    chapters: [
+      {
+        id: 'ch01',
+        title: 'Ch',
+        sections: [
+          {
+            id: 's01',
+            title: 'Sec',
+            exercises: [
+              { id: 'ex01', prompt: 'Cato slew *himself* with **his own** <b>hand</b>.', key: 'Key *as is*' },
+            ],
+          },
+        ],
+      },
+    ],
+  };
+  const html = renderBookHtml(book);
+  assert.ok(
+    html.includes(
+      '<p class="book-prompt">Cato slew <em>himself</em> with <strong>his own</strong> &lt;b&gt;hand&lt;/b&gt;.</p>',
+    ),
+  );
+  assert.ok(html.includes('<p class="book-answer">Key *as is*</p>'));
+});
+
 // notes and vocabulary boxes: a chapter box precedes its sections, a section box its exercises.
 
 const BOXED = {
