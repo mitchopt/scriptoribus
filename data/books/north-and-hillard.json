@@ -3863,7 +3863,7 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "At daybreak Leonidas perceived that he had been surrounded by the enemy. Nevertheless, being endowed with great bravery, he resolved to engage in battle and die for his country. Having praised the allies, he sent them all to their homes. Many of the Spartans also he wished to dismiss, but they all",
+              "prompt": "At daybreak Leonidas perceived that he had been surrounded by the enemy. Nevertheless, being endowed with great bravery, he resolved to engage in battle and die for his country. Having praised the allies, he sent them all to their homes. Many of the Spartans also he wished to dismiss, but they all said they would never leave their king. At length Leonidas perceived that the enemy were approaching, and drew up his men in line of battle to withstand their attack. They all knew that the enemy's forces were so great that there was no hope of escape; but they fought bravely for many hours, and all to a man were killed.",
               "key": "TODO"
             }
           ]
@@ -6052,7 +6052,57 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "TODO",
+              "prompt": "Is it easier to command or to obey?",
+              "key": "TODO"
+            },
+            {
+              "id": "ex02",
+              "prompt": "Have you seen the horse which I gave your brother?",
+              "key": "TODO"
+            },
+            {
+              "id": "ex03",
+              "prompt": "How many times have you been to France?",
+              "key": "TODO"
+            },
+            {
+              "id": "ex04",
+              "prompt": "Surely you do not think me worthy of blame?",
+              "key": "TODO"
+            },
+            {
+              "id": "ex05",
+              "prompt": "They did not ask you to go to Rome, did they?",
+              "key": "TODO"
+            },
+            {
+              "id": "ex06",
+              "prompt": "How large is the house in which you live?",
+              "key": "TODO"
+            },
+            {
+              "id": "ex07",
+              "prompt": "Which of these two books do you prefer?",
+              "key": "TODO"
+            },
+            {
+              "id": "ex08",
+              "prompt": "Why do you prefer England to France?",
+              "key": "TODO"
+            },
+            {
+              "id": "ex09",
+              "prompt": "What plan have you formed now?",
+              "key": "TODO"
+            },
+            {
+              "id": "ex10",
+              "prompt": "How great is the army of the enemy, and who commands it?",
+              "key": "TODO"
+            },
+            {
+              "id": "ex11",
+              "prompt": "Where did you buy this horse? Where did you send the letter? Where did these ships come from?",
               "key": "TODO"
             }
           ]
@@ -6538,11 +6588,101 @@
         {
           "id": "s01",
           "title": "Exercise 128",
-          "boxes": [],
+          "boxes": [
+            {
+              "kind": "info",
+              "body": "1. In using oportet there is the same difficulty as in using debeo. In English we say, \"*I ought to have come,*\" expressing the Perfect tense in the Infinitive. In Latin the tense must be expressed in the modal verb, not in the following Infinitive; *e.g.* **Debui** venire *or* **oportuit** me venire. There is the same difference in the use of possum; *e.g.* **Potui** hoc facere = *I might have done this.*\n2. Remember that *se* refers to the subject of the sentence. An impersonal verb has no subject, and therefore cannot be followed directly by *se*; *e.g.* *He was ashamed* = **eum** puduit. If, however, the impersonal is used in an indirect statement *se* must be used for the third person, because it refers to the subject of the verb of saying; *e.g.* Dixit se pudere = *He said he was ashamed.* See Rule 7, p. 40."
+            }
+          ],
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "TODO",
+              "prompt": "I repented of my crime.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex02",
+              "prompt": "Do you pity the prisoner?",
+              "key": "TODO"
+            },
+            {
+              "id": "ex03",
+              "prompt": "They are weary of life.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex04",
+              "prompt": "He was ashamed of his deed.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex05",
+              "prompt": "It becomes us to do this.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex06",
+              "prompt": "You ought to speak.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex07",
+              "prompt": "You ought to have spoken.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex08",
+              "prompt": "It is lawful for us to use arms.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex09",
+              "prompt": "Do not repent of your deed.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex10",
+              "prompt": "You may go away.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex11",
+              "prompt": "You might have gone away.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex12",
+              "prompt": "We are resolved to banish the kings.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex13",
+              "prompt": "It happened that the king was killed.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex14",
+              "prompt": "It is the lot of all men to die.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex15",
+              "prompt": "You ought not to be ashamed of your friend.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex16",
+              "prompt": "You might have pleased the gods.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex17",
+              "prompt": "It is our duty to fight.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex18",
+              "prompt": "I happened to be present.",
               "key": "TODO"
             }
           ]
@@ -8159,7 +8299,57 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "TODO",
+              "prompt": "It was owing to Horatius that Rome was not taken.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex02",
+              "prompt": "The soldiers must be prevented from plundering the town.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex03",
+              "prompt": "The general could hardly prevent his men from burning the houses.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex04",
+              "prompt": "Let not fear deter you from speaking the truth.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex05",
+              "prompt": "You ought to forbid the fleet to set sail.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex06",
+              "prompt": "Was it not due to our king that we did not perish?",
+              "key": "TODO"
+            },
+            {
+              "id": "ex07",
+              "prompt": "The tribunes were able to prevent laws from being passed.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex08",
+              "prompt": "The ambassadors were the cause of peace not being made.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex09",
+              "prompt": "By surrendering the city to the enemy, we prevented the inhabitants from dying of hunger.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex10",
+              "prompt": "You prevented them by your threats from speaking the truth.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex11",
+              "prompt": "Did you not refuse to supply the army with provisions?",
               "key": "TODO"
             }
           ]
@@ -8233,7 +8423,52 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "TODO",
+              "prompt": "It is impossible that you have not heard this.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex02",
+              "prompt": "There is no doubt that there lived brave men before Agamemnon.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex03",
+              "prompt": "Who is there so base as not to love his country?",
+              "key": "TODO"
+            },
+            {
+              "id": "ex04",
+              "prompt": "It is owing to the gods that we did not die of starvation.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex05",
+              "prompt": "Do not refuse to help those who have benefited the state.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex06",
+              "prompt": "I had no doubt that they wished to deceive me.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex07",
+              "prompt": "Our men could hardly be restrained from making the assault at once.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex08",
+              "prompt": "I easily prevented the slaves from reporting this to Caius.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex09",
+              "prompt": "There is no doubt that this news will cause great panic to the citizens.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex10",
+              "prompt": "It is impossible for us to save the state.",
               "key": "TODO"
             }
           ]
@@ -8257,7 +8492,7 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "TODO",
+              "prompt": "In this year the Gauls, under the leadership of Brennus, crossed the Alps, and threatened Rome with war. It is said that they were provoked by certain Roman ambassadors, who violated international law by taking part in a battle fought between the Gauls and Etruscans. As the Senate refused to punish the ambassadors, the Gauls vowed with the help of the gods to avenge this wrong, and set out for Rome. At the river Allia they won a great victory over the Romans, nor were they afterwards opposed. They were greatly amazed at no one trying to prevent their entering Rome, and stopped some time outside the walls.",
               "key": "TODO"
             }
           ]
@@ -8981,7 +9216,7 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "At length, on the day appointed, they marched several miles until they came to the fatal pass. When they found this beset by the enemy, and all their attacks made no impression, they first tried to discover some other path by which they could ascend the mountains; then, almost in despair, they determined to make a dash for the coast, for this purpose dividing their forces into two divisions. Demosthenes was",
+              "prompt": "At length, on the day appointed, they marched several miles until they came to the fatal pass. When they found this beset by the enemy, and all their attacks made no impression, they first tried to discover some other path by which they could ascend the mountains; then, almost in despair, they determined to make a dash for the coast, for this purpose dividing their forces into two divisions. Demosthenes was speedily overtaken and surrounded. Nicias met the enemy while crossing a river on the sixth day after he had left Syracuse. But, since his men had found no water to drink for many hours, they could not be restrained from rushing into the water, even when it was red with the blood of their comrades. All order being thus lost, Nicias surrendered at discretion. He and Demosthenes, being condemned to death, died by poison; the rest of the Athenians were kept in the stone quarries at Syracuse.",
               "key": "TODO"
             }
           ]
@@ -9017,7 +9252,7 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "It was already dawning when the general gave the signal, promising a great reward to the first man who climbed the",
+              "prompt": "It was already dawning when the general gave the signal, promising a great reward to the first man who climbed the walls. No one indeed resisted them as they entered the city, where the walls had been broken down, or climbed the walls by ladders. As soon as the shouting showed that the city had been taken the Asiatics all left their posts, and sought refuge in the citadel. The general allowed his men to plunder the town, partly because he was incensed with the inhabitants, and partly because the soldiers had hitherto always been restrained from plundering captured cities, and he wished them at last to have some reward for their valour. He was indeed accused of having done it to satisfy a grudge.",
               "key": "TODO"
             }
           ]
@@ -10591,7 +10826,7 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "(*Turn into Or. Obl. after a Historic tense*) I might have gone to Spain, where I should have had my brother to share my labours, and Hasdrubal instead of Hannibal for my foe. But hearing as I sailed along the coast of the arrival of the enemy in Gaul, I landed immediately, sent on my cavalry before, and moved my camp up to the Rhone. I am anxious to try whether Carthage in the last twenty years has produced a new race of citizens, or whether these are the same men whom we held so cheap when we let them go from Eryx. Would that this contest were for honour merely, not for very life! But you are fighting for Italy itself, and for your homes; nor is there another army in your rear to bar the enemy's way if you fail to conquer him. Let each one of you consider that the Senate is watching him, and that the fate of Rome depends upon his valour. Even his private enemies showed by their applause that they trusted him.",
+              "prompt": "(*Turn into Or. Obl. after a Historic tense*) I might have gone to Spain, where I should have had my brother to share my labours, and Hasdrubal instead of Hannibal for my foe. But hearing as I sailed along the coast of the arrival of the enemy in Gaul, I landed immediately, sent on my cavalry before, and moved my camp up to the Rhone. I am anxious to try whether Carthage in the last twenty years has produced a new race of citizens, or whether these are the same men whom we held so cheap when we let them go from Eryx. Would that this contest were for honour merely, not for very life! But you are fighting for Italy itself, and for your homes; nor is there another army in your rear to bar the enemy's way if you fail to conquer him. Let each one of you consider that the Senate is watching him, and that the fate of Rome depends upon his valour.",
               "key": "TODO"
             }
           ]

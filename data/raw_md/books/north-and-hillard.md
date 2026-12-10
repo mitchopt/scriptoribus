@@ -2429,7 +2429,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 54 [B]
 
-**Prompt:** At daybreak Leonidas perceived that he had been surrounded by the enemy. Nevertheless, being endowed with great bravery, he resolved to engage in battle and die for his country. Having praised the allies, he sent them all to their homes. Many of the Spartans also he wished to dismiss, but they all
+**Prompt:** At daybreak Leonidas perceived that he had been surrounded by the enemy. Nevertheless, being endowed with great bravery, he resolved to engage in battle and die for his country. Having praised the allies, he sent them all to their homes. Many of the Spartans also he wished to dismiss, but they all said they would never leave their king. At length Leonidas perceived that the enemy were approaching, and drew up his men in line of battle to withstand their attack. They all knew that the enemy's forces were so great that there was no hope of escape; but they fought bravely for many hours, and all to a man were killed.
 **Key:** TODO
 
 ### Exercise 55 [B]
@@ -3584,7 +3584,37 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 111 [B]
 
-**Prompt:** TODO
+**Prompt:** Is it easier to command or to obey?
+**Key:** TODO
+
+**Prompt:** Have you seen the horse which I gave your brother?
+**Key:** TODO
+
+**Prompt:** How many times have you been to France?
+**Key:** TODO
+
+**Prompt:** Surely you do not think me worthy of blame?
+**Key:** TODO
+
+**Prompt:** They did not ask you to go to Rome, did they?
+**Key:** TODO
+
+**Prompt:** How large is the house in which you live?
+**Key:** TODO
+
+**Prompt:** Which of these two books do you prefer?
+**Key:** TODO
+
+**Prompt:** Why do you prefer England to France?
+**Key:** TODO
+
+**Prompt:** What plan have you formed now?
+**Key:** TODO
+
+**Prompt:** How great is the army of the enemy, and who commands it?
+**Key:** TODO
+
+**Prompt:** Where did you buy this horse? Where did you send the letter? Where did these ships come from?
 **Key:** TODO
 
 ## Inirect Questions
@@ -3834,7 +3864,62 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 128
 
-**Prompt:** TODO
+**Info:**
+1. In using oportet there is the same difficulty as in using debeo. In English we say, "*I ought to have come,*" expressing the Perfect tense in the Infinitive. In Latin the tense must be expressed in the modal verb, not in the following Infinitive; *e.g.* **Debui** venire *or* **oportuit** me venire. There is the same difference in the use of possum; *e.g.* **Potui** hoc facere = *I might have done this.*
+2. Remember that *se* refers to the subject of the sentence. An impersonal verb has no subject, and therefore cannot be followed directly by *se*; *e.g.* *He was ashamed* = **eum** puduit. If, however, the impersonal is used in an indirect statement *se* must be used for the third person, because it refers to the subject of the verb of saying; *e.g.* Dixit se pudere = *He said he was ashamed.* See Rule 7, p. 40.
+
+**Prompt:** I repented of my crime.
+**Key:** TODO
+
+**Prompt:** Do you pity the prisoner?
+**Key:** TODO
+
+**Prompt:** They are weary of life.
+**Key:** TODO
+
+**Prompt:** He was ashamed of his deed.
+**Key:** TODO
+
+**Prompt:** It becomes us to do this.
+**Key:** TODO
+
+**Prompt:** You ought to speak.
+**Key:** TODO
+
+**Prompt:** You ought to have spoken.
+**Key:** TODO
+
+**Prompt:** It is lawful for us to use arms.
+**Key:** TODO
+
+**Prompt:** Do not repent of your deed.
+**Key:** TODO
+
+**Prompt:** You may go away.
+**Key:** TODO
+
+**Prompt:** You might have gone away.
+**Key:** TODO
+
+**Prompt:** We are resolved to banish the kings.
+**Key:** TODO
+
+**Prompt:** It happened that the king was killed.
+**Key:** TODO
+
+**Prompt:** It is the lot of all men to die.
+**Key:** TODO
+
+**Prompt:** You ought not to be ashamed of your friend.
+**Key:** TODO
+
+**Prompt:** You might have pleased the gods.
+**Key:** TODO
+
+**Prompt:** It is our duty to fight.
+**Key:** TODO
+
+**Prompt:** I happened to be present.
 **Key:** TODO
 
 ### Exercise 129 [A]
@@ -4692,7 +4777,37 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 171 [B]
 
-**Prompt:** TODO
+**Prompt:** It was owing to Horatius that Rome was not taken.
+**Key:** TODO
+
+**Prompt:** The soldiers must be prevented from plundering the town.
+**Key:** TODO
+
+**Prompt:** The general could hardly prevent his men from burning the houses.
+**Key:** TODO
+
+**Prompt:** Let not fear deter you from speaking the truth.
+**Key:** TODO
+
+**Prompt:** You ought to forbid the fleet to set sail.
+**Key:** TODO
+
+**Prompt:** Was it not due to our king that we did not perish?
+**Key:** TODO
+
+**Prompt:** The tribunes were able to prevent laws from being passed.
+**Key:** TODO
+
+**Prompt:** The ambassadors were the cause of peace not being made.
+**Key:** TODO
+
+**Prompt:** By surrendering the city to the enemy, we prevented the inhabitants from dying of hunger.
+**Key:** TODO
+
+**Prompt:** You prevented them by your threats from speaking the truth.
+**Key:** TODO
+
+**Prompt:** Did you not refuse to supply the army with provisions?
 **Key:** TODO
 
 ### Exercise 172 [A]
@@ -4732,7 +4847,34 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 173 [B]
 
-**Prompt:** TODO
+**Prompt:** It is impossible that you have not heard this.
+**Key:** TODO
+
+**Prompt:** There is no doubt that there lived brave men before Agamemnon.
+**Key:** TODO
+
+**Prompt:** Who is there so base as not to love his country?
+**Key:** TODO
+
+**Prompt:** It is owing to the gods that we did not die of starvation.
+**Key:** TODO
+
+**Prompt:** Do not refuse to help those who have benefited the state.
+**Key:** TODO
+
+**Prompt:** I had no doubt that they wished to deceive me.
+**Key:** TODO
+
+**Prompt:** Our men could hardly be restrained from making the assault at once.
+**Key:** TODO
+
+**Prompt:** I easily prevented the slaves from reporting this to Caius.
+**Key:** TODO
+
+**Prompt:** There is no doubt that this news will cause great panic to the citizens.
+**Key:** TODO
+
+**Prompt:** It is impossible for us to save the state.
 **Key:** TODO
 
 ### Exercise 174 [A]
@@ -4742,7 +4884,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 175 [B]
 
-**Prompt:** TODO
+**Prompt:** In this year the Gauls, under the leadership of Brennus, crossed the Alps, and threatened Rome with war. It is said that they were provoked by certain Roman ambassadors, who violated international law by taking part in a battle fought between the Gauls and Etruscans. As the Senate refused to punish the ambassadors, the Gauls vowed with the help of the gods to avenge this wrong, and set out for Rome. At the river Allia they won a great victory over the Romans, nor were they afterwards opposed. They were greatly amazed at no one trying to prevent their entering Rome, and stopped some time outside the walls.
 **Key:** TODO
 
 ## Exercises for Revision VI
@@ -5128,7 +5270,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 195 [A]
 
-**Prompt:** At length, on the day appointed, they marched several miles until they came to the fatal pass. When they found this beset by the enemy, and all their attacks made no impression, they first tried to discover some other path by which they could ascend the mountains; then, almost in despair, they determined to make a dash for the coast, for this purpose dividing their forces into two divisions. Demosthenes was
+**Prompt:** At length, on the day appointed, they marched several miles until they came to the fatal pass. When they found this beset by the enemy, and all their attacks made no impression, they first tried to discover some other path by which they could ascend the mountains; then, almost in despair, they determined to make a dash for the coast, for this purpose dividing their forces into two divisions. Demosthenes was speedily overtaken and surrounded. Nicias met the enemy while crossing a river on the sixth day after he had left Syracuse. But, since his men had found no water to drink for many hours, they could not be restrained from rushing into the water, even when it was red with the blood of their comrades. All order being thus lost, Nicias surrendered at discretion. He and Demosthenes, being condemned to death, died by poison; the rest of the Athenians were kept in the stone quarries at Syracuse.
 **Key:** TODO
 
 ### Exercise 196 [A]
@@ -5143,7 +5285,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 198 [B]
 
-**Prompt:** It was already dawning when the general gave the signal, promising a great reward to the first man who climbed the
+**Prompt:** It was already dawning when the general gave the signal, promising a great reward to the first man who climbed the walls. No one indeed resisted them as they entered the city, where the walls had been broken down, or climbed the walls by ladders. As soon as the shouting showed that the city had been taken the Asiatics all left their posts, and sought refuge in the citadel. The general allowed his men to plunder the town, partly because he was incensed with the inhabitants, and partly because the soldiers had hitherto always been restrained from plundering captured cities, and he wished them at last to have some reward for their valour. He was indeed accused of having done it to satisfy a grudge.
 **Key:** TODO
 
 ### Exercise 199 [B]
@@ -5951,7 +6093,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 254 [B]
 
-**Prompt:** (*Turn into Or. Obl. after a Historic tense*) I might have gone to Spain, where I should have had my brother to share my labours, and Hasdrubal instead of Hannibal for my foe. But hearing as I sailed along the coast of the arrival of the enemy in Gaul, I landed immediately, sent on my cavalry before, and moved my camp up to the Rhone. I am anxious to try whether Carthage in the last twenty years has produced a new race of citizens, or whether these are the same men whom we held so cheap when we let them go from Eryx. Would that this contest were for honour merely, not for very life! But you are fighting for Italy itself, and for your homes; nor is there another army in your rear to bar the enemy's way if you fail to conquer him. Let each one of you consider that the Senate is watching him, and that the fate of Rome depends upon his valour. Even his private enemies showed by their applause that they trusted him.
+**Prompt:** (*Turn into Or. Obl. after a Historic tense*) I might have gone to Spain, where I should have had my brother to share my labours, and Hasdrubal instead of Hannibal for my foe. But hearing as I sailed along the coast of the arrival of the enemy in Gaul, I landed immediately, sent on my cavalry before, and moved my camp up to the Rhone. I am anxious to try whether Carthage in the last twenty years has produced a new race of citizens, or whether these are the same men whom we held so cheap when we let them go from Eryx. Would that this contest were for honour merely, not for very life! But you are fighting for Italy itself, and for your homes; nor is there another army in your rear to bar the enemy's way if you fail to conquer him. Let each one of you consider that the Senate is watching him, and that the fate of Rome depends upon his valour.
 **Key:** TODO
 
 ### Exercise 255 [A]
