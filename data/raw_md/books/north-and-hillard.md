@@ -952,7 +952,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** The enemy were so many that all our men were afraid.
 **Key:** Tot erant hostēs ut nostrī omnēs timērent.
 
-**Prompt:** He escaped so quickly that no one 1 could catch him.
+**Prompt:** He escaped so quickly that no one could catch him.
 **Key:** Tam celeriter effūgit ut nēmō eum capere posset.
 
 **Prompt:** The battle was fought so fiercely that all the soldiers were killed.
@@ -1403,7 +1403,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** He was thought to be a good general.
 **Key:** TODO
 
-**Prompt:** It is the duty of 1 all soldiers to be willing to die for their country.
+**Prompt:** It is the duty of all soldiers to be willing to die for their country.
 **Key:** TODO
 
 **Prompt:** Cease to be idle, and learn to work.
@@ -1578,7 +1578,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Having conquered the enemy the general returned home.
 **Key:** TODO
 
-**Prompt:** Having summoned the citizens he spoke as follows.1
+**Prompt:** Having summoned the citizens he spoke as follows.
 **Key:** TODO
 
 **Prompt:** The soldiers having been captured gave up their arms.
@@ -1951,7 +1951,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** In the country. At home. From Asia. From Athens. In summer. In the night. All night.
 **Key:** TODO
 
-**Prompt:** He sent the forces to Labienus in the camp.1
+**Prompt:** He sent the forces to Labienus in the camp.
 **Key:** TODO
 
 **Prompt:** Augustus died at Nola (when) 70 years old.
@@ -2039,7 +2039,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** On the fifth day a storm arose and compelled us to go to the harbour of Tarentum.
 **Key:** TODO
 
-**Prompt:** Will you come to see my house at Florence ?1
+**Prompt:** Will you come to see my house at Florence?
 **Key:** TODO
 
 **Prompt:** I am now 19 years old, and have never gone to Athens.
@@ -2062,7 +2062,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** They stayed in the country all the summer, and on the approach of winter returned to the city.
 **Key:** TODO
 
-**Prompt:** My friends came from Athens to see me at Corinth.1
+**Prompt:** My friends came from Athens to see me at Corinth.
 **Key:** TODO
 
 **Prompt:** He left the camp at sunset and went to the nearest pown with one companion.
@@ -2132,7 +2132,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 43 [B]
 
-**Prompt:** Let us feed on the same food as 1 the soldiers.
+**Prompt:** Let us feed on the same food as the soldiers.
 **Key:** TODO
 
 **Prompt:** He is much more like you than Caesar (is).
@@ -2150,7 +2150,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** On the march we saw more friends than enemies.
 **Key:** TODO
 
-**Prompt:** No walls are higher than those of 2 Babylon.
+**Prompt:** No walls are higher than those of Babylon.
 **Key:** TODO
 
 **Prompt:** I admire this house much more than that.
@@ -2550,7 +2550,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Caesar has always been considered the greatest of the Romans.
 **Key:** TODO
 
-**Prompt:** The Gauls have too much eloquence and too little wisdom. •
+**Prompt:** The Gauls have too much eloquence and too little wisdom.
 **Key:** TODO
 
 **Prompt:** They said that the Helvetii were the greatest nation in the whole of Gaul.
@@ -2565,7 +2565,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** You, who have some love for your country, ought not to do this.
 **Key:** TODO
 
-**Prompt:** He was the first to march 1 into this part of the country.
+**Prompt:** He was the first to march into this part of the country.
 **Key:** TODO
 
 **Prompt:** I do not consider Crassus the greatest man in our country.
@@ -2605,7 +2605,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Having been put in command of a legion, he took part in many battles in Gaul.
 **Key:** TODO
 
-**Prompt:** The cavalry pressed the Gauls hard in their flight.1
+**Prompt:** The cavalry pressed the Gauls hard in their flight.
 **Key:** TODO
 
 **Prompt:** A thousand Gauls threw themselves in our way, and we scarcely held our ground against them
@@ -2659,7 +2659,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 63 [A]
 
-**Prompt:** The Greeks valued their liberty so highly that they determined to resist the Persians and never¹ yield to them. Themistocles was put in command of the Greek forces. By his advice the Greeks trusted to their ships, and fought the Persians² by sea. The Greek fleet was near the island of Salamis,³ and most of the leaders wished to withdraw from this place, and leave Athens in the hands of the Persians; for they valued their own safety more than the city of Athens. Then Themistocles declared that he and the Athenians⁴ would sail to Athens with the fleet of two hundred ships. But he was not able to persuade the others
+**Prompt:** The Greeks valued their liberty so highly that they determined to resist the Persians and never yield to them. Themistocles was put in command of the Greek forces. By his advice the Greeks trusted to their ships, and fought the Persians by sea. The Greek fleet was near the island of Salamis, and most of the leaders wished to withdraw from this place, and leave Athens in the hands of the Persians; for they valued their own safety more than the city of Athens. Then Themistocles declared that he and the Athenians would sail to Athens with the fleet of two hundred ships. But he was not able to persuade the others
 **Key:** TODO
 
 ### Exercise 64 [A]
@@ -2689,7 +2689,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 69 [B]
 
-**Prompt:** The kings of England and Germany declared war against Philip, 1 king of France. They felt sure that they would conquer him, on account of the number 2 of their troops, and because they held the French forces in small esteem. Nevertheless he defeated them in a great battle at Bovinium. It was a desperate battle, 3 and all showed the greatest bravery. It was observed that a certain priest had killed great numbers 2 of the enemy. The weapon which he used was an iron club. He had chosen this because he declared that a priest ought not to shed human blood, 4 and by this means his enemies died from the violence of the blow.
+**Prompt:** The kings of England and Germany declared war against Philip, king of France. They felt sure that they would conquer him, on account of the number of their troops, and because they held the French forces in small esteem. Nevertheless he defeated them in a great battle at Bovinium. It was a desperate battle, and all showed the greatest bravery. It was observed that a certain priest had killed great numbers of the enemy. The weapon which he used was an iron club. He had chosen this because he declared that a priest ought not to shed human blood, and by this means his enemies died from the violence of the blow.
 **Key:** TODO
 
 ### Exercise 70 [B]
@@ -2814,7 +2814,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Come to me, and do not be afraid.
 **Key:** TODO
 
-**Prompt:** Do not let us help our enemies or 1 injure our friends.
+**Prompt:** Do not let us help our enemies or injure our friends.
 **Key:** TODO
 
 **Prompt:** Let them remain where they are.
@@ -2999,7 +2999,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 83 [B]
 
-**Prompt:** On the next day the English advanced by forced marches with the intention of 1 attacking the French off their guard. But the latter had already learnt by means of 2 spies that the English were advancing, and had taken up their position on the top of a mound. When the English came within range, the archers began to shoot their arrows at the enemy. But the French general told his men not to fire back, but to allow the English to approach the bottom of the mound. When they were a few paces distant, he ordered his men not to wait any longer, but to get ready their arms. Then when the signal was given the French charged with such force that the English were routed and took to flight.
+**Prompt:** On the next day the English advanced by forced marches with the intention of attacking the French off their guard. But the latter had already learnt by means of spies that the English were advancing, and had taken up their position on the top of a mound. When the English came within range, the archers began to shoot their arrows at the enemy. But the French general told his men not to fire back, but to allow the English to approach the bottom of the mound. When they were a few paces distant, he ordered his men not to wait any longer, but to get ready their arms. Then when the signal was given the French charged with such force that the English were routed and took to flight.
 **Key:** TODO
 
 ### Exercise 84
@@ -3139,7 +3139,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Even safety will not induce me to live far from the city.
 **Key:** TODO
 
-**Prompt:** This land abounds in all kinds of  riches.
+**Prompt:** This land abounds in all kinds of riches.
 **Key:** TODO
 
 **Prompt:** We were compelled not only to depart from the city, but also to give up all our goods.
@@ -3241,7 +3241,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 92 [A]
 
-**Prompt:** Eurystheus then set¹ Hercules the eleventh labour, which was harder than those which we have mentioned above. For he ordered him to take away the golden apples from the gardens of the Hesperides.² These were nymphs of remarkable beauty, who lived in a distant land, and some golden apples had been entrusted³ to them by Juno. Many men had before this tried to take away these apples; but it was a difficult thing to do,⁴ for the garden in which the apples were was surrounded by a high wall on all sides. Moreover a dragon,⁵ which had a hundred heads, guarded the gate of the garden carefully by day and night.
+**Prompt:** Eurystheus then set Hercules the eleventh labour, which was harder than those which we have mentioned above. For he ordered him to take away the golden apples from the gardens of the Hesperides. These were nymphs of remarkable beauty, who lived in a distant land, and some golden apples had been entrusted to them by Juno. Many men had before this tried to take away these apples; but it was a difficult thing to do, for the garden in which the apples were was surrounded by a high wall on all sides. Moreover a dragon, which had a hundred heads, guarded the gate of the garden carefully by day and night.
 **Key:** TODO
 
 ### Exercise 93 [A]
@@ -3256,7 +3256,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 95 [B]
 
-**Prompt:** Louis could not at this time besiege Tunis,¹ because he had not received reinforcements from his brother Charles,¹ King of Sicily; and meanwhile his army was attacked by a disease which carried off the greater part of his soldiers in a few days. The king himself was seized with the disease, and felt that he would die of it. But, to sustain the courage of his soldiers, he performed all the duties of a king, and attended in every way to the safety of the camp. But at last he was compelled to remain within his tent, and before long² died, after telling his men never to abandon the siege.
+**Prompt:** Louis could not at this time besiege Tunis, because he had not received reinforcements from his brother Charles, King of Sicily; and meanwhile his army was attacked by a disease which carried off the greater part of his soldiers in a few days. The king himself was seized with the disease, and felt that he would die of it. But, to sustain the courage of his soldiers, he performed all the duties of a king, and attended in every way to the safety of the camp. But at last he was compelled to remain within his tent, and before long died, after telling his men never to abandon the siege.
 **Key:** TODO
 
 ### Exercise 96 [B]
@@ -3266,7 +3266,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 97 [B]
 
-**Prompt:** As the people of Veii¹ often made incursions² for the sake of plunder, the Romans were scarcely able to defend their own territories. Their soldiers went home to their fields in the spring to sow, and in the autumn to gather the harvest, at which times the Veientines did a great deal of harm to³ their lands. At last the Fabii promised the Senate that they would be under arms the whole year, and undertake the whole war themselves. The Senate thanked them, and going out from Rome they made a camp near the river Cremera. For a little time they checked the Veientines, but at length they were surrounded, and slaughtered to a man.
+**Prompt:** As the people of Veii often made incursions for the sake of plunder, the Romans were scarcely able to defend their own territories. Their soldiers went home to their fields in the spring to sow, and in the autumn to gather the harvest, at which times the Veientines did a great deal of harm to their lands. At last the Fabii promised the Senate that they would be under arms the whole year, and undertake the whole war themselves. The Senate thanked them, and going out from Rome they made a camp near the river Cremera. For a little time they checked the Veientines, but at length they were surrounded, and slaughtered to a man.
 **Key:** TODO
 
 ### Exercise 98 [B]
@@ -3436,7 +3436,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** He gave the signal for crossing the river.
 **Key:** TODO
 
-**Prompt:** In our zeal for pursuing the cavalry we advanced too far. 1
+**Prompt:** In our zeal for pursuing the cavalry we advanced too far.
 **Key:** TODO
 
 **Prompt:** For learning one needs talent and a great desire of knowledge.
@@ -3517,7 +3517,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** The story is easy to tell.
 **Key:** TODO
 
-**Prompt:** .9. Send men to give an answer.
+**Prompt:** Send men to give an answer.
 **Key:** TODO
 
 **Prompt:** He spoke with a voice difficult to hear.
@@ -3527,7 +3527,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 106 [A]
 
-**Prompt:** Our men saw that they were surrounded on all sides; and no opportunity being left for retreating, they resolved to charge with all their might in the hope of striking terror into the enemy. They knew that they had been brought into these dangers by delaying too long before, and they hoped that by fighting bravely now they would force the enemy to give ground. Therefore, when the signal for advance was given, they ran forward with a loud shout against that part of the line which seemed weakest. The enemy were thrown into such confusion³ by this unexpected attack that their line was broken at once, and no one resisted our charge.
+**Prompt:** Our men saw that they were surrounded on all sides; and no opportunity being left for retreating, they resolved to charge with all their might in the hope of striking terror into the enemy. They knew that they had been brought into these dangers by delaying too long before, and they hoped that by fighting bravely now they would force the enemy to give ground. Therefore, when the signal for advance was given, they ran forward with a loud shout against that part of the line which seemed weakest. The enemy were thrown into such confusion by this unexpected attack that their line was broken at once, and no one resisted our charge.
 **Key:** TODO
 
 ### Exercise 107 [A]
@@ -3542,7 +3542,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 109 [B]
 
-**Prompt:** The Athenians hoped that a Spartan army would march into Boeotia, and had taken no measures 3 to save their families and property. Therefore they saw with the utmost fear and dismay that the Barbarians were advancing with all their forces for the sake of attacking their city. It was evident that in six days Xerxes would be at Athens, and this seemed a very short time for removing the population of a whole city. But they knew that it was of the greatest importance to them to accomplish this, and before his arrival they had safely removed all who were willing to leave their homes. Some were taken to Aegina, others to Troezen; 5 but many could not be induced to proceed farther than Salamis.
+**Prompt:** The Athenians hoped that a Spartan army would march into Boeotia, and had taken no measures to save their families and property. Therefore they saw with the utmost fear and dismay that the Barbarians were advancing with all their forces for the sake of attacking their city. It was evident that in six days Xerxes would be at Athens, and this seemed a very short time for removing the population of a whole city. But they knew that it was of the greatest importance to them to accomplish this, and before his arrival they had safely removed all who were willing to leave their homes. Some were taken to Aegina, others to Troezen; but many could not be induced to proceed farther than Salamis.
 **Key:** TODO
 
 ## Direct Questions
@@ -3778,19 +3778,19 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 117 [B]
 
-**Prompt:** 1.. I could not discover his reason for saying that,
+**Prompt:** I could not discover his reason for saying that,
 **Key:** TODO
 
-**Prompt:** 2.. We cannot find out the size of the enemy's camp.
+**Prompt:** We cannot find out the size of the enemy's camp.
 **Key:** TODO
 
-**Prompt:** I did not tell him by what road we should march. -
+**Prompt:** I did not tell him by what road we should march.
 **Key:** TODO
 
 **Prompt:** The generals did not inform the soldiers of their decision.
 **Key:** TODO
 
-**Prompt:** Spies were sent forward to learn what was going on in the enemy's camp.  $\langle$
+**Prompt:** Spies were sent forward to learn what was going on in the enemy's camp.
 **Key:** TODO
 
 **Prompt:** Can you tell me how many miles the town of Veii is distant from Rome?.
@@ -3820,7 +3820,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 120 [A]
 
-**Prompt:** The story is told of King Tarquin that he once determined to add new companies¹ to the Roman knights. Attius the augur said it could not be done. Moved by anger the king demanded that he should show by a sign what the gods wished. Attius replied that he would tell the king what he had in his mind. But Tarquin said, "Tell me rather whether that which I have in my mind can be done." "It can be done," said Attius. Then the king bade him cut a whetstone² in two, for he said he was thinking of that. Without any delay (so they relate³) Attius cleft it with a razor.4
+**Prompt:** The story is told of King Tarquin that he once determined to add new companies to the Roman knights. Attius the augur said it could not be done. Moved by anger the king demanded that he should show by a sign what the gods wished. Attius replied that he would tell the king what he had in his mind. But Tarquin said, "Tell me rather whether that which I have in my mind can be done." "It can be done," said Attius. Then the king bade him cut a whetstone in two, for he said he was thinking of that. Without any delay (so they relate) Attius cleft it with a razor.
 **Key:** TODO
 
 ### Exercise 121 [B]
@@ -3852,7 +3852,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 126 [B]
 
-**Prompt:** Solon, the wisest of the Athenians, went once to visit Croesus at Sardis.¹ You have all heard how these two men became friends, and discussed many things together.² But the story is worthy of² being told again. Croesus considered that that man was most fortunate who had great power and riches, and who could do whatever he wished; and he thought that he himself was such a man. He therefore showed Solon all his gold and silver, and told him how many nations he ruled. He then asked him whom he considered the happiest of mortals. He was sure that Solon would answer that he who ruled the city of Sardis and such a great kingdom was the happiest. But Solon replied that two young men, Cleobis and Biton, were the most happy.
+**Prompt:** Solon, the wisest of the Athenians, went once to visit Croesus at Sardis. You have all heard how these two men became friends, and discussed many things together. But the story is worthy of being told again. Croesus considered that that man was most fortunate who had great power and riches, and who could do whatever he wished; and he thought that he himself was such a man. He therefore showed Solon all his gold and silver, and told him how many nations he ruled. He then asked him whom he considered the happiest of mortals. He was sure that Solon would answer that he who ruled the city of Sardis and such a great kingdom was the happiest. But Solon replied that two young men, Cleobis and Biton, were the most happy.
 **Key:** TODO
 
 ### Exercise 127 [B]
@@ -4040,7 +4040,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** You have a chief mindful of others, forgetful of self.
 **Key:** TODO
 
-**Prompt:** Pity a man suffering undeservedly.1
+**Prompt:** Pity a man suffering undeservedly.
 **Key:** TODO
 
 **Prompt:** He was charged with treachery.
@@ -4290,7 +4290,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 147 [A]
 
-**Prompt:** Hannibal first crossed the Pyrenees¹ with an army of fifty thousand foot soldiers and nine thousand horse, without any difficulty. No Roman army appeared to hinder his march. He reached the Rhone safely, and found no Romans to oppose him. The Gauls, however, were prepared to bar his way, and Scipio, the Roman general, had arrived at Massilia; so Hannibal determined to cross the river without delay. He ordered such boats as were ready to be brought to him, and trees to be cut down from which to build others. In two days the boats were ready, but the Gauls were drawn up on the opposite bank to prevent the landing. Accordingly Hannibal sent a large number of his men some miles up the river, ordering them to cross and attack the Gauls in the rear upon a given signal.
+**Prompt:** Hannibal first crossed the Pyrenees with an army of fifty thousand foot soldiers and nine thousand horse, without any difficulty. No Roman army appeared to hinder his march. He reached the Rhone safely, and found no Romans to oppose him. The Gauls, however, were prepared to bar his way, and Scipio, the Roman general, had arrived at Massilia; so Hannibal determined to cross the river without delay. He ordered such boats as were ready to be brought to him, and trees to be cut down from which to build others. In two days the boats were ready, but the Gauls were drawn up on the opposite bank to prevent the landing. Accordingly Hannibal sent a large number of his men some miles up the river, ordering them to cross and attack the Gauls in the rear upon a given signal.
 **Key:** TODO
 
 ### Exercise 148 [B]
@@ -4430,7 +4430,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 153 [A]
 
-**Prompt:** While the Romans were waging war against the Samnites 1 their general Postumius tried to lead an army into Samnium through a narrow pass. There is in the midst of this pass a broad and open plain, but in order to reach it an army must enter a narrow defile, and afterwards either it must go back by the same way or must get out by a still narrower defile into Samnium. The Romans reached the open plain, but attempting to proceed they could not escape, for meanwhile the Samnites had blocked both the defiles. To escape they had to climb the mountains, and having tried to do this many times in vain they had to fortify a camp where they were.
+**Prompt:** While the Romans were waging war against the Samnites their general Postumius tried to lead an army into Samnium through a narrow pass. There is in the midst of this pass a broad and open plain, but in order to reach it an army must enter a narrow defile, and afterwards either it must go back by the same way or must get out by a still narrower defile into Samnium. The Romans reached the open plain, but attempting to proceed they could not escape, for meanwhile the Samnites had blocked both the defiles. To escape they had to climb the mountains, and having tried to do this many times in vain they had to fortify a camp where they were.
 **Key:** TODO
 
 ### Exercise 154 [B]
@@ -4489,7 +4489,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** As the camp was not yet fortified, they were afraid of being attacked by the barbarians.
 **Key:** TODO
 
-**Prompt:** Though 1 he was not afraid to die, he wished to live as long as possible.
+**Prompt:** Though he was not afraid to die, he wished to live as long as possible.
 **Key:** TODO
 
 **Prompt:** Fearing that the ships would not be able to keep on their course they returned to the harbour.
@@ -4561,7 +4561,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 159 [B]
 
-**Prompt:** A peasant on the point of death¹ summoned his sons, and told them that the end of his life was near. "My sons," he said, "I am not afraid that you will disobey my commands, or forget me when I am dead.² I therefore bid you work diligently in my vineyard, for by doing this you will discover great riches." When the old man died, his sons remembered his words, and began to dig up the soil with all their might, hoping to find great riches concealed there. Soon however they were afraid that they had been deceived, for they could find neither gold nor silver; and at first they regretted their labour. But at last they discovered what their father had intended, for by carefully digging up the ground, they made it so fertile that it produced excellent vines.
+**Prompt:** A peasant on the point of death summoned his sons, and told them that the end of his life was near. "My sons," he said, "I am not afraid that you will disobey my commands, or forget me when I am dead. I therefore bid you work diligently in my vineyard, for by doing this you will discover great riches." When the old man died, his sons remembered his words, and began to dig up the soil with all their might, hoping to find great riches concealed there. Soon however they were afraid that they had been deceived, for they could find neither gold nor silver; and at first they regretted their labour. But at last they discovered what their father had intended, for by carefully digging up the ground, they made it so fertile that it produced excellent vines.
 **Key:** TODO
 
 ## Causal Clauses
@@ -4649,7 +4649,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 163 [B]
 
-**Prompt:** Some Irishmen had been brought to trial on the charge of stirring up a revolution² in their country. They asserted that they had done nothing contrary to the law of nations, since the English were oppressing their land, and they themselves were only trying to free her from an unjust dominion.³ Under these circumstances they declared that they by no means repented of their deed, especially because they had shown that it was not easy to govern Irishmen against their will. These words displeased many who were present; but since the prisoners were young, and had never before been accused of any crime, they were spared.
+**Prompt:** Some Irishmen had been brought to trial on the charge of stirring up a revolution in their country. They asserted that they had done nothing contrary to the law of nations, since the English were oppressing their land, and they themselves were only trying to free her from an unjust dominion. Under these circumstances they declared that they by no means repented of their deed, especially because they had shown that it was not easy to govern Irishmen against their will. These words displeased many who were present; but since the prisoners were young, and had never before been accused of any crime, they were spared.
 **Key:** TODO
 
 ## Exercises for Revision V
@@ -4661,7 +4661,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 165 [A]
 
-**Prompt:** A great plague had broken out  in the city, and many of the people,  both rich and poor, had perished. A great number of those who survived, who had neither wives nor children, resolved to leave the city and sail away to discover new lands. They pitied those whom they were leaving behind, but they knew that they could not help them. Accordingly they set sail by night, and meeting with a favourable wind, were many miles away from the city before dawn. They did not know to what lands they would come, but they had resolved to sail towards the west.
+**Prompt:** A great plague had broken out in the city, and many of the people, both rich and poor, had perished. A great number of those who survived, who had neither wives nor children, resolved to leave the city and sail away to discover new lands. They pitied those whom they were leaving behind, but they knew that they could not help them. Accordingly they set sail by night, and meeting with a favourable wind, were many miles away from the city before dawn. They did not know to what lands they would come, but they had resolved to sail towards the west.
 **Key:** TODO
 
 ### Exercise 166 [B]
@@ -4896,7 +4896,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 177 [A]
 
-**Prompt:** Antiochus greeted the Roman ambassadors on their arrival, and was stretching out his hand to Popilius; but the latter¹ gave him the despatches, and bade him read these first. After reading them through the king said he would consult his friends as to what ought to be done. But Popilius drew a circle round the king with a rod which he was carrying in his hand, and said, "Before you leave this circle² give me an answer to take to the Roman Senate." The king at first was on the point of refusing to obey the ambassador; but he knew that it would be to his advantage to keep the friendship of the Roman people, and at last replied that he would do what the Senate wished. Then at last Popilius stretched out his hand to the king as ³ to a friend and ally.
+**Prompt:** Antiochus greeted the Roman ambassadors on their arrival, and was stretching out his hand to Popilius; but the latter gave him the despatches, and bade him read these first. After reading them through the king said he would consult his friends as to what ought to be done. But Popilius drew a circle round the king with a rod which he was carrying in his hand, and said, "Before you leave this circle give me an answer to take to the Roman Senate." The king at first was on the point of refusing to obey the ambassador; but he knew that it would be to his advantage to keep the friendship of the Roman people, and at last replied that he would do what the Senate wished. Then at last Popilius stretched out his hand to the king as to a friend and ally.
 **Key:** TODO
 
 ### Exercise 178 [A]
@@ -4906,7 +4906,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 179 [B]
 
-**Prompt:** Elated by the rapid departure of the Roman fleet from Africa, the Carthaginians still more rejoiced on hearing of its destruction. They could now boast that they were "friends of the sea, and enemies of all who sailed on it." This being the case the Romans could not prevent them from transferring the war to Sicily, with all the land forces, with 140 elephants, and with a fleet to help the army. They made straight for that island, and, taking the field, prepared to ravage the open country. But the Romans, with unconquerable resolution, undertook  the construction of a new fleet, and within three months 220 new vessels had been built, and were ready for action.
+**Prompt:** Elated by the rapid departure of the Roman fleet from Africa, the Carthaginians still more rejoiced on hearing of its destruction. They could now boast that they were "friends of the sea, and enemies of all who sailed on it." This being the case the Romans could not prevent them from transferring the war to Sicily, with all the land forces, with 140 elephants, and with a fleet to help the army. They made straight for that island, and, taking the field, prepared to ravage the open country. But the Romans, with unconquerable resolution, undertook the construction of a new fleet, and within three months 220 new vessels had been built, and were ready for action.
 **Key:** TODO
 
 ### Exercise 180 [B]
@@ -5051,12 +5051,12 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 186 [A]
 
-**Prompt:** As soon as Demosthenes arrived with his armament before Syracuse, and joined 1 the army of Nicias, the siege was carried on with renewed vigour. 2 At first Nicias' want of energy 3 prevented even Demosthenes from making a direct 4 assault. But at length Nicias was persuaded to allow his men to assault the city in the night time. This attack had an unfortunate result. The Athenians, before they reached the walls of the Achradina, fell into confusion, and were not far from fighting with one another in the darkness. Demosthenes was obliged to sound a retreat. After this Nicias' counsel again prevailed, and they determined to reduce the city by famine.
+**Prompt:** As soon as Demosthenes arrived with his armament before Syracuse, and joined the army of Nicias, the siege was carried on with renewed vigour. At first Nicias' want of energy prevented even Demosthenes from making a direct assault. But at length Nicias was persuaded to allow his men to assault the city in the night time. This attack had an unfortunate result. The Athenians, before they reached the walls of the Achradina, fell into confusion, and were not far from fighting with one another in the darkness. Demosthenes was obliged to sound a retreat. After this Nicias' counsel again prevailed, and they determined to reduce the city by famine.
 **Key:** TODO
 
 ### Exercise 187 [B]
 
-**Prompt:** As soon as news reached him of William's  landing, Harold hastened southward by forced marches. Flushed  by their recent success, his men did not despair of victory, and spent the night before the battle in feasting and drinking. The battle was stubbornly contested  all day, and evening was approaching before it was clear which side  would win the day. At length, by feigning retreat, William enticed the enemy from their position, and the Norman cavalry made  great havoc in the ranks of the Saxon foot. But not until they saw their king fall, pierced through the eye by an arrow, did the Saxons take to flight. After his death they were routed, and fled in all directions.
+**Prompt:** As soon as news reached him of William's landing, Harold hastened southward by forced marches. Flushed by their recent success, his men did not despair of victory, and spent the night before the battle in feasting and drinking. The battle was stubbornly contested all day, and evening was approaching before it was clear which side would win the day. At length, by feigning retreat, William enticed the enemy from their position, and the Norman cavalry made great havoc in the ranks of the Saxon foot. But not until they saw their king fall, pierced through the eye by an arrow, did the Saxons take to flight. After his death they were routed, and fled in all directions.
 **Key:** TODO
 
 ### Exercise 188 [A]
@@ -5134,7 +5134,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** The enemy quietly surrounded us while we were sleeping.
 **Key:** TODO
 
-**Prompt:** Till Camillus be recalled we shall not prosper.1
+**Prompt:** Till Camillus be recalled we shall not prosper.
 **Key:** TODO
 
 **Prompt:** As long as the kings ruled in Rome no one enjoyed liberty.
@@ -5204,7 +5204,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** They were both harassed by the enemy, and were also afraid that their own men would desert.
 **Key:** TODO
 
-**Prompt:** Men generally 1 show themselves brave when danger threatens their country.
+**Prompt:** Men generally show themselves brave when danger threatens their country.
 **Key:** TODO
 
 **Prompt:** When I hear what has taken place I will write to you.
@@ -5219,7 +5219,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** No one left his post while the battle lasted.
 **Key:** TODO
 
-**Prompt:** If only the allies can hold out a little 2 longer, we shall be able to renew the fight.
+**Prompt:** If only the allies can hold out a little longer, we shall be able to renew the fight.
 **Key:** TODO
 
 **Prompt:** The soldiers refused to leave their posts, although the signal for retreat had been given.
@@ -5599,17 +5599,17 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 214 [A]
 
-**Prompt:** If after so great a victory the Gauls had immediately pursued the fugitives, Rome would certainly have been taken, so astonished and terrified were the citizens at the return of those who had escaped from the battle. The Gauls, however, not imagining the victory to be so great as it really was, gave way 1 to feasting and plundering the camp. Accordingly numbers, who wished to leave the city, had opportunity to escape, while those who remained were able to make preparations for defending the city. The latter, quitting the rest of the city, retired to the Capitol, which they fortified by strong ramparts; for they knew that if the Gauls attacked them they would need all their strength.
+**Prompt:** If after so great a victory the Gauls had immediately pursued the fugitives, Rome would certainly have been taken, so astonished and terrified were the citizens at the return of those who had escaped from the battle. The Gauls, however, not imagining the victory to be so great as it really was, gave way to feasting and plundering the camp. Accordingly numbers, who wished to leave the city, had opportunity to escape, while those who remained were able to make preparations for defending the city. The latter, quitting the rest of the city, retired to the Capitol, which they fortified by strong ramparts; for they knew that if the Gauls attacked them they would need all their strength.
 **Key:** TODO
 
 ### Exercise 215 [A]
 
-**Prompt:** There can be little doubt that the guides, whether through treachery or ignorance, were mainly responsible for the disaster. If the army had marched by the main road they would have arrived unmolested, and could have joined battle on the following day on equal terms. But following a shorter way across the fields, they found the road blocked on one side by a marsh, and on the other by cliffs. Then the general called together his officers, and said, "If we advance we shall run the risk of 1 being surprised by the enemy; on the other hand, if 2 we retreat we shall perhaps arrive too late. Had we only kept to the main road, we should already be approaching the city." No one replied at once, and before any plan could be determined the cry was raised that the enemy were upon them.
+**Prompt:** There can be little doubt that the guides, whether through treachery or ignorance, were mainly responsible for the disaster. If the army had marched by the main road they would have arrived unmolested, and could have joined battle on the following day on equal terms. But following a shorter way across the fields, they found the road blocked on one side by a marsh, and on the other by cliffs. Then the general called together his officers, and said, "If we advance we shall run the risk of being surprised by the enemy; on the other hand, if we retreat we shall perhaps arrive too late. Had we only kept to the main road, we should already be approaching the city." No one replied at once, and before any plan could be determined the cry was raised that the enemy were upon them.
 **Key:** TODO
 
 ### Exercise 216 [A]
 
-**Prompt:** A young Spartan, named Isadas, distinguished himself  particularly in this action. He had neither armour nor clothes upon his body, and he held a spear in one hand and a sword in the other. In this condition  he quitted his home with the utmost eagerness, and was the first to enter the battle. He dealt mortal  wounds at every blow, and overthrew all who opposed him without receiving any hurt himself.  Whether the enemy were dismayed at so strange a sight, or whether the gods preserved him on account of his extraordinary valour, it is certain that no man ever accomplished such marvellous deeds. It is said that after the battle the Ephori decreed him a crown for his valour, but fined him a thousand drachmae for having exposed himself to so great a danger without arms.
+**Prompt:** A young Spartan, named Isadas, distinguished himself particularly in this action. He had neither armour nor clothes upon his body, and he held a spear in one hand and a sword in the other. In this condition he quitted his home with the utmost eagerness, and was the first to enter the battle. He dealt mortal wounds at every blow, and overthrew all who opposed him without receiving any hurt himself. Whether the enemy were dismayed at so strange a sight, or whether the gods preserved him on account of his extraordinary valour, it is certain that no man ever accomplished such marvellous deeds. It is said that after the battle the Ephori decreed him a crown for his valour, but fined him a thousand drachmae for having exposed himself to so great a danger without arms.
 **Key:** TODO
 
 ### Exercise 217 [A]
@@ -5619,7 +5619,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 218 [A]
 
-**Prompt:** An Indian chief was taken prisoner by the Spaniards, and because he was a man of influence among the tribes they cut off his hands, with the intention of disabling him  from fighting any more against them. But he, returning home eager to avenge this wrong, incited his countrymen not to let the Spaniards think their accustomed valour had forsaken them. And when they saw the cruelty which the Spaniards had practised towards him and others his companions, they burnt their homes, to prevent anyone's wishing to return, and fell upon the Spanish settlement, with minds made up either to drive the Spaniards out of the town or to perish themselves in battle. While the battle was being fought the maimed chieftain himself carried arrows in his mouth with which to supply the combatants.
+**Prompt:** An Indian chief was taken prisoner by the Spaniards, and because he was a man of influence among the tribes they cut off his hands, with the intention of disabling him from fighting any more against them. But he, returning home eager to avenge this wrong, incited his countrymen not to let the Spaniards think their accustomed valour had forsaken them. And when they saw the cruelty which the Spaniards had practised towards him and others his companions, they burnt their homes, to prevent anyone's wishing to return, and fell upon the Spanish settlement, with minds made up either to drive the Spaniards out of the town or to perish themselves in battle. While the battle was being fought the maimed chieftain himself carried arrows in his mouth with which to supply the combatants.
 **Key:** TODO
 
 ### Exercise 219 [B]
@@ -5629,7 +5629,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 220 [B]
 
-**Prompt:** Hanno was now entrusted with the command. If he had followed1 the example of Hamiltar, the Romans would without doubt have been defeated. But before he had held the command long he proved himself entirely unworthy of confidence. If ever he won a partial success,2 he was unable to make use of it; and after having won, as he thought, a complete victory, he allowed his camp to be surprised and taken. These circumstances the Carthaginians once more offered Hamilcar the command, although they could not expect a man whom they had treated so unjustly before to come to their help. But Hamiltar, still placing his country before all else, consented to take the command. By his strict discipline, by his energy, and by his great influence with the Numidian chiefs, he defeated the enemy in a pitched battle, and recovered a considerable number of cities which had revolted.
+**Prompt:** Hanno was now entrusted with the command. If he had followed the example of Hamiltar, the Romans would without doubt have been defeated. But before he had held the command long he proved himself entirely unworthy of confidence. If ever he won a partial success, he was unable to make use of it; and after having won, as he thought, a complete victory, he allowed his camp to be surprised and taken. These circumstances the Carthaginians once more offered Hamilcar the command, although they could not expect a man whom they had treated so unjustly before to come to their help. But Hamiltar, still placing his country before all else, consented to take the command. By his strict discipline, by his energy, and by his great influence with the Numidian chiefs, he defeated the enemy in a pitched battle, and recovered a considerable number of cities which had revolted.
 **Key:** TODO
 
 ### Exercise 221 [B]
@@ -5639,7 +5639,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 222 [B]
 
-**Prompt:** If ever a man deserved to be well treated by his fellow citizens it was Tib. Gracchus. Son of a father who had pacified Spain (a work in which a whole series of Consuls had failed), and connected by birth with both the conquerors of Africa, he might have easily claimed the first place in the state, if he had been willing to obey the laws without 8 trying to change them. But he had to journey through Etruria to his first province, Spain, and that country, then desolate, devoid of freemen, cultivated by slaves, made such an impression on him that he determined to find a remedy if he perished in the attempt. All the best men of Rome favoured the laws he proposed, and had not a tribune stood in the way he would have accomplished his work with the goodwill of most, if not all.
+**Prompt:** If ever a man deserved to be well treated by his fellow citizens it was Tib. Gracchus. Son of a father who had pacified Spain (a work in which a whole series of Consuls had failed), and connected by birth with both the conquerors of Africa, he might have easily claimed the first place in the state, if he had been willing to obey the laws without trying to change them. But he had to journey through Etruria to his first province, Spain, and that country, then desolate, devoid of freemen, cultivated by slaves, made such an impression on him that he determined to find a remedy if he perished in the attempt. All the best men of Rome favoured the laws he proposed, and had not a tribune stood in the way he would have accomplished his work with the goodwill of most, if not all.
 **Key:** TODO
 
 ## Concessive Clauses
@@ -5779,7 +5779,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 228 [A]
 
-**Prompt:** Though the army opposed to Caesar had been much more numerous he would nevertheless have come out of this campaign victorious. The discipline and experience of his soldiers were such that, although fortune might be adverse, they never lost heart. This appeared especially in the war round Dyrrhachium. Though the lines which they had constructed with so much trouble were assailed and the defenders driven out of them, there was no panic, nor did the soldiers scatter in flight in all directions over the country; but those who survived the defeat kept together, and retreated  along the road which led into the mountains. Next day Caesar had again an army, which, though  diminished, was prepared to face all dangers manfully.
+**Prompt:** Though the army opposed to Caesar had been much more numerous he would nevertheless have come out of this campaign victorious. The discipline and experience of his soldiers were such that, although fortune might be adverse, they never lost heart. This appeared especially in the war round Dyrrhachium. Though the lines which they had constructed with so much trouble were assailed and the defenders driven out of them, there was no panic, nor did the soldiers scatter in flight in all directions over the country; but those who survived the defeat kept together, and retreated along the road which led into the mountains. Next day Caesar had again an army, which, though diminished, was prepared to face all dangers manfully.
 **Key:** TODO
 
 ### Exercise 229 [B]
@@ -5808,7 +5808,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** I foresaw it all, just as it happened.
 **Key:** TODO
 
-**Prompt:** As you thought, his only object was1 to deceive us.
+**Prompt:** As you thought, his only object was to deceive us.
 **Key:** TODO
 
 **Prompt:** He governs the State, not as circumstances demand, but as if he were setting an example to the rest of mankind.
@@ -5867,7 +5867,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** He threw himself into the river, as if he really wished to save his enemy.
 **Key:** TODO
 
-**Prompt:** As was to be expected at such a crisis,3 the general was the only man who remained unmoved.
+**Prompt:** As was to be expected at such a crisis, the general was the only man who remained unmoved.
 **Key:** TODO
 
 ### Exercise 233 [A]
@@ -6028,7 +6028,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 241 [A]
 
-**Prompt:** Labienus was the next to speak, and he expressed contempt for Caesar's forces. They must not imagine, he said, that this was the army which conquered Gaul and Germany. He was present himself at the battles fought in those countries, and was not rashly stating facts beyond his knowledge. A very small fraction of that army survived. Many had been destroyed by pestilence, many had gone home. Had they not heard that regiments had been manufactured  at Brundisium out of the wounded that had been left behind? The forces which they saw before them were raw recruits, and most of them came from colonies beyond the Po. Moreover the flower of the army had perished in the two engagements at Dyrrhachium. He himself finally would swear never to return to the camp unless victorious; let all the rest follow his example.
+**Prompt:** Labienus was the next to speak, and he expressed contempt for Caesar's forces. They must not imagine, he said, that this was the army which conquered Gaul and Germany. He was present himself at the battles fought in those countries, and was not rashly stating facts beyond his knowledge. A very small fraction of that army survived. Many had been destroyed by pestilence, many had gone home. Had they not heard that regiments had been manufactured at Brundisium out of the wounded that had been left behind? The forces which they saw before them were raw recruits, and most of them came from colonies beyond the Po. Moreover the flower of the army had perished in the two engagements at Dyrrhachium. He himself finally would swear never to return to the camp unless victorious; let all the rest follow his example.
 **Key:** TODO
 
 ### Exercise 242 [A]
@@ -6038,7 +6038,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 243 [A]
 
-**Prompt:** The terms of peace, heavy though they were, were only such as they expected under the circumstances;  and Hannibal dragged down with his own hands from the rostrum an orator who was recommending the continuance of the war. The people were indignant with Haunibal for thus infringing upon their liberty of speech; but Hannibal replied that they must forgive him if, after serving thirty-six years in the camp, he had forgotten the manners of the forum. Livy relates that the terms agreed upon by Scipio and the Carthaginian government were then referred to the Senate at Rome, and were accepted by them, both because they felt that they were sufficiently severe, and also because they feared that if they rejected them the Carthaginians would renew the war.
+**Prompt:** The terms of peace, heavy though they were, were only such as they expected under the circumstances; and Hannibal dragged down with his own hands from the rostrum an orator who was recommending the continuance of the war. The people were indignant with Haunibal for thus infringing upon their liberty of speech; but Hannibal replied that they must forgive him if, after serving thirty-six years in the camp, he had forgotten the manners of the forum. Livy relates that the terms agreed upon by Scipio and the Carthaginian government were then referred to the Senate at Rome, and were accepted by them, both because they felt that they were sufficiently severe, and also because they feared that if they rejected them the Carthaginians would renew the war.
 **Key:** TODO
 
 ### Exercise 244 [A]
@@ -6068,7 +6068,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 249 [B]
 
-**Prompt:** He had now won a decisive victory, and it seemed certain that the campaign would shortly be brought to a successful issue, when all his hopes were dashed to the ground¹ by the refusal of his troops to continue the war. They declared that they were worn out with the hardships of the campaign, and that the prospect² of bringing the war to an end seemed as distant as ever. Why, they asked, must they leave their country and all that was dear to them and undergo every kind of suffering that their general might win the glory of a barren victory? They asserted that, even if they pursued the enemy, they would be unable to overtake them in their mountain fastnesses, while even the victories which they had already won had been purchased at the cost of much Roman blood.
+**Prompt:** He had now won a decisive victory, and it seemed certain that the campaign would shortly be brought to a successful issue, when all his hopes were dashed to the ground by the refusal of his troops to continue the war. They declared that they were worn out with the hardships of the campaign, and that the prospect of bringing the war to an end seemed as distant as ever. Why, they asked, must they leave their country and all that was dear to them and undergo every kind of suffering that their general might win the glory of a barren victory? They asserted that, even if they pursued the enemy, they would be unable to overtake them in their mountain fastnesses, while even the victories which they had already won had been purchased at the cost of much Roman blood.
 **Key:** TODO
 
 ### Exercise 250 [B]
