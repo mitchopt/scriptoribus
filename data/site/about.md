@@ -8,4 +8,4 @@ Start by checking out the *Workspace*.
 
 # Version {{version}}
 
-Latest update: Solutions to the North & Hillard Preliminary Exercises are now available. The rest of the book remains a work in progress.
+Latest update: Solutions to North & Hillard up to Exercise 19 are now available. The rest of the book remains a work in progress.

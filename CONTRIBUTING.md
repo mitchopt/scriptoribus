@@ -155,7 +155,7 @@ IDs must be unique. Use the next available `img###` in sequence.
 
 Books must be public domain (typically published before 1928 in the US).
 
-A book opens with a `#` title and the required `**Author:**`, `**Year:**`, and `**Blurb:**`. Each `##` heading is a section of the book, and each `###` heading an exercise within it. An exercise is a run of questions: a `**Prompt:**` line followed directly by its `**Key:**` line.
+A book opens with a `#` title and the required `**Author:**`, `**Year:**`, and `**Blurb:**`. Each `##` heading is a section of the book, and each `###` heading an exercise within it. An exercise is a run of questions: a `**Prompt:**` line followed directly by its `**Key:**` line. A prompt may use inline `*italics*` and `**bold**`, for words the book itself prints that way; a key is shown as plain text.
 
 **Notes, vocabulary, and info boxes** are optional. A box opens with `**Notes:**` (or `**Note:**`), `**Vocabulary:**`, or `**Info:**`, and runs until the next heading, label, or `**Prompt:**`. Notes and vocabulary boxes are titled dropdowns that stay closed until clicked; an info box is always open, showing just its text with no title. Text on the label's own line is the box's first line. The body is ordinary Markdown: a blank line starts a new paragraph, `- ` starts a list item (lists cannot be nested), and `*italics*` and `**bold**` work as usual. Where a box is placed decides what it belongs to:
 
