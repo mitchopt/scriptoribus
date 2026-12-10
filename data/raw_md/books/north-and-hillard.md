@@ -294,7 +294,7 @@
 **Prompt:** We were asked for the sword, which we had concealed from our father.
 **Key:** Nōs gladium rogātī sumus, quem patrem nostrum cēlāverāmus.
 
-**Prompt:** I was asked by Caius for a sword,
+**Prompt:** I was asked by Caius for a sword.
 **Key:** Ā Cāiō gladium rogātus sum.
 
 **Prompt:** They were thought to be very wise.
@@ -711,10 +711,10 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** We asked whether the war had been finished.
 **Key:** Pluperfect.
 
-**Prompt:** I do not know how many ships there were
+**Prompt:** I do not know how many ships there were.
 **Key:** Perfect.
 
-**Prompt:** We were wordering why you feared us.
+**Prompt:** We were wondering why you feared us.
 **Key:** Imperfect.
 
 **Prompt:** Tell me why you are afraid.
@@ -811,7 +811,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** The enemy retreated in order to avoid a battle.
 **Key:** Hostēs sē recēpērunt ut pugnam vītārent.
 
-**Prompt:** We shall send 200 men in order that we may hinder the enemy's march,
+**Prompt:** We shall send 200 men in order that we may hinder the enemy's march.
 **Key:** Ducentōs mittēmus ut hostium iter impediāmus.
 
 **Prompt:** They marched quickly so that the enemy might not learn their plans.
@@ -1029,7 +1029,7 @@ A second paragraph, to check that paragraphs stay apart.
 - again, **rūrsus**
 - idle, cowardly, **ignāvus**
 
-**Prompt:** Let us work in such a way that all men may praise us,
+**Prompt:** Let us work in such a way that all men may praise us.
 **Key:** Ita labōrēmus ut omnēs nōs laudent.
 
 **Prompt:** So many soldiers had arrived that the camp was full.
@@ -1044,7 +1044,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** The forces of the enemy are so great that we cannot despise them.
 **Key:** Cōpiae hostium tantae sunt ut eās dēspicere nōn possīmus.
 
-**Prompt:** We were so greatly terrified that we all fied.
+**Prompt:** We were so greatly terrified that we all fled.
 **Key:** Adeō territī sumus ut omnēs fugerēmus.
 
 **Prompt:** So many men were killed that we did not fight again.
@@ -1415,7 +1415,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** These men are not accustomed to fight.
 **Key:** TODO
 
-**Prompt:** Did they seem to you to be true friends !
+**Prompt:** Did they seem to you to be true friends?
 **Key:** TODO
 
 **Prompt:** The general decided to pitch his camp on a hill.
@@ -1746,7 +1746,7 @@ A second paragraph, to check that paragraphs stay apart.
 - fortify, **mūniō, mūnīre, mūnīvī, mūnītum**
 - resist, **resistō, resistere, restitī**, dat.; **sustineō, sustinēre, sustinuī, sustentum**, acc.
 
-**Prompt:** On eaving the wood we saw the camp of the enemy.
+**Prompt:** On leaving the wood we saw the camp of the enemy.
 **Key:** TODO
 
 **Prompt:** We departed after saying these words.
@@ -1807,7 +1807,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** After burning the town we departed.
 **Key:** TODO
 
-**Prompt:** After killing his brother he fled into the woods,
+**Prompt:** After killing his brother he fled into the woods.
 **Key:** TODO
 
 **Prompt:** Being followed by the enemy we did not halt.
@@ -2012,7 +2012,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 38 [B]
 
-**Prompt:** The Romans were severely defeated at Cannae,
+**Prompt:** The Romans were severely defeated at Cannae.
 **Key:** TODO
 
 **Prompt:** For five days the army advanced.
@@ -2065,7 +2065,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** My friends came from Athens to see me at Corinth.
 **Key:** TODO
 
-**Prompt:** He left the camp at sunset and went to the nearest pown with one companion.
+**Prompt:** He left the camp at sunset and went to the nearest town with one companion.
 **Key:** TODO
 
 **Prompt:** On the following day he pitched his camp about seven miles from the enemy.
@@ -2118,7 +2118,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** The army, which he has equipped, is much larger than ours.
 **Key:** TODO
 
-**Prompt:** Relying on his wings Mercurius had no need of a ship,
+**Prompt:** Relying on his wings Mercurius had no need of a ship.
 **Key:** TODO
 
 **Prompt:** He was killed by the arrow which had been shot by the soldier.
@@ -2374,7 +2374,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** You know that they will not return.
 **Key:** TODO
 
-**Prompt:** The prisoners themselves declared that they were Gauls,
+**Prompt:** The prisoners themselves declared that they were Gauls.
 **Key:** TODO
 
 **Prompt:** They said they were sure that the camp would be taken.
@@ -2388,7 +2388,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** It was announced by scouts that reinforcements were coming up.
 **Key:** TODO
 
-**Prompt:** They said he had not given them the promise record
+**Prompt:** They said he had not given them the promised reward.
 **Key:** TODO
 
 **Prompt:** I hope to see you at Rome next year.
@@ -2424,7 +2424,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 53 [A]
 
-**Prompt:** On hearing that the Roman general had sent rows soldiers to besiege the town, the citizens, whose food was already beginning to fail, were greatly alarmed. So they resolved to send ambassadors to the camp to ask for peace. The Romans answered that this would be given when hostages had been surrendered (abl. abs.). The Roman general demanded these before night; but the citizens refused to obey the order: they said that they would rather die than accept such a peace. And accordingly the city was blockaded for four months. Then the Romans withdrew to defend their own territories against the Suevi.
+**Prompt:** On hearing that the Roman general had sent 3000 soldiers to besiege the town, the citizens, whose food was already beginning to fail, were greatly alarmed. So they resolved to send ambassadors to the camp to ask for peace. The Romans answered that this would be given when hostages had been surrendered (abl. abs.). The Roman general demanded these before night; but the citizens refused to obey the order: they said that they would rather die than accept such a peace. And accordingly the city was blockaded for four months. Then the Romans withdrew to defend their own territories against the Suevi.
 **Key:** TODO
 
 ### Exercise 54 [B]
@@ -2434,7 +2434,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 55 [B]
 
-**Prompt:** When Romulus had returned to the Campus Martius to review the army, a great storm having arisen suddenly, he was hidden by so thick a cloud that the citizens could not see him. Nor was he afterwards seen by any mortal. But on the following day a young man, by name Proculus Julius, came to Rome, and said that Romulus had appeared to him, and had told him that the gods wished Rome to be the capital of the world. Therefore the Romans perceived that they ought to practise the art of war, and become good soldiers, that all men might know that Romulus had spoken the truth
+**Prompt:** When Romulus had returned to the Campus Martius to review the army, a great storm having arisen suddenly, he was hidden by so thick a cloud that the citizens could not see him. Nor was he afterwards seen by any mortal. But on the following day a young man, by name Proculus Julius, came to Rome, and said that Romulus had appeared to him, and had told him that the gods wished Rome to be the capital of the world. Therefore the Romans perceived that they ought to practise the art of war, and become good soldiers, that all men might know that Romulus had spoken the truth.
 **Key:** TODO
 
 ### Exercise 56 [B]
@@ -2452,7 +2452,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** I bought this book for four denarii.
 **Key:** TODO
 
-**Prompt:** Do you value liberty highly
+**Prompt:** Do you value liberty highly?
 **Key:** TODO
 
 **Prompt:** I bought this house at a low price, because Caius thought it of no value.
@@ -2608,7 +2608,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** The cavalry pressed the Gauls hard in their flight.
 **Key:** TODO
 
-**Prompt:** A thousand Gauls threw themselves in our way, and we scarcely held our ground against them
+**Prompt:** A thousand Gauls threw themselves in our way, and we scarcely held our ground against them.
 **Key:** TODO
 
 **Prompt:** Caesar waged war against the Gauls, but his victories did not please his enemies at Rome.
@@ -2625,7 +2625,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** You, who were put in command of the legion, ought to lead us against the enemy.
 **Key:** TODO
 
-**Prompt:** Did vour friend marry Claudia?
+**Prompt:** Did your friend marry Claudia?
 **Key:** TODO
 
 **Prompt:** It is the king's pleasure to entrust the command to you.
@@ -2659,7 +2659,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 63 [A]
 
-**Prompt:** The Greeks valued their liberty so highly that they determined to resist the Persians and never yield to them. Themistocles was put in command of the Greek forces. By his advice the Greeks trusted to their ships, and fought the Persians by sea. The Greek fleet was near the island of Salamis, and most of the leaders wished to withdraw from this place, and leave Athens in the hands of the Persians; for they valued their own safety more than the city of Athens. Then Themistocles declared that he and the Athenians would sail to Athens with the fleet of two hundred ships. But he was not able to persuade the others
+**Prompt:** The Greeks valued their liberty so highly that they determined to resist the Persians and never yield to them. Themistocles was put in command of the Greek forces. By his advice the Greeks trusted to their ships, and fought the Persians by sea. The Greek fleet was near the island of Salamis, and most of the leaders wished to withdraw from this place, and leave Athens in the hands of the Persians; for they valued their own safety more than the city of Athens. Then Themistocles declared that he and the Athenians would sail to Athens with the fleet of two hundred ships. But he was not able to persuade the others.
 **Key:** TODO
 
 ### Exercise 64 [A]
@@ -2694,7 +2694,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 70 [B]
 
-**Prompt:** The French king himself was the bravest knight in his army. He himself was wounded, and his horse was killed under him; but he rose immediately, and led his men again against the enemy. They charged a squadron of Germans, amongst whom was the emperor himself. The Germans, thinking that their emperor would be taken prisoner, came up to his help, and opened for him a way of escape. Thereupon Philip remarked to his men that they would only see the emperor's back on that day. After the flight of the emperor the French pursued his army, and defeated them with great slaughter,
+**Prompt:** The French king himself was the bravest knight in his army. He himself was wounded, and his horse was killed under him; but he rose immediately, and led his men again against the enemy. They charged a squadron of Germans, amongst whom was the emperor himself. The Germans, thinking that their emperor would be taken prisoner, came up to his help, and opened for him a way of escape. Thereupon Philip remarked to his men that they would only see the emperor's back on that day. After the flight of the emperor the French pursued his army, and defeated them with great slaughter.
 **Key:** TODO
 
 ## Passive of Intransitive Verbs
@@ -2736,13 +2736,13 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Is a man believed who has once lied?
 **Key:** TODO
 
-**Prompt:** The work is only hindered by such people,
+**Prompt:** The work is only hindered by such people.
 **Key:** TODO
 
 **Prompt:** Do not be persuaded by him.
 **Key:** TODO
 
-**Prompt:** Help was brought to the Romans when hard presseds
+**Prompt:** Help was brought to the Romans when hard pressed.
 **Key:** TODO
 
 **Prompt:** No man is hurt by advice.
@@ -2895,7 +2895,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Tell your brother not to cross the river or come into the town.
 **Key:** TODO
 
-**Prompt:** I have ordered the vanguard to halt and wait for re-forcements.
+**Prompt:** I have ordered the vanguard to halt and wait for reinforcements.
 **Key:** TODO
 
 **Prompt:** He had received such a serious wound that he asked his slave to kill him.
@@ -3296,7 +3296,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** For the sake of saving our friends.
 **Key:** TODO
 
-**Prompt:** In order to injur the Gauls.
+**Prompt:** In order to injure the Gauls.
 **Key:** TODO
 
 **Prompt:** In order to defeat the Gauls.
@@ -3355,7 +3355,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** An opportunity has been offered for fighting.
 **Key:** TODO
 
-**Prompt:** This seems a good prortunity for defeating the enemy.
+**Prompt:** This seems a good opportunity for defeating the enemy.
 **Key:** TODO
 
 ### Exercise 101 [A]
@@ -3461,7 +3461,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 104 [A]
 
-**Prompt:** It is easy to say, but difficult to do,
+**Prompt:** It is easy to say, but difficult to do.
 **Key:** TODO
 
 **Prompt:** They say that the city will not easily be captured.
@@ -3470,25 +3470,25 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Go out to play.
 **Key:** TODO
 
-**Prompt:** Do not always eat what is pleasant to eat,
+**Prompt:** Do not always eat what is pleasant to eat.
 **Key:** TODO
 
-**Prompt:** The story is a strange one to tell,
+**Prompt:** The story is a strange one to tell.
 **Key:** TODO
 
-**Prompt:** Send him to pay the money at once,
+**Prompt:** Send him to pay the money at once.
 **Key:** TODO
 
-**Prompt:** The general told the officers to send some men to forage,
+**Prompt:** The general told the officers to send some men to forage.
 **Key:** TODO
 
 **Prompt:** Fire is dangerous to touch.
 **Key:** TODO
 
-**Prompt:** They left Rome to found a new colony,
+**Prompt:** They left Rome to found a new colony.
 **Key:** TODO
 
-**Prompt:** All agree that the city will never be surrendered,
+**Prompt:** All agree that the city will never be surrendered.
 **Key:** TODO
 
 ### Exercise 105 [B]
@@ -3778,7 +3778,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 117 [B]
 
-**Prompt:** I could not discover his reason for saying that,
+**Prompt:** I could not discover his reason for saying that.
 **Key:** TODO
 
 **Prompt:** We cannot find out the size of the enemy's camp.
@@ -3810,7 +3810,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 118 [A]
 
-**Prompt:** It is said that a certain prophetess brought nine books to Tarquin, ling of Rome, and asked him if he wished to buy them. The king asked for what price she was willing to sell them; to which she replied that she would sell them for three hundred pieces of gold. The woman went away, but afterwards she returned with six books. Tarquin asked where she had left the others, and she replied that she had burnt them, but that she would sell him these for the same price. Tarquin would not buy them, and she again left him. But once more she returned with only three books, and asked whether he was willing to buy these at the same price or not.
+**Prompt:** It is said that a certain prophetess brought nine books to Tarquin, king of Rome, and asked him if he wished to buy them. The king asked for what price she was willing to sell them; to which she replied that she would sell them for three hundred pieces of gold. The woman went away, but afterwards she returned with six books. Tarquin asked where she had left the others, and she replied that she had burnt them, but that she would sell him these for the same price. Tarquin would not buy them, and she again left him. But once more she returned with only three books, and asked whether he was willing to buy these at the same price or not.
 **Key:** TODO
 
 ### Exercise 119 [A]
@@ -4435,7 +4435,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 154 [B]
 
-**Prompt:** Accordingly Postumius sent ambassadors to ask for fair terms. Pontius the Samnite replied that they must give hostages and surrender their arms, and must themselves be sent under the yoke. At length these disgraceful conditions were accepted, and the Romans were allowed to depart. To reach home they had to pass through the country of their campanian allies, and even ask them for food and clothes. The Roman Senate refused to accept the treaty, and sent back the consul to surrender himself to the Samnites.
+**Prompt:** Accordingly Postumius sent ambassadors to ask for fair terms. Pontius the Samnite replied that they must give hostages and surrender their arms, and must themselves be sent under the yoke. At length these disgraceful conditions were accepted, and the Romans were allowed to depart. To reach home they had to pass through the country of their Campanian allies, and even ask them for food and clothes. The Roman Senate refused to accept the treaty, and sent back the consul to surrender himself to the Samnites.
 **Key:** TODO
 
 ## Verbs of Fearing
@@ -4633,7 +4633,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** As they have shown themselves brave soldiers, let them receive the promised reward.
 **Key:** TODO
 
-**Prompt:** Our friends declared that they rejoiced that we had returned in safety
+**Prompt:** Our friends declared that they rejoiced that we had returned in safety.
 **Key:** TODO
 
 **Prompt:** Since this is so, you must remain in exile.
@@ -5022,7 +5022,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Horatius stood firm until the bridge was broken down.
 **Key:** TODO
 
-**Prompt:** I will leave the army as soon as the new consularrives.
+**Prompt:** I will leave the army as soon as the new consul arrives.
 **Key:** TODO
 
 **Prompt:** Cicero refused to go to a province after he resigned his consulship.
@@ -5533,7 +5533,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 212 [A]
 
-**Prompt:** If all the best men have perished, who is left to rule the state i
+**Prompt:** If all the best men have perished, who is left to rule the state?
 **Key:** TODO
 
 **Prompt:** If he ever saw his men suffering hardships, he tried to help them himself.
@@ -5629,7 +5629,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 220 [B]
 
-**Prompt:** Hanno was now entrusted with the command. If he had followed the example of Hamiltar, the Romans would without doubt have been defeated. But before he had held the command long he proved himself entirely unworthy of confidence. If ever he won a partial success, he was unable to make use of it; and after having won, as he thought, a complete victory, he allowed his camp to be surprised and taken. These circumstances the Carthaginians once more offered Hamilcar the command, although they could not expect a man whom they had treated so unjustly before to come to their help. But Hamiltar, still placing his country before all else, consented to take the command. By his strict discipline, by his energy, and by his great influence with the Numidian chiefs, he defeated the enemy in a pitched battle, and recovered a considerable number of cities which had revolted.
+**Prompt:** Hanno was now entrusted with the command. If he had followed the example of Hamilcar, the Romans would without doubt have been defeated. But before he had held the command long he proved himself entirely unworthy of confidence. If ever he won a partial success, he was unable to make use of it; and after having won, as he thought, a complete victory, he allowed his camp to be surprised and taken. Under these circumstances the Carthaginians once more offered Hamilcar the command, although they could not expect a man whom they had treated so unjustly before to come to their help. But Hamilcar, still placing his country before all else, consented to take the command. By his strict discipline, by his energy, and by his great influence with the Numidian chiefs, he defeated the enemy in a pitched battle, and recovered a considerable number of cities which had revolted.
 **Key:** TODO
 
 ### Exercise 221 [B]
@@ -5652,7 +5652,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Even if you denied this no one would believe you.
 **Key:** TODO
 
-**Prompt:** However great the numbers of the enemy may be, we must not despair,
+**Prompt:** However great the numbers of the enemy may be, we must not despair.
 **Key:** TODO
 
 **Prompt:** Knowing, as they did, that their plans were discovered, they still pretended to be innocent.
@@ -5882,7 +5882,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 235 [B]
 
-**Prompt:** Antiochus had invaded Egypt at the beginning of spring But it happened just as some of his followers had foretold. As soon as he approached Alexandria a Roman ambassador, Popillius, met him, and handed him a letter from the Senate. The king read it, and replied that he would call his friends to a council and consider it; but Popillius with his staff drew a line round the king, and bade him not move from the spot before he had given him an answer. Nor did he reply to any of the questions which the king asked him, but stood silent as if he did not hear; until the king, frightened by the ambassador's boldness, promised to do what the Senate decreed. In like manner, wherever Romans went, they acted as if to them belonged the empire of the world.
+**Prompt:** Antiochus had invaded Egypt at the beginning of spring. But it happened just as some of his followers had foretold. As soon as he approached Alexandria a Roman ambassador, Popillius, met him, and handed him a letter from the Senate. The king read it, and replied that he would call his friends to a council and consider it; but Popillius with his staff drew a line round the king, and bade him not move from the spot before he had given him an answer. Nor did he reply to any of the questions which the king asked him, but stood silent as if he did not hear; until the king, frightened by the ambassador's boldness, promised to do what the Senate decreed. In like manner, wherever Romans went, they acted as if to them belonged the empire of the world.
 **Key:** TODO
 
 ### Exercise 236 [B]
@@ -5921,7 +5921,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** We ought not always to consult our own interests. (*Put into Oratio Obliqua after a verb in a Historic tense*)
 **Key:** TODO
 
-**Prompt:** They were prevented by a storm from reaching the harbour, (*Put into Oratio Obliqua after a verb in a Historic tense*)
+**Prompt:** They were prevented by a storm from reaching the harbour. (*Put into Oratio Obliqua after a verb in a Historic tense*)
 **Key:** TODO
 
 **Prompt:** To-day we have won a great victory. (*Put into Oratio Obliqua after a verb in a Historic tense*)
@@ -6038,7 +6038,7 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 243 [A]
 
-**Prompt:** The terms of peace, heavy though they were, were only such as they expected under the circumstances; and Hannibal dragged down with his own hands from the rostrum an orator who was recommending the continuance of the war. The people were indignant with Haunibal for thus infringing upon their liberty of speech; but Hannibal replied that they must forgive him if, after serving thirty-six years in the camp, he had forgotten the manners of the forum. Livy relates that the terms agreed upon by Scipio and the Carthaginian government were then referred to the Senate at Rome, and were accepted by them, both because they felt that they were sufficiently severe, and also because they feared that if they rejected them the Carthaginians would renew the war.
+**Prompt:** The terms of peace, heavy though they were, were only such as they expected under the circumstances; and Hannibal dragged down with his own hands from the rostrum an orator who was recommending the continuance of the war. The people were indignant with Hannibal for thus infringing upon their liberty of speech; but Hannibal replied that they must forgive him if, after serving thirty-six years in the camp, he had forgotten the manners of the forum. Livy relates that the terms agreed upon by Scipio and the Carthaginian government were then referred to the Senate at Rome, and were accepted by them, both because they felt that they were sufficiently severe, and also because they feared that if they rejected them the Carthaginians would renew the war.
 **Key:** TODO
 
 ### Exercise 244 [A]

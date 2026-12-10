@@ -505,7 +505,7 @@
             },
             {
               "id": "ex13",
-              "prompt": "I was asked by Caius for a sword,",
+              "prompt": "I was asked by Caius for a sword.",
               "key": "Ā Cāiō gladium rogātus sum."
             },
             {
@@ -1222,12 +1222,12 @@
             },
             {
               "id": "ex11",
-              "prompt": "I do not know how many ships there were",
+              "prompt": "I do not know how many ships there were.",
               "key": "Perfect."
             },
             {
               "id": "ex12",
-              "prompt": "We were wordering why you feared us.",
+              "prompt": "We were wondering why you feared us.",
               "key": "Imperfect."
             },
             {
@@ -1332,7 +1332,7 @@
             },
             {
               "id": "ex02",
-              "prompt": "We shall send 200 men in order that we may hinder the enemy's march,",
+              "prompt": "We shall send 200 men in order that we may hinder the enemy's march.",
               "key": "Ducentōs mittēmus ut hostium iter impediāmus."
             },
             {
@@ -1644,7 +1644,7 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "Let us work in such a way that all men may praise us,",
+              "prompt": "Let us work in such a way that all men may praise us.",
               "key": "Ita labōrēmus ut omnēs nōs laudent."
             },
             {
@@ -1669,7 +1669,7 @@
             },
             {
               "id": "ex06",
-              "prompt": "We were so greatly terrified that we all fied.",
+              "prompt": "We were so greatly terrified that we all fled.",
               "key": "Adeō territī sumus ut omnēs fugerēmus."
             },
             {
@@ -2177,7 +2177,7 @@
             },
             {
               "id": "ex08",
-              "prompt": "Did they seem to you to be true friends !",
+              "prompt": "Did they seem to you to be true friends?",
               "key": "TODO"
             },
             {
@@ -2670,7 +2670,7 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "On eaving the wood we saw the camp of the enemy.",
+              "prompt": "On leaving the wood we saw the camp of the enemy.",
               "key": "TODO"
             },
             {
@@ -2772,7 +2772,7 @@
             },
             {
               "id": "ex09",
-              "prompt": "After killing his brother he fled into the woods,",
+              "prompt": "After killing his brother he fled into the woods.",
               "key": "TODO"
             },
             {
@@ -3102,7 +3102,7 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "The Romans were severely defeated at Cannae,",
+              "prompt": "The Romans were severely defeated at Cannae.",
               "key": "TODO"
             },
             {
@@ -3194,7 +3194,7 @@
             },
             {
               "id": "ex06",
-              "prompt": "He left the camp at sunset and went to the nearest pown with one companion.",
+              "prompt": "He left the camp at sunset and went to the nearest town with one companion.",
               "key": "TODO"
             },
             {
@@ -3297,7 +3297,7 @@
             },
             {
               "id": "ex09",
-              "prompt": "Relying on his wings Mercurius had no need of a ship,",
+              "prompt": "Relying on his wings Mercurius had no need of a ship.",
               "key": "TODO"
             },
             {
@@ -3753,7 +3753,7 @@
             },
             {
               "id": "ex09",
-              "prompt": "The prisoners themselves declared that they were Gauls,",
+              "prompt": "The prisoners themselves declared that they were Gauls.",
               "key": "TODO"
             },
             {
@@ -3780,7 +3780,7 @@
             },
             {
               "id": "ex03",
-              "prompt": "They said he had not given them the promise record",
+              "prompt": "They said he had not given them the promised reward.",
               "key": "TODO"
             },
             {
@@ -3851,7 +3851,7 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "On hearing that the Roman general had sent rows soldiers to besiege the town, the citizens, whose food was already beginning to fail, were greatly alarmed. So they resolved to send ambassadors to the camp to ask for peace. The Romans answered that this would be given when hostages had been surrendered (abl. abs.). The Roman general demanded these before night; but the citizens refused to obey the order: they said that they would rather die than accept such a peace. And accordingly the city was blockaded for four months. Then the Romans withdrew to defend their own territories against the Suevi.",
+              "prompt": "On hearing that the Roman general had sent 3000 soldiers to besiege the town, the citizens, whose food was already beginning to fail, were greatly alarmed. So they resolved to send ambassadors to the camp to ask for peace. The Romans answered that this would be given when hostages had been surrendered (abl. abs.). The Roman general demanded these before night; but the citizens refused to obey the order: they said that they would rather die than accept such a peace. And accordingly the city was blockaded for four months. Then the Romans withdrew to defend their own territories against the Suevi.",
               "key": "TODO"
             }
           ]
@@ -3875,7 +3875,7 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "When Romulus had returned to the Campus Martius to review the army, a great storm having arisen suddenly, he was hidden by so thick a cloud that the citizens could not see him. Nor was he afterwards seen by any mortal. But on the following day a young man, by name Proculus Julius, came to Rome, and said that Romulus had appeared to him, and had told him that the gods wished Rome to be the capital of the world. Therefore the Romans perceived that they ought to practise the art of war, and become good soldiers, that all men might know that Romulus had spoken the truth",
+              "prompt": "When Romulus had returned to the Campus Martius to review the army, a great storm having arisen suddenly, he was hidden by so thick a cloud that the citizens could not see him. Nor was he afterwards seen by any mortal. But on the following day a young man, by name Proculus Julius, came to Rome, and said that Romulus had appeared to him, and had told him that the gods wished Rome to be the capital of the world. Therefore the Romans perceived that they ought to practise the art of war, and become good soldiers, that all men might know that Romulus had spoken the truth.",
               "key": "TODO"
             }
           ]
@@ -3916,7 +3916,7 @@
             },
             {
               "id": "ex03",
-              "prompt": "Do you value liberty highly",
+              "prompt": "Do you value liberty highly?",
               "key": "TODO"
             },
             {
@@ -4198,7 +4198,7 @@
             },
             {
               "id": "ex11",
-              "prompt": "A thousand Gauls threw themselves in our way, and we scarcely held our ground against them",
+              "prompt": "A thousand Gauls threw themselves in our way, and we scarcely held our ground against them.",
               "key": "TODO"
             },
             {
@@ -4230,7 +4230,7 @@
             },
             {
               "id": "ex03",
-              "prompt": "Did vour friend marry Claudia?",
+              "prompt": "Did your friend marry Claudia?",
               "key": "TODO"
             },
             {
@@ -4294,7 +4294,7 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "The Greeks valued their liberty so highly that they determined to resist the Persians and never yield to them. Themistocles was put in command of the Greek forces. By his advice the Greeks trusted to their ships, and fought the Persians by sea. The Greek fleet was near the island of Salamis, and most of the leaders wished to withdraw from this place, and leave Athens in the hands of the Persians; for they valued their own safety more than the city of Athens. Then Themistocles declared that he and the Athenians would sail to Athens with the fleet of two hundred ships. But he was not able to persuade the others",
+              "prompt": "The Greeks valued their liberty so highly that they determined to resist the Persians and never yield to them. Themistocles was put in command of the Greek forces. By his advice the Greeks trusted to their ships, and fought the Persians by sea. The Greek fleet was near the island of Salamis, and most of the leaders wished to withdraw from this place, and leave Athens in the hands of the Persians; for they valued their own safety more than the city of Athens. Then Themistocles declared that he and the Athenians would sail to Athens with the fleet of two hundred ships. But he was not able to persuade the others.",
               "key": "TODO"
             }
           ]
@@ -4378,7 +4378,7 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "The French king himself was the bravest knight in his army. He himself was wounded, and his horse was killed under him; but he rose immediately, and led his men again against the enemy. They charged a squadron of Germans, amongst whom was the emperor himself. The Germans, thinking that their emperor would be taken prisoner, came up to his help, and opened for him a way of escape. Thereupon Philip remarked to his men that they would only see the emperor's back on that day. After the flight of the emperor the French pursued his army, and defeated them with great slaughter,",
+              "prompt": "The French king himself was the bravest knight in his army. He himself was wounded, and his horse was killed under him; but he rose immediately, and led his men again against the enemy. They charged a squadron of Germans, amongst whom was the emperor himself. The Germans, thinking that their emperor would be taken prisoner, came up to his help, and opened for him a way of escape. Thereupon Philip remarked to his men that they would only see the emperor's back on that day. After the flight of the emperor the French pursued his army, and defeated them with great slaughter.",
               "key": "TODO"
             }
           ]
@@ -4459,7 +4459,7 @@
             },
             {
               "id": "ex02",
-              "prompt": "The work is only hindered by such people,",
+              "prompt": "The work is only hindered by such people.",
               "key": "TODO"
             },
             {
@@ -4469,7 +4469,7 @@
             },
             {
               "id": "ex04",
-              "prompt": "Help was brought to the Romans when hard presseds",
+              "prompt": "Help was brought to the Romans when hard pressed.",
               "key": "TODO"
             },
             {
@@ -4746,7 +4746,7 @@
             },
             {
               "id": "ex09",
-              "prompt": "I have ordered the vanguard to halt and wait for re-forcements.",
+              "prompt": "I have ordered the vanguard to halt and wait for reinforcements.",
               "key": "TODO"
             },
             {
@@ -5517,7 +5517,7 @@
             },
             {
               "id": "ex07",
-              "prompt": "In order to injur the Gauls.",
+              "prompt": "In order to injure the Gauls.",
               "key": "TODO"
             },
             {
@@ -5619,7 +5619,7 @@
             },
             {
               "id": "ex10",
-              "prompt": "This seems a good prortunity for defeating the enemy.",
+              "prompt": "This seems a good opportunity for defeating the enemy.",
               "key": "TODO"
             }
           ]
@@ -5814,7 +5814,7 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "It is easy to say, but difficult to do,",
+              "prompt": "It is easy to say, but difficult to do.",
               "key": "TODO"
             },
             {
@@ -5829,22 +5829,22 @@
             },
             {
               "id": "ex04",
-              "prompt": "Do not always eat what is pleasant to eat,",
+              "prompt": "Do not always eat what is pleasant to eat.",
               "key": "TODO"
             },
             {
               "id": "ex05",
-              "prompt": "The story is a strange one to tell,",
+              "prompt": "The story is a strange one to tell.",
               "key": "TODO"
             },
             {
               "id": "ex06",
-              "prompt": "Send him to pay the money at once,",
+              "prompt": "Send him to pay the money at once.",
               "key": "TODO"
             },
             {
               "id": "ex07",
-              "prompt": "The general told the officers to send some men to forage,",
+              "prompt": "The general told the officers to send some men to forage.",
               "key": "TODO"
             },
             {
@@ -5854,12 +5854,12 @@
             },
             {
               "id": "ex09",
-              "prompt": "They left Rome to found a new colony,",
+              "prompt": "They left Rome to found a new colony.",
               "key": "TODO"
             },
             {
               "id": "ex10",
-              "prompt": "All agree that the city will never be surrendered,",
+              "prompt": "All agree that the city will never be surrendered.",
               "key": "TODO"
             }
           ]
@@ -6401,7 +6401,7 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "I could not discover his reason for saying that,",
+              "prompt": "I could not discover his reason for saying that.",
               "key": "TODO"
             },
             {
@@ -6458,7 +6458,7 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "It is said that a certain prophetess brought nine books to Tarquin, ling of Rome, and asked him if he wished to buy them. The king asked for what price she was willing to sell them; to which she replied that she would sell them for three hundred pieces of gold. The woman went away, but afterwards she returned with six books. Tarquin asked where she had left the others, and she replied that she had burnt them, but that she would sell him these for the same price. Tarquin would not buy them, and she again left him. But once more she returned with only three books, and asked whether he was willing to buy these at the same price or not.",
+              "prompt": "It is said that a certain prophetess brought nine books to Tarquin, king of Rome, and asked him if he wished to buy them. The king asked for what price she was willing to sell them; to which she replied that she would sell them for three hundred pieces of gold. The woman went away, but afterwards she returned with six books. Tarquin asked where she had left the others, and she replied that she had burnt them, but that she would sell him these for the same price. Tarquin would not buy them, and she again left him. But once more she returned with only three books, and asked whether he was willing to buy these at the same price or not.",
               "key": "TODO"
             }
           ]
@@ -7652,7 +7652,7 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "Accordingly Postumius sent ambassadors to ask for fair terms. Pontius the Samnite replied that they must give hostages and surrender their arms, and must themselves be sent under the yoke. At length these disgraceful conditions were accepted, and the Romans were allowed to depart. To reach home they had to pass through the country of their campanian allies, and even ask them for food and clothes. The Roman Senate refused to accept the treaty, and sent back the consul to surrender himself to the Samnites.",
+              "prompt": "Accordingly Postumius sent ambassadors to ask for fair terms. Pontius the Samnite replied that they must give hostages and surrender their arms, and must themselves be sent under the yoke. At length these disgraceful conditions were accepted, and the Romans were allowed to depart. To reach home they had to pass through the country of their Campanian allies, and even ask them for food and clothes. The Roman Senate refused to accept the treaty, and sent back the consul to surrender himself to the Samnites.",
               "key": "TODO"
             }
           ]
@@ -8015,7 +8015,7 @@
             },
             {
               "id": "ex10",
-              "prompt": "Our friends declared that they rejoiced that we had returned in safety",
+              "prompt": "Our friends declared that they rejoiced that we had returned in safety.",
               "key": "TODO"
             },
             {
@@ -8766,7 +8766,7 @@
             },
             {
               "id": "ex02",
-              "prompt": "I will leave the army as soon as the new consularrives.",
+              "prompt": "I will leave the army as soon as the new consul arrives.",
               "key": "TODO"
             },
             {
@@ -9724,7 +9724,7 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "If all the best men have perished, who is left to rule the state i",
+              "prompt": "If all the best men have perished, who is left to rule the state?",
               "key": "TODO"
             },
             {
@@ -9917,7 +9917,7 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "Hanno was now entrusted with the command. If he had followed the example of Hamiltar, the Romans would without doubt have been defeated. But before he had held the command long he proved himself entirely unworthy of confidence. If ever he won a partial success, he was unable to make use of it; and after having won, as he thought, a complete victory, he allowed his camp to be surprised and taken. These circumstances the Carthaginians once more offered Hamilcar the command, although they could not expect a man whom they had treated so unjustly before to come to their help. But Hamiltar, still placing his country before all else, consented to take the command. By his strict discipline, by his energy, and by his great influence with the Numidian chiefs, he defeated the enemy in a pitched battle, and recovered a considerable number of cities which had revolted.",
+              "prompt": "Hanno was now entrusted with the command. If he had followed the example of Hamilcar, the Romans would without doubt have been defeated. But before he had held the command long he proved himself entirely unworthy of confidence. If ever he won a partial success, he was unable to make use of it; and after having won, as he thought, a complete victory, he allowed his camp to be surprised and taken. Under these circumstances the Carthaginians once more offered Hamilcar the command, although they could not expect a man whom they had treated so unjustly before to come to their help. But Hamilcar, still placing his country before all else, consented to take the command. By his strict discipline, by his energy, and by his great influence with the Numidian chiefs, he defeated the enemy in a pitched battle, and recovered a considerable number of cities which had revolted.",
               "key": "TODO"
             }
           ]
@@ -9970,7 +9970,7 @@
             },
             {
               "id": "ex03",
-              "prompt": "However great the numbers of the enemy may be, we must not despair,",
+              "prompt": "However great the numbers of the enemy may be, we must not despair.",
               "key": "TODO"
             },
             {
@@ -10401,7 +10401,7 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "Antiochus had invaded Egypt at the beginning of spring But it happened just as some of his followers had foretold. As soon as he approached Alexandria a Roman ambassador, Popillius, met him, and handed him a letter from the Senate. The king read it, and replied that he would call his friends to a council and consider it; but Popillius with his staff drew a line round the king, and bade him not move from the spot before he had given him an answer. Nor did he reply to any of the questions which the king asked him, but stood silent as if he did not hear; until the king, frightened by the ambassador's boldness, promised to do what the Senate decreed. In like manner, wherever Romans went, they acted as if to them belonged the empire of the world.",
+              "prompt": "Antiochus had invaded Egypt at the beginning of spring. But it happened just as some of his followers had foretold. As soon as he approached Alexandria a Roman ambassador, Popillius, met him, and handed him a letter from the Senate. The king read it, and replied that he would call his friends to a council and consider it; but Popillius with his staff drew a line round the king, and bade him not move from the spot before he had given him an answer. Nor did he reply to any of the questions which the king asked him, but stood silent as if he did not hear; until the king, frightened by the ambassador's boldness, promised to do what the Senate decreed. In like manner, wherever Romans went, they acted as if to them belonged the empire of the world.",
               "key": "TODO"
             }
           ]
@@ -10477,7 +10477,7 @@
             },
             {
               "id": "ex10",
-              "prompt": "They were prevented by a storm from reaching the harbour, (*Put into Oratio Obliqua after a verb in a Historic tense*)",
+              "prompt": "They were prevented by a storm from reaching the harbour. (*Put into Oratio Obliqua after a verb in a Historic tense*)",
               "key": "TODO"
             },
             {
@@ -10694,7 +10694,7 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "The terms of peace, heavy though they were, were only such as they expected under the circumstances; and Hannibal dragged down with his own hands from the rostrum an orator who was recommending the continuance of the war. The people were indignant with Haunibal for thus infringing upon their liberty of speech; but Hannibal replied that they must forgive him if, after serving thirty-six years in the camp, he had forgotten the manners of the forum. Livy relates that the terms agreed upon by Scipio and the Carthaginian government were then referred to the Senate at Rome, and were accepted by them, both because they felt that they were sufficiently severe, and also because they feared that if they rejected them the Carthaginians would renew the war.",
+              "prompt": "The terms of peace, heavy though they were, were only such as they expected under the circumstances; and Hannibal dragged down with his own hands from the rostrum an orator who was recommending the continuance of the war. The people were indignant with Hannibal for thus infringing upon their liberty of speech; but Hannibal replied that they must forgive him if, after serving thirty-six years in the camp, he had forgotten the manners of the forum. Livy relates that the terms agreed upon by Scipio and the Carthaginian government were then referred to the Senate at Rome, and were accepted by them, both because they felt that they were sufficiently severe, and also because they feared that if they rejected them the Carthaginians would renew the war.",
               "key": "TODO"
             }
           ]
