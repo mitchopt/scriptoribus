@@ -2413,7 +2413,12 @@
         {
           "id": "s01",
           "title": "Exercise 24 [A]",
-          "boxes": [],
+          "boxes": [
+            {
+              "kind": "vocabulary",
+              "body": "- army, **exercitus, -ūs**, m.\n- give up, surrender, **trādō, trādere, trādidī, trāditum**\n- summon, call, **arcessō, arcessere, arcessīvī, arcessītum**; **convocō, convocāre, convocāvī, convocātum**\n- collect, **colligō, colligere, collēgī, collēctum**"
+            }
+          ],
           "exercises": [
             {
               "id": "ex01",
@@ -2470,7 +2475,12 @@
         {
           "id": "s02",
           "title": "Exercise 25 [B]",
-          "boxes": [],
+          "boxes": [
+            {
+              "kind": "vocabulary",
+              "body": "- state, **cīvitās, -tātis**, f.\n- drive out, expel, **expellō, expellere, expulī, expulsum**\n- elect, **creō, creāre, creāvī, creātum**\n- demand, **poscō, poscere, poposcī**; **imperō, imperāre, imperāvī, imperātum**\n- bring (of persons), **dūcō, dūcere, dūxī, ductum**; (of things), **ferō, ferre, tulī, lātum**\n- chief, **prīnceps, -ipis**\n- seize, **rapiō, rapere, rapuī, raptum**\n- set on fire, **ūrō, ūrere, ussī, ustum**; **incendō, incendere, incendī, incēnsum**\n- set free, **līberō, līberāre, līberāvī, līberātum**"
+            }
+          ],
           "exercises": [
             {
               "id": "ex01",
@@ -2527,7 +2537,12 @@
         {
           "id": "s03",
           "title": "Exercise 26 [A]",
-          "boxes": [],
+          "boxes": [
+            {
+              "kind": "vocabulary",
+              "body": "- stumble, **lābor, lābī, lāpsus sum**\n- fall down, **collābor, collābī, collāpsus sum**\n- attack, **aggredior, aggredī, aggressus sum**; **adorior, adorīrī, adortus sum**; (of a city, camp, etc.), **oppugnō, oppugnāre, oppugnāvī, oppugnātum**\n- advance, **prōgredior, prōgredī, prōgressus sum**\n- enter, march in, **ingredior, ingredī, ingressus sum**\n- return, **regredior, regredī, regressus sum**; **redeō, redīre, rediī, reditum** (like **eō**)\n- go out, **ēgredior, ēgredī, ēgressus sum**; **exeō, exīre, exiī, exitum** (like **eō**)\n- be afraid, **vereor, verērī, veritus sum**\n- die, **morior, morī, mortuus sum**, Fut. Part. **moritūrus**\n- delay, **moror, morārī, morātus sum**\n- exhort, **hortor, hortārī, hortātus sum**\n- gate, **porta**\n- halt, **cōnsistō, cōnsistere, cōnstitī, cōnstitum**\n- mile, **mīlle passūs**; two miles, **duo mīlia passuum**\n- reach, **perveniō ad, pervenīre, pervēnī, perventum**\n- take by storm, **expugnō, expugnāre, expugnāvī, expugnātum**"
+            }
+          ],
           "exercises": [
             {
               "id": "ex01",
@@ -2584,7 +2599,12 @@
         {
           "id": "s04",
           "title": "Exercise 27 [B]",
-          "boxes": [],
+          "boxes": [
+            {
+              "kind": "vocabulary",
+              "body": "- open, **aperiō, aperīre, aperuī, apertum**\n- call to, **appellō, appellāre, appellāvī, appellātum**\n- approach, **appropinquō, appropinquāre, appropinquāvī, appropinquātum**\n- winter, **hiems, hiemis**, f.\n- winter beginning, **ineunte hieme**\n- at my house, **apud mē**\n- sleep, **dormiō, dormīre, dormīvī, dormītum**\n- early, **māne** [*lit.* in the morning]\n- bring an answer, **respōnsum referō, referre, rettulī** or **retulī, relātum**\n- call for, **appellō, appellāre, appellāvī, appellātum**"
+            }
+          ],
           "exercises": [
             {
               "id": "ex01",
@@ -2641,7 +2661,12 @@
         {
           "id": "s05",
           "title": "Exercise 28 [A]",
-          "boxes": [],
+          "boxes": [
+            {
+              "kind": "vocabulary",
+              "body": "- wood, **silva**\n- small, **parvus**\n- youth, **iuvenis**\n- rampart, **vallum**\n- fortify, **mūniō, mūnīre, mūnīvī, mūnītum**\n- resist, **resistō, resistere, restitī**, dat.; **sustineō, sustinēre, sustinuī, sustentum**, acc."
+            }
+          ],
           "exercises": [
             {
               "id": "ex01",
@@ -2698,7 +2723,12 @@
         {
           "id": "s06",
           "title": "Exercise 29 [A]",
-          "boxes": [],
+          "boxes": [
+            {
+              "kind": "vocabulary",
+              "body": "- silence, **silentium**\n- lead out, **ēdūcō, ēdūcere, ēdūxī, ēductum**\n- town, **oppidum**"
+            }
+          ],
           "exercises": [
             {
               "id": "ex01",
@@ -2755,7 +2785,12 @@
         {
           "id": "s07",
           "title": "Exercise 30 [B]",
-          "boxes": [],
+          "boxes": [
+            {
+              "kind": "vocabulary",
+              "body": "- gladly, **libenter**\n- save, **cōnservō, cōnservāre, cōnservāvī, cōnservātum**\n- foot, **pēs, pedis**, m.\n- at the king's feet, **ad pedēs rēgis**\n- found (a city), **condō, condere, condidī, conditum**. From the foundation of Rome, **ab urbe conditā**\n- spring, **vēr, -is**, n.\n- bury, **sepeliō, sepelīre, sepeliī** or **sepelīvī, sepultum**"
+            }
+          ],
           "exercises": [
             {
               "id": "ex01",
@@ -2812,7 +2847,12 @@
         {
           "id": "s08",
           "title": "Exercise 31 [B]",
-          "boxes": [],
+          "boxes": [
+            {
+              "kind": "vocabulary",
+              "body": "- some, **nōnnūllī**\n- lead back, **redūcō, redūcere, redūxī, reductum**\n- pursue, **sequor, sequī, secūtus sum**"
+            }
+          ],
           "exercises": [
             {
               "id": "ex01",
@@ -2869,7 +2909,12 @@
         {
           "id": "s09",
           "title": "Exercise 32 [A]",
-          "boxes": [],
+          "boxes": [
+            {
+              "kind": "vocabulary",
+              "body": "- at a distance, **procul**\n- await, **exspectō, exspectāre, exspectāvī, exspectātum**"
+            }
+          ],
           "exercises": [
             {
               "id": "ex01",
@@ -2880,8 +2925,30 @@
         },
         {
           "id": "s10",
+          "title": "Exercise 33 [A]",
+          "boxes": [
+            {
+              "kind": "vocabulary",
+              "body": "- eat, **edō, edere, ēdī, ēsum**\n- keep, **servō, servāre, servāvī, servātum**\n- wounded, **saucius, vulnerātus**\n- only, **sōlum, modo, tantum**\n- give up, **dēdō, dēdere, dēdidī, dēditum**\n- soon, **mox, brevī** (*sc.* **tempore**)\n- take away, **auferō, auferre, abstulī, ablātum** (See 18.)\n- from (out of), **ex**; (away from), **ab**; (down from), **dē**"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex01",
+              "prompt": "The bread being now all eaten, we were dying of hunger. But the general, calling us together, gave us the bread which he had kept hidden in his house; then, opening the gates, he and the soldiers escaped through the enemy's camp. The wounded only being left [behind] in the city, we gave ourselves up to the enemy. They soon left us, taking away much gold and silver from the city.",
+              "key": "TODO"
+            }
+          ]
+        },
+        {
+          "id": "s11",
           "title": "Exercise 34 [B]",
-          "boxes": [],
+          "boxes": [
+            {
+              "kind": "vocabulary",
+              "body": "- break down (*trans.*), **rescindō, rescindere, rescidī, rescissum**\n- bridge, **pōns, -tis**, m.\n- arrival, **adventus, -ūs**, m.\n- immediately, **statim, extemplō**\n- therefore, **itaque** (first word), **igitur** (second word)\n- come down, **dēscendō, dēscendere, dēscendī, dēscēnsum**\n- seek, **petō, petere, petīvī, petītum**\n- corn, **frūmentum**\n- repair, **reficiō, reficere, refēcī, refectum**"
+            }
+          ],
           "exercises": [
             {
               "id": "ex01",
@@ -2891,9 +2958,14 @@
           ]
         },
         {
-          "id": "s11",
+          "id": "s12",
           "title": "Exercise 35 [B]",
-          "boxes": [],
+          "boxes": [
+            {
+              "kind": "vocabulary",
+              "body": "- scout, **explōrātor, speculātor**\n- slowly, **gradātim, lentē**\n- tell (=announce), **referō, referre, rettulī** or **retulī, relātum**; **nūntiō, nūntiāre, nūntiāvī, nūntiātum**\n- to the other side of, across, **trāns**\n- provisions, **commeātus, -ūs**, m.; food, **cibus, -ī**, m.\n- strong, **firmus, validus**"
+            }
+          ],
           "exercises": [
             {
               "id": "ex01",

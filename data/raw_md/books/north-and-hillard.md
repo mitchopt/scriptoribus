@@ -1563,6 +1563,12 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 24 [A]
 
+**Vocabulary:**
+- army, **exercitus, -ūs**, m.
+- give up, surrender, **trādō, trādere, trādidī, trāditum**
+- summon, call, **arcessō, arcessere, arcessīvī, arcessītum**; **convocō, convocāre, convocāvī, convocātum**
+- collect, **colligō, colligere, collēgī, collēctum**
+
 **Prompt:** The army having been defeated the general fled.
 **Key:** TODO
 
@@ -1594,6 +1600,17 @@ A second paragraph, to check that paragraphs stay apart.
 **Key:** TODO
 
 ### Exercise 25 [B]
+
+**Vocabulary:**
+- state, **cīvitās, -tātis**, f.
+- drive out, expel, **expellō, expellere, expulī, expulsum**
+- elect, **creō, creāre, creāvī, creātum**
+- demand, **poscō, poscere, poposcī**; **imperō, imperāre, imperāvī, imperātum**
+- bring (of persons), **dūcō, dūcere, dūxī, ductum**; (of things), **ferō, ferre, tulī, lātum**
+- chief, **prīnceps, -ipis**
+- seize, **rapiō, rapere, rapuī, raptum**
+- set on fire, **ūrō, ūrere, ussī, ustum**; **incendō, incendere, incendī, incēnsum**
+- set free, **līberō, līberāre, līberāvī, līberātum**
 
 **Prompt:** Having been made king he tried to benefit the state.
 **Key:** TODO
@@ -1627,6 +1644,24 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 26 [A]
 
+**Vocabulary:**
+- stumble, **lābor, lābī, lāpsus sum**
+- fall down, **collābor, collābī, collāpsus sum**
+- attack, **aggredior, aggredī, aggressus sum**; **adorior, adorīrī, adortus sum**; (of a city, camp, etc.), **oppugnō, oppugnāre, oppugnāvī, oppugnātum**
+- advance, **prōgredior, prōgredī, prōgressus sum**
+- enter, march in, **ingredior, ingredī, ingressus sum**
+- return, **regredior, regredī, regressus sum**; **redeō, redīre, rediī, reditum** (like **eō**)
+- go out, **ēgredior, ēgredī, ēgressus sum**; **exeō, exīre, exiī, exitum** (like **eō**)
+- be afraid, **vereor, verērī, veritus sum**
+- die, **morior, morī, mortuus sum**, Fut. Part. **moritūrus**
+- delay, **moror, morārī, morātus sum**
+- exhort, **hortor, hortārī, hortātus sum**
+- gate, **porta**
+- halt, **cōnsistō, cōnsistere, cōnstitī, cōnstitum**
+- mile, **mīlle passūs**; two miles, **duo mīlia passuum**
+- reach, **perveniō ad, pervenīre, pervēnī, perventum**
+- take by storm, **expugnō, expugnāre, expugnāvī, expugnātum**
+
 **Prompt:** My horse having stumbled I was caught.
 **Key:** TODO
 
@@ -1658,6 +1693,18 @@ A second paragraph, to check that paragraphs stay apart.
 **Key:** TODO
 
 ### Exercise 27 [B]
+
+**Vocabulary:**
+- open, **aperiō, aperīre, aperuī, apertum**
+- call to, **appellō, appellāre, appellāvī, appellātum**
+- approach, **appropinquō, appropinquāre, appropinquāvī, appropinquātum**
+- winter, **hiems, hiemis**, f.
+- winter beginning, **ineunte hieme**
+- at my house, **apud mē**
+- sleep, **dormiō, dormīre, dormīvī, dormītum**
+- early, **māne** [*lit.* in the morning]
+- bring an answer, **respōnsum referō, referre, rettulī** or **retulī, relātum**
+- call for, **appellō, appellāre, appellāvī, appellātum**
 
 **Prompt:** Having reached the gates our men tried to open them.
 **Key:** TODO
@@ -1691,6 +1738,14 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 28 [A]
 
+**Vocabulary:**
+- wood, **silva**
+- small, **parvus**
+- youth, **iuvenis**
+- rampart, **vallum**
+- fortify, **mūniō, mūnīre, mūnīvī, mūnītum**
+- resist, **resistō, resistere, restitī**, dat.; **sustineō, sustinēre, sustinuī, sustentum**, acc.
+
 **Prompt:** On eaving the wood we saw the camp of the enemy.
 **Key:** TODO
 
@@ -1722,6 +1777,11 @@ A second paragraph, to check that paragraphs stay apart.
 **Key:** TODO
 
 ### Exercise 29 [A]
+
+**Vocabulary:**
+- silence, **silentium**
+- lead out, **ēdūcō, ēdūcere, ēdūxī, ēductum**
+- town, **oppidum**
 
 **Prompt:** Having made silence he spoke as follows.
 **Key:** TODO
@@ -1755,6 +1815,15 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 30 [B]
 
+**Vocabulary:**
+- gladly, **libenter**
+- save, **cōnservō, cōnservāre, cōnservāvī, cōnservātum**
+- foot, **pēs, pedis**, m.
+- at the king's feet, **ad pedēs rēgis**
+- found (a city), **condō, condere, condidī, conditum**. From the foundation of Rome, **ab urbe conditā**
+- spring, **vēr, -is**, n.
+- bury, **sepeliō, sepelīre, sepeliī** or **sepelīvī, sepultum**
+
 **Prompt:** On their return home they were received gladly by their friends.
 **Key:** TODO
 
@@ -1786,6 +1855,11 @@ A second paragraph, to check that paragraphs stay apart.
 **Key:** TODO
 
 ### Exercise 31 [B]
+
+**Vocabulary:**
+- some, **nōnnūllī**
+- lead back, **redūcō, redūcere, redūxī, reductum**
+- pursue, **sequor, sequī, secūtus sum**
 
 **Prompt:** They were attacked by the enemy while fortifying a camp.
 **Key:** TODO
@@ -1819,15 +1893,53 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 32 [A]
 
+**Vocabulary:**
+- at a distance, **procul**
+- await, **exspectō, exspectāre, exspectāvī, exspectātum**
+
 **Prompt:** The enemy being now defeated, the general led his men back to the camp, which had been fortified by a rampart. The lieutenant having been left in the camp, had not heard about the battle. When he saw the army at a distance, he went to the top of the rampart to await them. As they approached, he went out and asked them about the fight. But they were so tired that they would tell him nothing, but threw away their arms and went to their tents.
 **Key:** TODO
 
+### Exercise 33 [A]
+
+**Vocabulary:**
+- eat, **edō, edere, ēdī, ēsum**
+- keep, **servō, servāre, servāvī, servātum**
+- wounded, **saucius, vulnerātus**
+- only, **sōlum, modo, tantum**
+- give up, **dēdō, dēdere, dēdidī, dēditum**
+- soon, **mox, brevī** (*sc.* **tempore**)
+- take away, **auferō, auferre, abstulī, ablātum** (See 18.)
+- from (out of), **ex**; (away from), **ab**; (down from), **dē**
+
+**Prompt:** The bread being now all eaten, we were dying of hunger. But the general, calling us together, gave us the bread which he had kept hidden in his house; then, opening the gates, he and the soldiers escaped through the enemy's camp. The wounded only being left [behind] in the city, we gave ourselves up to the enemy. They soon left us, taking away much gold and silver from the city.
+**Key:** TODO
+
 ### Exercise 34 [B]
+
+**Vocabulary:**
+- break down (*trans.*), **rescindō, rescindere, rescidī, rescissum**
+- bridge, **pōns, -tis**, m.
+- arrival, **adventus, -ūs**, m.
+- immediately, **statim, extemplō**
+- therefore, **itaque** (first word), **igitur** (second word)
+- come down, **dēscendō, dēscendere, dēscendī, dēscēnsum**
+- seek, **petō, petere, petīvī, petītum**
+- corn, **frūmentum**
+- repair, **reficiō, reficere, refēcī, refectum**
 
 **Prompt:** Seeing the enemy the Gauls crossed the river, and breaking down the bridge waited for Caesar's arrival. Caesar did not wish to fight immediately as his men were wearied. Marching therefore into the hills he pitched a camp, then came down against the enemy when they had gone out of the camp and were seeking corn. Having conquered them he sold those whom he had captured, and after repairing the bridge returned to the city.
 **Key:** TODO
 
 ### Exercise 35 [B]
+
+**Vocabulary:**
+- scout, **explōrātor, speculātor**
+- slowly, **gradātim, lentē**
+- tell (=announce), **referō, referre, rettulī** or **retulī, relātum**; **nūntiō, nūntiāre, nūntiāvī, nūntiātum**
+- to the other side of, across, **trāns**
+- provisions, **commeātus, -ūs**, m.; food, **cibus, -ī**, m.
+- strong, **firmus, validus**
 
 **Prompt:** Returning to the top of the hill the scout saw the enemy slowly advancing across the plain. Coming to the camp he told these things to the general. Immediately our camp was moved, and we set out to the other side of the river. Having broken down the bridge, so that the enemy might not follow us, we marched the whole day through the woods, and as night approached reached the city of Spoletium. Here we determined to collect provisions and defend ourselves. The walls and gates of the city having been made by the Romans were very strong.
 **Key:** TODO
