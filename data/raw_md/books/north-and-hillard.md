@@ -2508,7 +2508,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** For how much money was he liberated?
 **Key:** TODO
 
-## Partitive Genetive
+## Partitive Genitive
 
 ### Exercise 59 [A]
 
@@ -3617,7 +3617,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Where did you buy this horse? Where did you send the letter? Where did these ships come from?
 **Key:** TODO
 
-## Inirect Questions
+## Indirect Questions
 
 ### Exercise 112 [A]
 
@@ -3992,7 +3992,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Why do you repent of saving the state?
 **Key:** TODO
 
-## Genetive Case
+## Genitive Case
 
 ### Exercise 131 [A]
 
