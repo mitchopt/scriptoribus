@@ -3535,6 +3535,11 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** A messenger had been sent to France to ask for help, and to invite French troops to Ireland. Arms and money were promised for the purpose of assisting an Irish army. These were conveyed by a French ship, and a hundred men assembled on the shore to receive the arms which it was going to land. But in a storm two of their boats had been broken, and in repairing them time was wasted. Meanwhile, to scatter the rebels, a troop of horse had been sent out from Cork, at the sight of whom the rebels fled in all directions; and to effect their own escape the French sailors threw the arms overboard; they lie sunk in the harbour to this day.
 **Key:** TODO
 
+### Exercise 108 [B]
+
+**Prompt:** The French general was unwilling to attack us at close quarters, because his troops were inexperienced in battle, and he thought they would fight best (when) sheltered by ramparts. Moreover, three years before his troops had been unable to resist the English hand to hand, but having been withdrawn into the town, had defended the walls obstinately. The recollection of that time and the desire to prolong the war induced him to remain where he was. However, in order to give the Belgians an opportunity of deserting us, he sent out troops of cavalry as far as our outposts. But for fear of this we employed no Belgians as sentinels. For throughout the whole year we were expecting every day they would desert us.
+**Key:** TODO
+
 ### Exercise 109 [B]
 
 **Prompt:** The Athenians hoped that a Spartan army would march into Boeotia, and had taken no measures 3 to save their families and property. Therefore they saw with the utmost fear and dismay that the Barbarians were advancing with all their forces for the sake of attacking their city. It was evident that in six days Xerxes would be at Athens, and this seemed a very short time for removing the population of a whole city. But they knew that it was of the greatest importance to them to accomplish this, and before his arrival they had safely removed all who were willing to leave their homes. Some were taken to Aegina, others to Troezen; 5 but many could not be induced to proceed farther than Salamis.
@@ -3788,6 +3793,11 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** The story is told of King Tarquin that he once determined to add new companies¹ to the Roman knights. Attius the augur said it could not be done. Moved by anger the king demanded that he should show by a sign what the gods wished. Attius replied that he would tell the king what he had in his mind. But Tarquin said, "Tell me rather whether that which I have in my mind can be done." "It can be done," said Attius. Then the king bade him cut a whetstone² in two, for he said he was thinking of that. Without any delay (so they relate³) Attius cleft it with a razor.4
 **Key:** TODO
 
+### Exercise 121 [B]
+
+**Prompt:** In the following year Cleon was sent to Macedonia to recover the cities which had been taken by the Spartans. He first marched to Amphipolis, and encamped on rising ground near the city. In the meanwhile Brasidas, the Spartan general, who knew what sort of man Cleon was, resolved to deceive him by a trick. He ordered his men not to show themselves on the wall, but to conceal themselves behind the ramparts. Meanwhile he sent out spies to discover how large the forces of Cleon were, and if reinforcements were coming. These men brought back word that the army of the enemy was small, and was not drawn up carefully. Then Brasidas ordered his men to throw open the gates and attack the enemy at once. The Athenians, who did not trust their general, took to flight, and most of them were killed.
+**Key:** TODO
+
 ### Exercise 122 [B]
 
 **Prompt:** The prisoner was brought before the king, who asked him where he had concealed his money. To this the man replied that he had indeed been rich once, but that now all his money had been taken away from him by the soldiers, and that nothing was left. The king asked the soldiers if this was true, but they all declared that they had not taken the gold, and did not know where the prisoner kept it. Then the king said that he would discover by means of tortures who was telling the truth; but the prisoner, being overcome by fear, asked if the king would pardon him when the money was given up. The king promised to do this, whereupon the prisoner said he would show them at once where he had carried the money.
@@ -4000,6 +4010,11 @@ A second paragraph, to check that paragraphs stay apart.
 ### Exercise 137 [B]
 
 **Prompt:** When the king of France was besieging Amsterdam the citizens were greatly terrified, and summoned a council to consider what they ought to do. Most of them said that there was no hope of holding out any longer against the enemy, and advised that the keys of the city should be given up to the king. But they observed that one of the elders was asleep, and had not given his opinion. So they woke him up, and asked him what he advised about giving up the keys. He enquired if the king had demanded them; and when they said that he had not done so, he replied, "Then let us wait at least till he be pleased to ask for them." It is said that these words saved the city.
+**Key:** TODO
+
+### Exercise 138 [B]
+
+**Prompt:** The soldier, thus recognized, was soon surrounded by a mob of citizens asking who he was, where he came from, where he was going, for what purpose he was in the town, and why he had not come through the gates, but had climbed over the wall in the night time. In no wise terrified, he replied that neither could he answer so many things at once, nor was it the business of private citizens to know what was his name or what he came for. On which he was dragged with much violence to the magistrates, who questioned him again as to his purposes. As he would not speak, they were deliberating whether they ought to detain him or set him free; but there came up a soldier who pretended to recognize the prisoner, and asked whether he had not been seen in the rebels' camp.
 **Key:** TODO
 
 ### Exercise 139 [B]
@@ -4561,7 +4576,12 @@ A second paragraph, to check that paragraphs stay apart.
 
 ### Exercise 165 [A]
 
-**Prompt:** A great plague had broken out  in the city, and many of the people,  both rich and poor, had perished. A great number of those who survived, who had neither wives nor children, resolved to leave the city and sail away to discover new lands. They pitied those whom they were leaving behind, but they knew that they could not help them. Accordingly they set
+**Prompt:** A great plague had broken out  in the city, and many of the people,  both rich and poor, had perished. A great number of those who survived, who had neither wives nor children, resolved to leave the city and sail away to discover new lands. They pitied those whom they were leaving behind, but they knew that they could not help them. Accordingly they set sail by night, and meeting with a favourable wind, were many miles away from the city before dawn. They did not know to what lands they would come, but they had resolved to sail towards the west.
+**Key:** TODO
+
+### Exercise 166 [B]
+
+**Prompt:** The two armies had been gazing at each other a long time. At last an old man came forward, and asked that a warrior from each army should be chosen to fight for his countrymen. Accordingly Sohrab came forward from the one army and Rustum, his father, from the other; but neither of them knew who the other was. For it happened that when Sohrab was born and carried off by the Scythians, his father was absent. At first Sohrab prevailed; for Rustum hurled his spear with such violence that he slipped and fell on the ground. But quickly rising, he dealt his son a deadly wound; for Sohrab had heard Rustum, as he rushed forward, shout out his name, and knowing him to be his father, he did not even move a hand to defend himself.
 **Key:** TODO
 
 ### Exercise 167 [B]
@@ -4993,6 +5013,38 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Minucius promised that while the dictator was away he would not join battle.
 **Key:** TODO
 
+### Exercise 191 [B]
+
+**Prompt:** While we were wasting time the Gauls caught us up.
+**Key:** TODO
+
+**Prompt:** He was kept in prison until the king should return victorious.
+**Key:** TODO
+
+**Prompt:** While the conspirators gathered round Caesar, Antonius was led aside by Trebonius.
+**Key:** TODO
+
+**Prompt:** Do not ask him while he is angry.
+**Key:** TODO
+
+**Prompt:** Provided he reaches Rome in time, he will stand for the consulship.
+**Key:** TODO
+
+**Prompt:** Milo said he had stayed in the senate till it was dismissed.
+**Key:** TODO
+
+**Prompt:** While these were holding their conference the Gauls were seen to be stealthily advancing.
+**Key:** TODO
+
+**Prompt:** Deserters kept coming in till Manlius' army was very small.
+**Key:** TODO
+
+**Prompt:** We shall conquer if only we can entice them to battle.
+**Key:** TODO
+
+**Prompt:** He refused to fight till reinforcements came.
+**Key:** TODO
+
 ### Exercise 192 [A]
 
 **Prompt:** It was decided not to leave winter quarters till spring was approaching.
@@ -5031,6 +5083,44 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** The soldiers refused to leave their posts, although the signal for retreat had been given.
 **Key:** TODO
 
+### Exercise 193 [B]
+
+**Prompt:** While the consul was absent the danger was increasing.
+**Key:** TODO
+
+**Prompt:** Since the enemy were only two miles distant, we were not allowed to wander out of camp.
+**Key:** TODO
+
+**Prompt:** He took it ill when I asked him to repay the money I had given him.
+**Key:** TODO
+
+**Prompt:** When the priests had returned without accomplishing anything, the Romans sent the women to appease Coriolanus.
+**Key:** TODO
+
+**Prompt:** Although Pompeius took part only in the end of the war, he obtained more glory from it than Crassus.
+**Key:** TODO
+
+**Prompt:** The majority advised him to engage while the troops were still fresh.
+**Key:** TODO
+
+**Prompt:** When our messenger has returned we shall understand better what the enemy intend to do.
+**Key:** TODO
+
+**Prompt:** When men are assembled in great numbers they fall easily into riot.
+**Key:** TODO
+
+**Prompt:** Although I am anxious for peace, I am annoyed at this fresh insult.
+**Key:** TODO
+
+**Prompt:** If only they give up their arms, we shall come to an agreement.
+**Key:** TODO
+
+**Prompt:** When the war is finished the tribune will bring Caesar to trial.
+**Key:** TODO
+
+**Prompt:** It was about noon when the Senate assembled.
+**Key:** TODO
+
 ### Exercise 194 [A]
 
 **Prompt:** Both Demosthenes and the common soldiers were greatly disheartened at this defeat, though Nicias seemed almost to have expected it. He now proposed that the siege should be abandoned, since the gods refused their assistance, and they repeatedly met with disaster. But while they were still disputing the Syracusans took away from them their last means of flight. In several engagements in the harbour they destroyed the whole Athenian fleet. Now all were eager to retreat, while it was still possible, towards their allies in the western part of the island. But the superstition of Nicias deterred them from setting out till the new moon had risen; and meanwhile deserters had betrayed their plans to the Syracusans, who blocked the pass by which alone they could hope to reach the interior.
@@ -5059,6 +5149,16 @@ A second paragraph, to check that paragraphs stay apart.
 ### Exercise 199 [B]
 
 **Prompt:** A certain man dreamed that he saw an egg hanging from the top of his bed; and when he had been the next day to consult a friend what the meaning of this dream might be, the friend told him that he would find a great quantity of gold hidden under his bed. After he had been digging for several hours he found a large quantity of gold surrounded with silver. Therefore he sent his friend a small part of the silver. The man, being vexed that he had received so small a reward, sent a messenger to ask whether he could not give him part of the yolk of the egg; for (he said) inasmuch as the gold was covered with silver, the god had intended to show him the gold by the yolk and the silver by the rest. But for my part I am not persuaded that this story is true.
+**Key:** TODO
+
+### Exercise 200 [B]
+
+**Prompt:** This man, although he had been banished from his country on a false charge, did not cease, as often as opportunity was offered, to help her to the best of his ability. He was not the man to put his own prosperity before that of the State; and he used to say that when his countrymen needed him they would recall him; till that time should arrive he was willing to remain in exile. Soon an occasion was offered him to show his devotion. A conspiracy was formed by some desperate men, who killed the chief magistrates, and assumed supreme power. In this crisis the citizens remembered the exile, and sent messengers to ask him to come to their help. He forgot all the wrongs which he had suffered, and by his arrival brought safety to the State which had treated him so unjustly.
+**Key:** TODO
+
+### Exercise 201 [B]
+
+**Prompt:** Rutilius was not fit to be made governor of a province. On his departure from Asia, while visiting Ephesus, a city whose inhabitants worship Diana, he had robbed the temple of that goddess. And he did many other such things as would offend all Romans of the old character. And as often as he committed a theft he had a jest to justify it by. He said he always took readily the little golden cups which the statues of gods held in their outstretched hands. And when his companions asked him whether he did not expect some day to be punished, he said the gods would not punish a man who, after praying to them for benefits, took the first gift which they offered him. When he was old he did just the same things as he had done when a young man. When on the point of death he said, "One thing I have been repenting for a long time—that I did not take the golden cloak which Jupiter wears in his temple in Messenia. I could have given him a wollen one for it."
 **Key:** TODO
 
 ## Conditional Sentences
@@ -5390,6 +5490,11 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Hanno was now entrusted with the command. If he had followed1 the example of Hamiltar, the Romans would without doubt have been defeated. But before he had held the command long he proved himself entirely unworthy of confidence. If ever he won a partial success,2 he was unable to make use of it; and after having won, as he thought, a complete victory, he allowed his camp to be surprised and taken. These circumstances the Carthaginians once more offered Hamilcar the command, although they could not expect a man whom they had treated so unjustly before to come to their help. But Hamiltar, still placing his country before all else, consented to take the command. By his strict discipline, by his energy, and by his great influence with the Numidian chiefs, he defeated the enemy in a pitched battle, and recovered a considerable number of cities which had revolted.
 **Key:** TODO
 
+### Exercise 221 [B]
+
+**Prompt:** When Ulysses was cast upon the island of Phaeacia, he was treated with all the hospitality which in those days strangers used everywhere to receive. Nausicaa, the king's daughter, was the first person who met him, and she conducted him to her father's palace. The best raiment which the maidens had woven was bestowed upon him; and he enjoyed the most sumptuous feast which his hosts could provide. On the next day games were held, and he was asked to join in them, an honour which he at first refused. But afterwards, stung by the insults of the king's son, the only man who forgot his duty to a guest, he showed that his strength was almost as great now as when he fought against Troy, and he surpassed the Phaeacians in their own sports.
+**Key:** TODO
+
 ### Exercise 222 [B]
 
 **Prompt:** If ever a man deserved to be well treated by his fellow citizens it was Tib. Gracchus. Son of a father who had pacified Spain (a work in which a whole series of Consuls had failed), and connected by birth with both the conquerors of Africa, he might have easily claimed the first place in the state, if he had been willing to obey the laws without 8 trying to change them. But he had to journey through Etruria to his first province, Spain, and that country, then desolate, devoid of freemen, cultivated by slaves, made such an impression on him that he determined to find a remedy if he perished in the attempt. All the best men of Rome favoured the laws he proposed, and had not a tribune stood in the way he would have accomplished his work with the goodwill of most, if not all.
@@ -5538,6 +5643,11 @@ A second paragraph, to check that paragraphs stay apart.
 ### Exercise 229 [B]
 
 **Prompt:** However men may differ as to Napoleon's character, there can be no doubt that he acquired a wonderful influence over his soldiers. If they sometimes grumbled at his orders in private, yet, when he led them to battle, there was not a man who was not ready to risk his life for him. They did this, although it was evident that he for his part never tried to spare the lives of his men, but was resolved to crush the enemy, however great the losses on his own side might be. Thus it happened that France came off victorious in so many conflicts, although she was opposed by many powerful enemies at the same time.
+**Key:** TODO
+
+### Exercise 230 [B]
+
+**Prompt:** The determination of the Athenians remained unshaken, in spite of the desertion of so many of the Greek States. They readily granted to the Spartans the supreme command of the forces by sea as well as by land, although they themselves furnished two-thirds of the entire fleet. The great Themistocles tried to inspire the other Greeks with some of the enthusiasm which he had aroused in the Athenians. Had he not displayed as much wisdom as valour, the cause of Greek freedom would have been lost. By his advice the confederates bound themselves to resist to the death, and in case of success to consecrate to the Delphian god a tenth part of the property of all Grecian states which had surrendered to the Persians of their own accord.
 **Key:** TODO
 
 ## Comparative Clauses
@@ -5742,6 +5852,38 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** If you stay in my house you will certainly be attacked by these men. (*Put into Oratio Obliqua after a verb in a Historic tense*)
 **Key:** TODO
 
+### Exercise 240 [B]
+
+**Prompt:** Where can we stay to-night?
+**Key:** TODO
+
+**Prompt:** I am not sure that I shall reach you in time.
+**Key:** TODO
+
+**Prompt:** The two legions which I had I have sent to Pompey.
+**Key:** TODO
+
+**Prompt:** Here there is no safety either for me or for you.
+**Key:** TODO
+
+**Prompt:** If he kept his word he would be here now.
+**Key:** TODO
+
+**Prompt:** Let us all remember that liberty depends for us on this one battle.
+**Key:** TODO
+
+**Prompt:** Never give away your money to a man you do not know.
+**Key:** TODO
+
+**Prompt:** It is not easy, my friend, to think of the interests of your fellow-citizens and at the same time of your own.
+**Key:** TODO
+
+**Prompt:** Is my friend to be neglected because he is away?
+**Key:** TODO
+
+**Prompt:** Why should I humour a man who is my father's freedman?
+**Key:** TODO
+
 ### Exercise 241 [A]
 
 **Prompt:** Labienus was the next to speak, and he expressed contempt for Caesar's forces. They must not imagine, he said, that this was the army which conquered Gaul and Germany. He was present himself at the battles fought in those countries, and was not rashly stating facts beyond his knowledge. A very small fraction of that army survived. Many had been destroyed by pestilence, many had gone home. Had they not heard that regiments had been manufactured  at Brundisium out of the wounded that had been left behind? The forces which they saw before them were raw recruits, and most of them came from colonies beyond the Po. Moreover the flower of the army had perished in the two engagements at Dyrrhachium. He himself finally would swear never to return to the camp unless victorious; let all the rest follow his example.
@@ -5775,6 +5917,11 @@ A second paragraph, to check that paragraphs stay apart.
 ### Exercise 247 [A]
 
 **Prompt:** There are men in our times who seem to desire not only to change the laws (which perhaps would be a laudable desire 2), but to upset the whole state. I was listening to one such yesterday as he addressed a crowd of artisans in the forum. (Or. Obl.) "Who is it," he asked them, "that oppresses us? Who is it for whom we pile up wealth, while we want ourselves money to buy food? You yourselves can answer (the question), nor is there any need for me to tell you. Our senators have the power to prevent good laws being carried, and M. Crassus buys the consulship every year for himself and his friends. Fellow-citizens, there is only one remedy—let us drive them from the city. Let us teach them by fire and bloodshed how great a wrong they have done to the people."
+**Key:** TODO
+
+### Exercise 248 [A]
+
+**Prompt:** Three days after the setting out of the troops from Rome the gloomy intelligence arrived that the enemy, after having utterly routed the Roman army on the 12th of March, were now in possession of the city of Corioli, and all the territory and other property of the allies. (Or. Obl.) "I am the only man," said the messenger, "who has survived the battle. The enemy, flushed with recent victory, are coming in, and must even now be not more than three miles from the city. So savage is their temper, that I am sure no one, however old and infirm, will be spared." Having heard this the Senate determined at once to send envoys to meet the enemy on their approach, with the intention of suing for peace.
 **Key:** TODO
 
 ### Exercise 249 [B]

@@ -5954,6 +5954,18 @@
         },
         {
           "id": "s03",
+          "title": "Exercise 108 [B]",
+          "boxes": [],
+          "exercises": [
+            {
+              "id": "ex01",
+              "prompt": "The French general was unwilling to attack us at close quarters, because his troops were inexperienced in battle, and he thought they would fight best (when) sheltered by ramparts. Moreover, three years before his troops had been unable to resist the English hand to hand, but having been withdrawn into the town, had defended the walls obstinately. The recollection of that time and the desire to prolong the war induced him to remain where he was. However, in order to give the Belgians an opportunity of deserting us, he sent out troops of cavalry as far as our outposts. But for fear of this we employed no Belgians as sentinels. For throughout the whole year we were expecting every day they would desert us.",
+              "key": "TODO"
+            }
+          ]
+        },
+        {
+          "id": "s04",
           "title": "Exercise 109 [B]",
           "boxes": [],
           "exercises": [
@@ -6427,6 +6439,18 @@
         },
         {
           "id": "s10",
+          "title": "Exercise 121 [B]",
+          "boxes": [],
+          "exercises": [
+            {
+              "id": "ex01",
+              "prompt": "In the following year Cleon was sent to Macedonia to recover the cities which had been taken by the Spartans. He first marched to Amphipolis, and encamped on rising ground near the city. In the meanwhile Brasidas, the Spartan general, who knew what sort of man Cleon was, resolved to deceive him by a trick. He ordered his men not to show themselves on the wall, but to conceal themselves behind the ramparts. Meanwhile he sent out spies to discover how large the forces of Cleon were, and if reinforcements were coming. These men brought back word that the army of the enemy was small, and was not drawn up carefully. Then Brasidas ordered his men to throw open the gates and attack the enemy at once. The Athenians, who did not trust their general, took to flight, and most of them were killed.",
+              "key": "TODO"
+            }
+          ]
+        },
+        {
+          "id": "s11",
           "title": "Exercise 122 [B]",
           "boxes": [],
           "exercises": [
@@ -6438,7 +6462,7 @@
           ]
         },
         {
-          "id": "s11",
+          "id": "s12",
           "title": "Exercise 123 [B]",
           "boxes": [],
           "exercises": [
@@ -6857,6 +6881,18 @@
         },
         {
           "id": "s06",
+          "title": "Exercise 138 [B]",
+          "boxes": [],
+          "exercises": [
+            {
+              "id": "ex01",
+              "prompt": "The soldier, thus recognized, was soon surrounded by a mob of citizens asking who he was, where he came from, where he was going, for what purpose he was in the town, and why he had not come through the gates, but had climbed over the wall in the night time. In no wise terrified, he replied that neither could he answer so many things at once, nor was it the business of private citizens to know what was his name or what he came for. On which he was dragged with much violence to the magistrates, who questioned him again as to his purposes. As he would not speak, they were deliberating whether they ought to detain him or set him free; but there came up a soldier who pretended to recognize the prisoner, and asked whether he had not been seen in the rebels' camp.",
+              "key": "TODO"
+            }
+          ]
+        },
+        {
+          "id": "s07",
           "title": "Exercise 139 [B]",
           "boxes": [],
           "exercises": [
@@ -7904,13 +7940,25 @@
           "exercises": [
             {
               "id": "ex01",
-              "prompt": "A great plague had broken out  in the city, and many of the people,  both rich and poor, had perished. A great number of those who survived, who had neither wives nor children, resolved to leave the city and sail away to discover new lands. They pitied those whom they were leaving behind, but they knew that they could not help them. Accordingly they set",
+              "prompt": "A great plague had broken out  in the city, and many of the people,  both rich and poor, had perished. A great number of those who survived, who had neither wives nor children, resolved to leave the city and sail away to discover new lands. They pitied those whom they were leaving behind, but they knew that they could not help them. Accordingly they set sail by night, and meeting with a favourable wind, were many miles away from the city before dawn. They did not know to what lands they would come, but they had resolved to sail towards the west.",
               "key": "TODO"
             }
           ]
         },
         {
           "id": "s03",
+          "title": "Exercise 166 [B]",
+          "boxes": [],
+          "exercises": [
+            {
+              "id": "ex01",
+              "prompt": "The two armies had been gazing at each other a long time. At last an old man came forward, and asked that a warrior from each army should be chosen to fight for his countrymen. Accordingly Sohrab came forward from the one army and Rustum, his father, from the other; but neither of them knew who the other was. For it happened that when Sohrab was born and carried off by the Scythians, his father was absent. At first Sohrab prevailed; for Rustum hurled his spear with such violence that he slipped and fell on the ground. But quickly rising, he dealt his son a deadly wound; for Sohrab had heard Rustum, as he rushed forward, shout out his name, and knowing him to be his father, he did not even move a hand to defend himself.",
+              "key": "TODO"
+            }
+          ]
+        },
+        {
+          "id": "s04",
           "title": "Exercise 167 [B]",
           "boxes": [],
           "exercises": [
@@ -8725,6 +8773,63 @@
         },
         {
           "id": "s10",
+          "title": "Exercise 191 [B]",
+          "boxes": [],
+          "exercises": [
+            {
+              "id": "ex01",
+              "prompt": "While we were wasting time the Gauls caught us up.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex02",
+              "prompt": "He was kept in prison until the king should return victorious.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex03",
+              "prompt": "While the conspirators gathered round Caesar, Antonius was led aside by Trebonius.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex04",
+              "prompt": "Do not ask him while he is angry.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex05",
+              "prompt": "Provided he reaches Rome in time, he will stand for the consulship.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex06",
+              "prompt": "Milo said he had stayed in the senate till it was dismissed.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex07",
+              "prompt": "While these were holding their conference the Gauls were seen to be stealthily advancing.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex08",
+              "prompt": "Deserters kept coming in till Manlius' army was very small.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex09",
+              "prompt": "We shall conquer if only we can entice them to battle.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex10",
+              "prompt": "He refused to fight till reinforcements came.",
+              "key": "TODO"
+            }
+          ]
+        },
+        {
+          "id": "s11",
           "title": "Exercise 192 [A]",
           "boxes": [],
           "exercises": [
@@ -8791,7 +8896,74 @@
           ]
         },
         {
-          "id": "s11",
+          "id": "s12",
+          "title": "Exercise 193 [B]",
+          "boxes": [],
+          "exercises": [
+            {
+              "id": "ex01",
+              "prompt": "While the consul was absent the danger was increasing.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex02",
+              "prompt": "Since the enemy were only two miles distant, we were not allowed to wander out of camp.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex03",
+              "prompt": "He took it ill when I asked him to repay the money I had given him.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex04",
+              "prompt": "When the priests had returned without accomplishing anything, the Romans sent the women to appease Coriolanus.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex05",
+              "prompt": "Although Pompeius took part only in the end of the war, he obtained more glory from it than Crassus.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex06",
+              "prompt": "The majority advised him to engage while the troops were still fresh.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex07",
+              "prompt": "When our messenger has returned we shall understand better what the enemy intend to do.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex08",
+              "prompt": "When men are assembled in great numbers they fall easily into riot.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex09",
+              "prompt": "Although I am anxious for peace, I am annoyed at this fresh insult.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex10",
+              "prompt": "If only they give up their arms, we shall come to an agreement.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex11",
+              "prompt": "When the war is finished the tribune will bring Caesar to trial.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex12",
+              "prompt": "It was about noon when the Senate assembled.",
+              "key": "TODO"
+            }
+          ]
+        },
+        {
+          "id": "s13",
           "title": "Exercise 194 [A]",
           "boxes": [],
           "exercises": [
@@ -8803,7 +8975,7 @@
           ]
         },
         {
-          "id": "s12",
+          "id": "s14",
           "title": "Exercise 195 [A]",
           "boxes": [],
           "exercises": [
@@ -8815,7 +8987,7 @@
           ]
         },
         {
-          "id": "s13",
+          "id": "s15",
           "title": "Exercise 196 [A]",
           "boxes": [],
           "exercises": [
@@ -8827,7 +8999,7 @@
           ]
         },
         {
-          "id": "s14",
+          "id": "s16",
           "title": "Exercise 197 [A]",
           "boxes": [],
           "exercises": [
@@ -8839,7 +9011,7 @@
           ]
         },
         {
-          "id": "s15",
+          "id": "s17",
           "title": "Exercise 198 [B]",
           "boxes": [],
           "exercises": [
@@ -8851,13 +9023,37 @@
           ]
         },
         {
-          "id": "s16",
+          "id": "s18",
           "title": "Exercise 199 [B]",
           "boxes": [],
           "exercises": [
             {
               "id": "ex01",
               "prompt": "A certain man dreamed that he saw an egg hanging from the top of his bed; and when he had been the next day to consult a friend what the meaning of this dream might be, the friend told him that he would find a great quantity of gold hidden under his bed. After he had been digging for several hours he found a large quantity of gold surrounded with silver. Therefore he sent his friend a small part of the silver. The man, being vexed that he had received so small a reward, sent a messenger to ask whether he could not give him part of the yolk of the egg; for (he said) inasmuch as the gold was covered with silver, the god had intended to show him the gold by the yolk and the silver by the rest. But for my part I am not persuaded that this story is true.",
+              "key": "TODO"
+            }
+          ]
+        },
+        {
+          "id": "s19",
+          "title": "Exercise 200 [B]",
+          "boxes": [],
+          "exercises": [
+            {
+              "id": "ex01",
+              "prompt": "This man, although he had been banished from his country on a false charge, did not cease, as often as opportunity was offered, to help her to the best of his ability. He was not the man to put his own prosperity before that of the State; and he used to say that when his countrymen needed him they would recall him; till that time should arrive he was willing to remain in exile. Soon an occasion was offered him to show his devotion. A conspiracy was formed by some desperate men, who killed the chief magistrates, and assumed supreme power. In this crisis the citizens remembered the exile, and sent messengers to ask him to come to their help. He forgot all the wrongs which he had suffered, and by his arrival brought safety to the State which had treated him so unjustly.",
+              "key": "TODO"
+            }
+          ]
+        },
+        {
+          "id": "s20",
+          "title": "Exercise 201 [B]",
+          "boxes": [],
+          "exercises": [
+            {
+              "id": "ex01",
+              "prompt": "Rutilius was not fit to be made governor of a province. On his departure from Asia, while visiting Ephesus, a city whose inhabitants worship Diana, he had robbed the temple of that goddess. And he did many other such things as would offend all Romans of the old character. And as often as he committed a theft he had a jest to justify it by. He said he always took readily the little golden cups which the statues of gods held in their outstretched hands. And when his companions asked him whether he did not expect some day to be punished, he said the gods would not punish a man who, after praying to them for benefits, took the first gift which they offered him. When he was old he did just the same things as he had done when a young man. When on the point of death he said, \"One thing I have been repenting for a long time—that I did not take the golden cloak which Jupiter wears in his temple in Messenia. I could have given him a wollen one for it.\"",
               "key": "TODO"
             }
           ]
@@ -9493,6 +9689,18 @@
         },
         {
           "id": "s08",
+          "title": "Exercise 221 [B]",
+          "boxes": [],
+          "exercises": [
+            {
+              "id": "ex01",
+              "prompt": "When Ulysses was cast upon the island of Phaeacia, he was treated with all the hospitality which in those days strangers used everywhere to receive. Nausicaa, the king's daughter, was the first person who met him, and she conducted him to her father's palace. The best raiment which the maidens had woven was bestowed upon him; and he enjoyed the most sumptuous feast which his hosts could provide. On the next day games were held, and he was asked to join in them, an honour which he at first refused. But afterwards, stung by the insults of the king's son, the only man who forgot his duty to a guest, he showed that his strength was almost as great now as when he fought against Troy, and he surpassed the Phaeacians in their own sports.",
+              "key": "TODO"
+            }
+          ]
+        },
+        {
+          "id": "s09",
           "title": "Exercise 222 [B]",
           "boxes": [],
           "exercises": [
@@ -9770,6 +9978,18 @@
             {
               "id": "ex01",
               "prompt": "However men may differ as to Napoleon's character, there can be no doubt that he acquired a wonderful influence over his soldiers. If they sometimes grumbled at his orders in private, yet, when he led them to battle, there was not a man who was not ready to risk his life for him. They did this, although it was evident that he for his part never tried to spare the lives of his men, but was resolved to crush the enemy, however great the losses on his own side might be. Thus it happened that France came off victorious in so many conflicts, although she was opposed by many powerful enemies at the same time.",
+              "key": "TODO"
+            }
+          ]
+        },
+        {
+          "id": "s08",
+          "title": "Exercise 230 [B]",
+          "boxes": [],
+          "exercises": [
+            {
+              "id": "ex01",
+              "prompt": "The determination of the Athenians remained unshaken, in spite of the desertion of so many of the Greek States. They readily granted to the Spartans the supreme command of the forces by sea as well as by land, although they themselves furnished two-thirds of the entire fleet. The great Themistocles tried to inspire the other Greeks with some of the enthusiasm which he had aroused in the Athenians. Had he not displayed as much wisdom as valour, the cause of Greek freedom would have been lost. By his advice the confederates bound themselves to resist to the death, and in case of success to consecrate to the Delphian god a tenth part of the property of all Grecian states which had surrendered to the Persians of their own accord.",
               "key": "TODO"
             }
           ]
@@ -10153,6 +10373,63 @@
         },
         {
           "id": "s04",
+          "title": "Exercise 240 [B]",
+          "boxes": [],
+          "exercises": [
+            {
+              "id": "ex01",
+              "prompt": "Where can we stay to-night?",
+              "key": "TODO"
+            },
+            {
+              "id": "ex02",
+              "prompt": "I am not sure that I shall reach you in time.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex03",
+              "prompt": "The two legions which I had I have sent to Pompey.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex04",
+              "prompt": "Here there is no safety either for me or for you.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex05",
+              "prompt": "If he kept his word he would be here now.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex06",
+              "prompt": "Let us all remember that liberty depends for us on this one battle.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex07",
+              "prompt": "Never give away your money to a man you do not know.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex08",
+              "prompt": "It is not easy, my friend, to think of the interests of your fellow-citizens and at the same time of your own.",
+              "key": "TODO"
+            },
+            {
+              "id": "ex09",
+              "prompt": "Is my friend to be neglected because he is away?",
+              "key": "TODO"
+            },
+            {
+              "id": "ex10",
+              "prompt": "Why should I humour a man who is my father's freedman?",
+              "key": "TODO"
+            }
+          ]
+        },
+        {
+          "id": "s05",
           "title": "Exercise 241 [A]",
           "boxes": [],
           "exercises": [
@@ -10164,7 +10441,7 @@
           ]
         },
         {
-          "id": "s05",
+          "id": "s06",
           "title": "Exercise 242 [A]",
           "boxes": [],
           "exercises": [
@@ -10176,7 +10453,7 @@
           ]
         },
         {
-          "id": "s06",
+          "id": "s07",
           "title": "Exercise 243 [A]",
           "boxes": [],
           "exercises": [
@@ -10188,7 +10465,7 @@
           ]
         },
         {
-          "id": "s07",
+          "id": "s08",
           "title": "Exercise 244 [A]",
           "boxes": [],
           "exercises": [
@@ -10200,7 +10477,7 @@
           ]
         },
         {
-          "id": "s08",
+          "id": "s09",
           "title": "Exercise 245 [A]",
           "boxes": [],
           "exercises": [
@@ -10212,7 +10489,7 @@
           ]
         },
         {
-          "id": "s09",
+          "id": "s10",
           "title": "Exercise 246 [A]",
           "boxes": [],
           "exercises": [
@@ -10224,7 +10501,7 @@
           ]
         },
         {
-          "id": "s10",
+          "id": "s11",
           "title": "Exercise 247 [A]",
           "boxes": [],
           "exercises": [
@@ -10236,7 +10513,19 @@
           ]
         },
         {
-          "id": "s11",
+          "id": "s12",
+          "title": "Exercise 248 [A]",
+          "boxes": [],
+          "exercises": [
+            {
+              "id": "ex01",
+              "prompt": "Three days after the setting out of the troops from Rome the gloomy intelligence arrived that the enemy, after having utterly routed the Roman army on the 12th of March, were now in possession of the city of Corioli, and all the territory and other property of the allies. (Or. Obl.) \"I am the only man,\" said the messenger, \"who has survived the battle. The enemy, flushed with recent victory, are coming in, and must even now be not more than three miles from the city. So savage is their temper, that I am sure no one, however old and infirm, will be spared.\" Having heard this the Senate determined at once to send envoys to meet the enemy on their approach, with the intention of suing for peace.",
+              "key": "TODO"
+            }
+          ]
+        },
+        {
+          "id": "s13",
           "title": "Exercise 249 [B]",
           "boxes": [],
           "exercises": [
@@ -10248,7 +10537,7 @@
           ]
         },
         {
-          "id": "s12",
+          "id": "s14",
           "title": "Exercise 250 [B]",
           "boxes": [],
           "exercises": [
@@ -10260,7 +10549,7 @@
           ]
         },
         {
-          "id": "s13",
+          "id": "s15",
           "title": "Exercise 251 [B]",
           "boxes": [],
           "exercises": [
@@ -10272,7 +10561,7 @@
           ]
         },
         {
-          "id": "s14",
+          "id": "s16",
           "title": "Exercise 252 [B]",
           "boxes": [],
           "exercises": [
@@ -10284,7 +10573,7 @@
           ]
         },
         {
-          "id": "s15",
+          "id": "s17",
           "title": "Exercise 253 [B]",
           "boxes": [],
           "exercises": [
@@ -10296,7 +10585,7 @@
           ]
         },
         {
-          "id": "s16",
+          "id": "s18",
           "title": "Exercise 254 [B]",
           "boxes": [],
           "exercises": [
@@ -10308,7 +10597,7 @@
           ]
         },
         {
-          "id": "s17",
+          "id": "s19",
           "title": "Exercise 255 [A]",
           "boxes": [],
           "exercises": [
@@ -10320,7 +10609,7 @@
           ]
         },
         {
-          "id": "s18",
+          "id": "s20",
           "title": "Exercise 256 [B]",
           "boxes": [],
           "exercises": [
