@@ -4,9 +4,9 @@
 
 **Year:** 1913
 
-**Blurb:** North and Hillard's *Latin Prose Composition for the Middle Forms of Schools* was one of the most widely used Latin Prose Composition books, and remains popular to this day. *Note that the current content was automatically scraped from scans, and contains many errors. It has been proofread only up to Exercise 9.*
+**Blurb:** North and Hillard's *Latin Prose Composition for the Middle Forms of Schools* was one of the most widely used Latin Prose Composition books, and remains popular to this day. *Note that the current content was automatically scraped from scans, and contains many errors. It has been proofread only up to Exercise 19.*
 
-## Preliminary Exercises
+## Preliminary Exercises (Ex. A–K)
 
 ### Exercise A
 
@@ -671,7 +671,7 @@
 **Prompt:** I killed him after these things, not on account of them.
 **Key:** Post hās rēs, nōn propter hās rēs, eum interfēcī.
 
-## Sequence of Tenses
+## Sequence of Tenses (Ex. 1)
 
 **Notes:** PLACEHOLDER: a section-level box. It belongs to the whole *Sequence of Tenses* section, so it sits above Exercise 1.
 
@@ -723,7 +723,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** We shall work in order that we *may become* rich.
 **Key:** Present.
 
-## Final Sentences
+## Final Sentences (Ex. 2–5)
 
 ### Exercise 2 [A]
 
@@ -915,7 +915,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** That they may not be caught by the enemy do not send many men.
 **Key:** Nē ab hostibus capiantur nōlī multōs mittere.
 
-## Consecutive Sentences
+## Consecutive Sentences (Ex. 6–9)
 
 ### Exercise 6 [A]
 
@@ -1101,7 +1101,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** They worked so well that they became rich, and were praised by all.
 **Key:** Tam bene labōrābant ut dīvitēs fierent et ab omnibus laudārentur.
 
-## Final and Consecutive Sentences
+## Final and Consecutive Sentences (Ex. 10–19)
 
 ### Exercise 10 [A]
 
@@ -1356,7 +1356,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Pyrrhus, the Greek, gave money to Fabricius, the Roman general, that he might betray the Roman army. But no present was great enough to tempt Fabricius. A Greek came to the Roman camp that he might receive a reward, and then kill the king. But so upright was Fabricius that he sent the man back to the king to be punished by him.
 **Key:** Pyrrhus, rēx Graecus, pecūniam dedit Fabriciō, ducī Rōmānō, ut exercitum Rōmānum prōderet. Nūllum autem dōnum tantum erat ut Fabricium temptāret. Graecus quīdam ad castra Rōmāna vēnit ut dōnum acciperet et tunc rēgem interficeret. Sed tam probus erat Fabricius ut hominem rēgī redderet ut ab eō pūnīrētur.
 
-## Infinitives
+## Infinitives (Ex. 20–23)
 
 ### Exercise 20 [A]
 
@@ -1559,7 +1559,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** You force me to speak against my will.
 **Key:** TODO
 
-## Participles
+## Participles (Ex. 24–35)
 
 ### Exercise 24 [A]
 
@@ -1944,7 +1944,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Returning to the top of the hill the scout saw the enemy slowly advancing across the plain. Coming to the camp he told these things to the general. Immediately our camp was moved, and we set out to the other side of the river. Having broken down the bridge, so that the enemy might not follow us, we marched the whole day through the woods, and as night approached reached the city of Spoletium. Here we determined to collect provisions and defend ourselves. The walls and gates of the city having been made by the Romans were very strong.
 **Key:** TODO
 
-## Time, Place, Space
+## Time, Place, Space (Ex. 36–41)
 
 ### Exercise 36 [A]
 
@@ -2090,7 +2090,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** For many days we remained within our camp awaiting the enemy's attack. All night we heard their shouts and songs, but by day we did not see them, nor did we dare to go out to explore. Their camp seemed to be pitched about six hundred yards from us, and there was a river between about twenty feet broad. At last we resolved to escape by this river. Accordingly on a dark night we left the camp, and a large boat having been got ready we began to advance up the river without the knowledge of the enemy.
 **Key:** TODO
 
-## Ablatives of Comparison, Quality, and Measure
+## Ablatives of Comparison, Quality, and Measure (Ex. 42–43)
 
 ### Exercise 42 [A]
 
@@ -2171,7 +2171,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Our city is many times larger than yours.
 **Key:** TODO
 
-## Indirect Statement
+## Indirect Statement (Ex. 44–56)
 
 ### Exercise 44 [A]
 
@@ -2442,7 +2442,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** I have many friends, but of them all I think Caius is the cleverest. Once the brother of Caius was accused on account of some offence, and Caius was compelled to give evidence. The accusers wished to make him angry, so that he might deny what he had already said. But he knew that they desired this, and gave his evidence without anger. At length one of the accusers said, "Go away, my friend: you are a very clever man." Caius replied that he wished that he could say the same of them, but that he had sworn to tell the truth.
 **Key:** TODO
 
-## Price and Value
+## Price and Value (Ex. 57–58)
 
 ### Exercise 57 [A]
 
@@ -2508,7 +2508,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** For how much money was he liberated?
 **Key:** TODO
 
-## Partitive Genitive
+## Partitive Genitive (Ex. 59–60)
 
 ### Exercise 59 [A]
 
@@ -2574,7 +2574,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Send to our help the best of your ships.
 **Key:** TODO
 
-## Verbs Governing the Dative
+## Verbs Governing the Dative (Ex. 61–62)
 
 ### Exercise 61 [A]
 
@@ -2655,7 +2655,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** They are much more devoted to agriculture than to war.
 **Key:** TODO
 
-## Exercises for Revision I
+## Exercises for Revision I (Ex. 63–70)
 
 ### Exercise 63 [A]
 
@@ -2697,7 +2697,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** The French king himself was the bravest knight in his army. He himself was wounded, and his horse was killed under him; but he rose immediately, and led his men again against the enemy. They charged a squadron of Germans, amongst whom was the emperor himself. The Germans, thinking that their emperor would be taken prisoner, came up to his help, and opened for him a way of escape. Thereupon Philip remarked to his men that they would only see the emperor's back on that day. After the flight of the emperor the French pursued his army, and defeated them with great slaughter.
 **Key:** TODO
 
-## Passive of Intransitive Verbs
+## Passive of Intransitive Verbs (Ex. 71–72)
 
 ### Exercise 71 [A]
 
@@ -2763,7 +2763,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** You will be accused and not spared.
 **Key:** TODO
 
-## Direct Command
+## Direct Command (Ex. 73–74)
 
 ### Exercise 73 [A]
 
@@ -2829,7 +2829,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Do not let slip this opportunity.
 **Key:** TODO
 
-## Indirect Command
+## Indirect Command (Ex. 75–84)
 
 ### Exercise 75 [A]
 
@@ -3007,7 +3007,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** The general vainly tried to persuade his men to follow him through the wood. He told them that the enemy had retreated, and that no one would attack them on the march. But they replied that night was approaching, and that many enemies could conceal themselves behind the trees; and they begged him to allow them to pass the night in the camp. But the general would not allow this, but said that he himself would advance at once even with a few men. The rest he advised to return to the city, and tell their friends that they had been unwilling to march against the enemy.
 **Key:** TODO
 
-## Dative of Purpose
+## Dative of Purpose (Ex. 85–86)
 
 ### Exercise 85 [A]
 
@@ -3079,7 +3079,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** The position itself was a great help to the Gauls.
 **Key:** TODO
 
-## Ablatives of Origin, Separation, and Association
+## Ablatives of Origin, Separation, and Association (Ex. 87–88)
 
 ### Exercise 87 [A]
 
@@ -3154,7 +3154,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** He left the city in a passion.
 **Key:** TODO
 
-## Ablatives of Respect and Manner
+## Ablatives of Respect and Manner (Ex. 89–90)
 
 ### Exercise 89 [A]
 
@@ -3232,7 +3232,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** We are inferior to the enemy in numbers, but our men excel others in courage.
 **Key:** TODO
 
-## Exercises for Revision II
+## Exercises for Revision II (Ex. 91–98)
 
 ### Exercise 91 [A]
 
@@ -3274,7 +3274,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** We set out from Moscow about the third watch, so that no disturbance might be excited by our friends. I never expected to see my brothers again. For thirty-three days we marched along a road covered by snow a foot deep. Sometimes one of us fell down, and was unable to move further. Our guards did not try to urge him on, for they knew well that the wolves would have him for their prey before the next day. I now often envy those who were thus left on the road, and prefer death to the evils which daily press upon me. I am compelled to work, but that is the least of my ills; I am compelled to see the sufferings of the women who with us dared everything for the sake of liberty.
 **Key:** TODO
 
-## Gerunds and Gerundives
+## Gerunds and Gerundives (Ex. 99–103)
 
 ### Exercise 99
 
@@ -3457,7 +3457,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** They are here to ask for pardon.
 **Key:** TODO
 
-## Supines
+## Supines (Ex. 104–105)
 
 ### Exercise 104 [A]
 
@@ -3523,7 +3523,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** He spoke with a voice difficult to hear.
 **Key:** TODO
 
-## Exercises for Revision III
+## Exercises for Revision III (Ex. 106–109)
 
 ### Exercise 106 [A]
 
@@ -3545,7 +3545,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** The Athenians hoped that a Spartan army would march into Boeotia, and had taken no measures to save their families and property. Therefore they saw with the utmost fear and dismay that the Barbarians were advancing with all their forces for the sake of attacking their city. It was evident that in six days Xerxes would be at Athens, and this seemed a very short time for removing the population of a whole city. But they knew that it was of the greatest importance to them to accomplish this, and before his arrival they had safely removed all who were willing to leave their homes. Some were taken to Aegina, others to Troezen; but many could not be induced to proceed farther than Salamis.
 **Key:** TODO
 
-## Direct Questions
+## Direct Questions (Ex. 110–111)
 
 ### Exercise 110 [A]
 
@@ -3617,7 +3617,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Where did you buy this horse? Where did you send the letter? Where did these ships come from?
 **Key:** TODO
 
-## Indirect Questions
+## Indirect Questions (Ex. 112–123)
 
 ### Exercise 112 [A]
 
@@ -3838,7 +3838,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** I once went to the house of a celebrated man, who had formerly been a friend of mine, to ask if he would help me in a matter which I had in hand. The servant (slave) said he was not at home, but as I had caught sight of my friend, I knew the fellow lied. Some days after the great man came to my house, and I, having no servant, opened the door to him myself. On seeing him I exclaimed, with unmoved countenance, "He is not at home." In astonishment my friend asked whether I was mad. To which I replied, "I believed your servant when he told lies about you. Are you not willing to believe me when I speak about myself?"
 **Key:** TODO
 
-## Subordinate Clauses in Indirect Statement
+## Subordinate Clauses in Indirect Statement (Ex. 124–127)
 
 ### Exercise 124 [A]
 
@@ -3860,7 +3860,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Croesus said he had never heard of these men, and asked Solon who they were. The latter replied that they were two youths of great piety, whose mother was a priestess. [He said that] when she wished to go to the temple the oxen which used to draw her cart had died, and that her two sons had drawn her there instead of the oxen; that therefore she had prayed to the gods to give them their best gift, and in the night they had both died. By this story Solon wishes to prove that those who are alive must not be accounted happy, since all are liable to misfortune; but that those who have met an honourable death are indeed the happiest.
 **Key:** TODO
 
-## Impersonal Verbs
+## Impersonal Verbs (Ex. 128–130)
 
 ### Exercise 128
 
@@ -3992,7 +3992,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Why do you repent of saving the state?
 **Key:** TODO
 
-## Genitive Case
+## Genitive Case (Ex. 131–132)
 
 ### Exercise 131 [A]
 
@@ -4070,7 +4070,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** These barbarians seem skilled in making bridges.
 **Key:** TODO
 
-## Exercises for Revision IV
+## Exercises for Revision IV (Ex. 133–139)
 
 ### Exercise 133 [A]
 
@@ -4107,7 +4107,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** A boy and his sister were once found by the inhabitants of a village, near the entrance of a cavern. They were in form like other men, but they were different in the colour of their skin, which was tinged with a green colour. No one could understand what they said. When they were brought to the house of a certain knight they wept bitterly. Food being set before them they refused to touch it, though it was clear that they were tormented by great hunger. At length, when some beans were brought into the house, they asked by signs that these should be given them. They fed on these with great delight, and for a long time would eat no other food. The boy, however, was always languid and sad, and died in a short time.
 **Key:** TODO
 
-## Relative with the Subjunctive
+## Relative with the Subjunctive (Ex. 140–148)
 
 ### Exercise 140 [B]
 
@@ -4298,7 +4298,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** The Carthaginians had now reached the highest point of the mountains; they encamped on a large plateau where they could rest for some days. But it was a cold and desolate place, and not one where they could remain long, especially as winter was approaching. Many had been left behind on the march, overcome with want and hardships; and the cold was terrible to men who came from Spain and Africa. But Hannibal encouraged them, and pointed out that from this place the road led downwards, and that it would soon lead them to a country where they would find friends. "There lies Italy," cried he; "yonder is the way to Rome."
 **Key:** TODO
 
-## Gerund and Gerundive Expressing Obligation
+## Gerund and Gerundive Expressing Obligation (Ex. 149–154)
 
 ### Exercise 149 [A]
 
@@ -4438,7 +4438,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Accordingly Postumius sent ambassadors to ask for fair terms. Pontius the Samnite replied that they must give hostages and surrender their arms, and must themselves be sent under the yoke. At length these disgraceful conditions were accepted, and the Romans were allowed to depart. To reach home they had to pass through the country of their Campanian allies, and even ask them for food and clothes. The Roman Senate refused to accept the treaty, and sent back the consul to surrender himself to the Samnites.
 **Key:** TODO
 
-## Verbs of Fearing
+## Verbs of Fearing (Ex. 155–159)
 
 ### Exercise 155
 
@@ -4564,7 +4564,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** A peasant on the point of death summoned his sons, and told them that the end of his life was near. "My sons," he said, "I am not afraid that you will disobey my commands, or forget me when I am dead. I therefore bid you work diligently in my vineyard, for by doing this you will discover great riches." When the old man died, his sons remembered his words, and began to dig up the soil with all their might, hoping to find great riches concealed there. Soon however they were afraid that they had been deceived, for they could find neither gold nor silver; and at first they regretted their labour. But at last they discovered what their father had intended, for by carefully digging up the ground, they made it so fertile that it produced excellent vines.
 **Key:** TODO
 
-## Causal Clauses
+## Causal Clauses (Ex. 160–163)
 
 ### Exercise 160 [A]
 
@@ -4652,7 +4652,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Some Irishmen had been brought to trial on the charge of stirring up a revolution in their country. They asserted that they had done nothing contrary to the law of nations, since the English were oppressing their land, and they themselves were only trying to free her from an unjust dominion. Under these circumstances they declared that they by no means repented of their deed, especially because they had shown that it was not easy to govern Irishmen against their will. These words displeased many who were present; but since the prisoners were young, and had never before been accused of any crime, they were spared.
 **Key:** TODO
 
-## Exercises for Revision V
+## Exercises for Revision V (Ex. 164–167)
 
 ### Exercise 164 [A]
 
@@ -4674,7 +4674,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** King James's army was far superior to Monmouth's in numbers, but with such great carelessness did they take up their position on that night that they were almost surprised and destroyed by the rebels. By chance the guides whom Monmouth trusted had not told him that there was a ditch twenty-five feet wide which defended the king's camp in front. Therefore when the rebels were just going to rush forward to attack the ramparts, they were stopped by this trench. The officers ordered their men to throw the waggons into it, but the guards of the other army were now aroused, and their artillery began to play upon the rebels. It is said that Monmouth, having exhorted his men to fight bravely and hold their ground, himself rode out of the fight, hoping to find some place where he might be safe.
 **Key:** TODO
 
-## Quin and Quominus
+## Quin and Quominus (Ex. 168–175)
 
 ### Exercise 168 [A]
 
@@ -4887,7 +4887,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** In this year the Gauls, under the leadership of Brennus, crossed the Alps, and threatened Rome with war. It is said that they were provoked by certain Roman ambassadors, who violated international law by taking part in a battle fought between the Gauls and Etruscans. As the Senate refused to punish the ambassadors, the Gauls vowed with the help of the gods to avenge this wrong, and set out for Rome. At the river Allia they won a great victory over the Romans, nor were they afterwards opposed. They were greatly amazed at no one trying to prevent their entering Rome, and stopped some time outside the walls.
 **Key:** TODO
 
-## Exercises for Revision VI
+## Exercises for Revision VI (Ex. 176–181)
 
 ### Exercise 176 [A]
 
@@ -4919,7 +4919,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Ten years after, Caius, the younger brother of Tiberius, thinking he ought to avenge his brother's death, brought forward laws to upset the whole constitution. The people had not forgotten the death of Tiberius, and all the power of the senators could not prevent their electing Caius tribune of the plebs. But Tiberius had proposed his laws because he pitied the common people; Caius proposed his in order that he might the more easily satisfy his desire for revenge. He was accused also of aiming at kingship. For two years he delivered many speeches before the people, and continued to propose all such laws as might lessen the senate's power, but the most iniquitous of them was that which caused bread to be given to the common people at a very low rate.
 **Key:** TODO
 
-## Temporal Clauses
+## Temporal Clauses (Ex. 182–201)
 
 ### Exercise 182 [A]
 
@@ -5303,7 +5303,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** Rutilius was not fit to be made governor of a province. On his departure from Asia, while visiting Ephesus, a city whose inhabitants worship Diana, he had robbed the temple of that goddess. And he did many other such things as would offend all Romans of the old character. And as often as he committed a theft he had a jest to justify it by. He said he always took readily the little golden cups which the statues of gods held in their outstretched hands. And when his companions asked him whether he did not expect some day to be punished, he said the gods would not punish a man who, after praying to them for benefits, took the first gift which they offered him. When he was old he did just the same things as he had done when a young man. When on the point of death he said, "One thing I have been repenting for a long time—that I did not take the golden cloak which Jupiter wears in his temple in Messenia. I could have given him a wollen one for it."
 **Key:** TODO
 
-## Conditional Sentences
+## Conditional Sentences (Ex. 202–211)
 
 ### Exercise 202 [A]
 
@@ -5529,7 +5529,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** On receiving news of the approach of Fairfax, the governor of Raglan Castle called together his men, and spoke as follows: "If all were going well I should not conceive it to be my duty to consult the men whom I command. But since the enemy are already upon us, and we have not collected sufficient provisions, if there should be any here faint-hearted, or any that careth not to fight to the death in his Majesty's cause, let him depart, and be not burdensome to us in the siege. If I am able I will set him safe on the Welsh side of the river." If the king himself had addressed them the men could not have shown more zeal than they did on hearing this speech, and if there was any there desirous of going he did not dare to confess it.
 **Key:** TODO
 
-## Pronouns and Adverbs
+## Pronouns and Adverbs (Ex. 212–213)
 
 ### Exercise 212 [A]
 
@@ -5595,7 +5595,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** An order was given that whoever plundered the houses should be put to death.
 **Key:** TODO
 
-## Exercises for Revision VII
+## Exercises for Revision VII (Ex. 214–222)
 
 ### Exercise 214 [A]
 
@@ -5642,7 +5642,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** If ever a man deserved to be well treated by his fellow citizens it was Tib. Gracchus. Son of a father who had pacified Spain (a work in which a whole series of Consuls had failed), and connected by birth with both the conquerors of Africa, he might have easily claimed the first place in the state, if he had been willing to obey the laws without trying to change them. But he had to journey through Etruria to his first province, Spain, and that country, then desolate, devoid of freemen, cultivated by slaves, made such an impression on him that he determined to find a remedy if he perished in the attempt. All the best men of Rome favoured the laws he proposed, and had not a tribune stood in the way he would have accomplished his work with the goodwill of most, if not all.
 **Key:** TODO
 
-## Concessive Clauses
+## Concessive Clauses (Ex. 223–230)
 
 ### Exercise 223 [A]
 
@@ -5792,7 +5792,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** The determination of the Athenians remained unshaken, in spite of the desertion of so many of the Greek States. They readily granted to the Spartans the supreme command of the forces by sea as well as by land, although they themselves furnished two-thirds of the entire fleet. The great Themistocles tried to inspire the other Greeks with some of the enthusiasm which he had aroused in the Athenians. Had he not displayed as much wisdom as valour, the cause of Greek freedom would have been lost. By his advice the confederates bound themselves to resist to the death, and in case of success to consecrate to the Delphian god a tenth part of the property of all Grecian states which had surrendered to the Persians of their own accord.
 **Key:** TODO
 
-## Comparative Clauses
+## Comparative Clauses (Ex. 231–236)
 
 ### Exercise 231 [A]
 
@@ -5890,7 +5890,7 @@ A second paragraph, to check that paragraphs stay apart.
 **Prompt:** On hearing that he had been proscribed by Antony, Cicero fled for refuge to his villa, which was close by the sea, and got on board a ship with the intention of crossing over into Macedonia. He put out several times, but was driven back by adverse winds, and at last returned to his villa, declaring that he would die in the country which he had so often saved. He went to bed, and slept well considering his critical position. His slaves, however, as if foreseeing his danger, aroused him, and placing him in a litter carried him through the woods towards the sea. He was soon overtaken by the soldiers, who had been sent in pursuit of him; and when they came up he forbade his slaves to offer any resistance, and stretching his neck out of the litter bade the soldiers complete their work.
 **Key:** TODO
 
-## Oratio Obliqua
+## Oratio Obliqua (Ex. 237–256)
 
 ### Exercise 237 [A]
 
