@@ -4,7 +4,7 @@
 
 **Year:** 1913
 
-**Blurb:** North and Hillard's *Latin Prose Composition for the Middle Forms of Schools* was one of the most widely used Latin Prose Composition books, and remains popular to this day. *Note that the current content was automatically scraped from scans, and contains many errors. It has been proofread only up to Exercise 9.*
+**Blurb:** North and Hillard's *Latin Prose Composition for the Middle Forms of Schools* was one of the most widely used Latin Prose Composition books, and remains popular to this day. *Note that the current content was automatically scraped from scans, and contains many errors. It has been proofread only up to Exercise 19.*
 
 ## Preliminary Exercises (Ex. A–K)
 
