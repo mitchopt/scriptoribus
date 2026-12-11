@@ -7,7 +7,7 @@
   "chapters": [
     {
       "id": "ch01",
-      "title": "Preliminary Exercises",
+      "title": "Preliminary Exercises (Ex. A–K)",
       "boxes": [],
       "sections": [
         {
@@ -1152,7 +1152,7 @@
     },
     {
       "id": "ch02",
-      "title": "Sequence of Tenses",
+      "title": "Sequence of Tenses (Ex. 1)",
       "boxes": [
         {
           "kind": "notes",
@@ -1246,7 +1246,7 @@
     },
     {
       "id": "ch03",
-      "title": "Final Sentences",
+      "title": "Final Sentences (Ex. 2–5)",
       "boxes": [],
       "sections": [
         {
@@ -1505,7 +1505,7 @@
     },
     {
       "id": "ch04",
-      "title": "Consecutive Sentences",
+      "title": "Consecutive Sentences (Ex. 6–9)",
       "boxes": [],
       "sections": [
         {
@@ -1770,7 +1770,7 @@
     },
     {
       "id": "ch05",
-      "title": "Final and Consecutive Sentences",
+      "title": "Final and Consecutive Sentences (Ex. 10–19)",
       "boxes": [],
       "sections": [
         {
@@ -2127,7 +2127,7 @@
     },
     {
       "id": "ch06",
-      "title": "Infinitives",
+      "title": "Infinitives (Ex. 20–23)",
       "boxes": [],
       "sections": [
         {
@@ -2407,7 +2407,7 @@
     },
     {
       "id": "ch07",
-      "title": "Participles",
+      "title": "Participles (Ex. 24–35)",
       "boxes": [],
       "sections": [
         {
@@ -2978,7 +2978,7 @@
     },
     {
       "id": "ch08",
-      "title": "Time, Place, Space",
+      "title": "Time, Place, Space (Ex. 36–41)",
       "boxes": [],
       "sections": [
         {
@@ -3247,7 +3247,7 @@
     },
     {
       "id": "ch09",
-      "title": "Ablatives of Comparison, Quality, and Measure",
+      "title": "Ablatives of Comparison, Quality, and Measure (Ex. 42–43)",
       "boxes": [],
       "sections": [
         {
@@ -3393,7 +3393,7 @@
     },
     {
       "id": "ch10",
-      "title": "Indirect Statement",
+      "title": "Indirect Statement (Ex. 44–56)",
       "boxes": [],
       "sections": [
         {
@@ -3896,7 +3896,7 @@
     },
     {
       "id": "ch11",
-      "title": "Price and Value",
+      "title": "Price and Value (Ex. 57–58)",
       "boxes": [],
       "sections": [
         {
@@ -4017,7 +4017,7 @@
     },
     {
       "id": "ch12",
-      "title": "Partitive Genitive",
+      "title": "Partitive Genitive (Ex. 59–60)",
       "boxes": [],
       "sections": [
         {
@@ -4138,7 +4138,7 @@
     },
     {
       "id": "ch13",
-      "title": "Verbs Governing the Dative",
+      "title": "Verbs Governing the Dative (Ex. 61–62)",
       "boxes": [],
       "sections": [
         {
@@ -4284,7 +4284,7 @@
     },
     {
       "id": "ch14",
-      "title": "Exercises for Revision I",
+      "title": "Exercises for Revision I (Ex. 63–70)",
       "boxes": [],
       "sections": [
         {
@@ -4387,7 +4387,7 @@
     },
     {
       "id": "ch15",
-      "title": "Passive of Intransitive Verbs",
+      "title": "Passive of Intransitive Verbs (Ex. 71–72)",
       "boxes": [],
       "sections": [
         {
@@ -4508,7 +4508,7 @@
     },
     {
       "id": "ch16",
-      "title": "Direct Command",
+      "title": "Direct Command (Ex. 73–74)",
       "boxes": [],
       "sections": [
         {
@@ -4629,7 +4629,7 @@
     },
     {
       "id": "ch17",
-      "title": "Indirect Command",
+      "title": "Indirect Command (Ex. 75–84)",
       "boxes": [],
       "sections": [
         {
@@ -4966,7 +4966,7 @@
     },
     {
       "id": "ch18",
-      "title": "Dative of Purpose",
+      "title": "Dative of Purpose (Ex. 85–86)",
       "boxes": [],
       "sections": [
         {
@@ -5097,7 +5097,7 @@
     },
     {
       "id": "ch19",
-      "title": "Ablatives of Origin, Separation, and Association",
+      "title": "Ablatives of Origin, Separation, and Association (Ex. 87–88)",
       "boxes": [],
       "sections": [
         {
@@ -5233,7 +5233,7 @@
     },
     {
       "id": "ch20",
-      "title": "Ablatives of Respect and Manner",
+      "title": "Ablatives of Respect and Manner (Ex. 89–90)",
       "boxes": [],
       "sections": [
         {
@@ -5374,7 +5374,7 @@
     },
     {
       "id": "ch21",
-      "title": "Exercises for Revision II",
+      "title": "Exercises for Revision II (Ex. 91–98)",
       "boxes": [],
       "sections": [
         {
@@ -5477,7 +5477,7 @@
     },
     {
       "id": "ch22",
-      "title": "Gerunds and Gerundives",
+      "title": "Gerunds and Gerundives (Ex. 99–103)",
       "boxes": [],
       "sections": [
         {
@@ -5804,7 +5804,7 @@
     },
     {
       "id": "ch23",
-      "title": "Supines",
+      "title": "Supines (Ex. 104–105)",
       "boxes": [],
       "sections": [
         {
@@ -5925,7 +5925,7 @@
     },
     {
       "id": "ch24",
-      "title": "Exercises for Revision III",
+      "title": "Exercises for Revision III (Ex. 106–109)",
       "boxes": [],
       "sections": [
         {
@@ -5980,7 +5980,7 @@
     },
     {
       "id": "ch25",
-      "title": "Direct Questions",
+      "title": "Direct Questions (Ex. 110–111)",
       "boxes": [],
       "sections": [
         {
@@ -6111,7 +6111,7 @@
     },
     {
       "id": "ch26",
-      "title": "Indirect Questions",
+      "title": "Indirect Questions (Ex. 112–123)",
       "boxes": [],
       "sections": [
         {
@@ -6527,7 +6527,7 @@
     },
     {
       "id": "ch27",
-      "title": "Subordinate Clauses in Indirect Statement",
+      "title": "Subordinate Clauses in Indirect Statement (Ex. 124–127)",
       "boxes": [],
       "sections": [
         {
@@ -6582,7 +6582,7 @@
     },
     {
       "id": "ch28",
-      "title": "Impersonal Verbs",
+      "title": "Impersonal Verbs (Ex. 128–130)",
       "boxes": [],
       "sections": [
         {
@@ -6815,7 +6815,7 @@
     },
     {
       "id": "ch29",
-      "title": "Genitive Case",
+      "title": "Genitive Case (Ex. 131–132)",
       "boxes": [],
       "sections": [
         {
@@ -6956,7 +6956,7 @@
     },
     {
       "id": "ch30",
-      "title": "Exercises for Revision IV",
+      "title": "Exercises for Revision IV (Ex. 133–139)",
       "boxes": [],
       "sections": [
         {
@@ -7047,7 +7047,7 @@
     },
     {
       "id": "ch31",
-      "title": "Relative with the Subjunctive",
+      "title": "Relative with the Subjunctive (Ex. 140–148)",
       "boxes": [],
       "sections": [
         {
@@ -7402,7 +7402,7 @@
     },
     {
       "id": "ch32",
-      "title": "Gerund and Gerundive Expressing Obligation",
+      "title": "Gerund and Gerundive Expressing Obligation (Ex. 149–154)",
       "boxes": [],
       "sections": [
         {
@@ -7661,7 +7661,7 @@
     },
     {
       "id": "ch33",
-      "title": "Verbs of Fearing",
+      "title": "Verbs of Fearing (Ex. 155–159)",
       "boxes": [],
       "sections": [
         {
@@ -7893,7 +7893,7 @@
     },
     {
       "id": "ch34",
-      "title": "Causal Clauses",
+      "title": "Causal Clauses (Ex. 160–163)",
       "boxes": [],
       "sections": [
         {
@@ -8058,7 +8058,7 @@
     },
     {
       "id": "ch35",
-      "title": "Exercises for Revision V",
+      "title": "Exercises for Revision V (Ex. 164–167)",
       "boxes": [],
       "sections": [
         {
@@ -8113,7 +8113,7 @@
     },
     {
       "id": "ch36",
-      "title": "Quin and Quominus",
+      "title": "Quin and Quominus (Ex. 168–175)",
       "boxes": [],
       "sections": [
         {
@@ -8501,7 +8501,7 @@
     },
     {
       "id": "ch37",
-      "title": "Exercises for Revision VI",
+      "title": "Exercises for Revision VI (Ex. 176–181)",
       "boxes": [],
       "sections": [
         {
@@ -8580,7 +8580,7 @@
     },
     {
       "id": "ch38",
-      "title": "Temporal Clauses",
+      "title": "Temporal Clauses (Ex. 182–201)",
       "boxes": [],
       "sections": [
         {
@@ -9297,7 +9297,7 @@
     },
     {
       "id": "ch39",
-      "title": "Conditional Sentences",
+      "title": "Conditional Sentences (Ex. 202–211)",
       "boxes": [],
       "sections": [
         {
@@ -9714,7 +9714,7 @@
     },
     {
       "id": "ch40",
-      "title": "Pronouns and Adverbs",
+      "title": "Pronouns and Adverbs (Ex. 212–213)",
       "boxes": [],
       "sections": [
         {
@@ -9835,7 +9835,7 @@
     },
     {
       "id": "ch41",
-      "title": "Exercises for Revision VII",
+      "title": "Exercises for Revision VII (Ex. 214–222)",
       "boxes": [],
       "sections": [
         {
@@ -9950,7 +9950,7 @@
     },
     {
       "id": "ch42",
-      "title": "Concessive Clauses",
+      "title": "Concessive Clauses (Ex. 223–230)",
       "boxes": [],
       "sections": [
         {
@@ -10233,7 +10233,7 @@
     },
     {
       "id": "ch43",
-      "title": "Comparative Clauses",
+      "title": "Comparative Clauses (Ex. 231–236)",
       "boxes": [],
       "sections": [
         {
@@ -10422,7 +10422,7 @@
     },
     {
       "id": "ch44",
-      "title": "Oratio Obliqua",
+      "title": "Oratio Obliqua (Ex. 237–256)",
       "boxes": [],
       "sections": [
         {
